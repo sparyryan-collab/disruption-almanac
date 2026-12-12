@@ -2,3 +2,4 @@
 .incoming/
 .sync.log
 .DS_Store
+.sync.launchd.log
