@@ -1,0 +1,4 @@
+.build/
+.incoming/
+.sync.log
+.DS_Store
