@@ -1,6 +1,6 @@
 {
  "launch": "2026-12-07",
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "runs": [
   {
    "date": "2026-12-12",
@@ -13,6 +13,12 @@
    "at": "2026-12-12 22:12",
    "added": 157,
    "note": "157 reports added: 142 from research inbox, 15 from McKinsey, BCG and Bain 2026H2 backlog"
+  },
+  {
+   "date": "2026-12-13",
+   "at": "2026-12-13 14:20",
+   "added": 14,
+   "note": "14 reports added: 3 new, 11 from the McKinsey, BCG and Bain 2026H2 backlog"
   }
  ]
 }
