@@ -1,15 +1,22 @@
 <!doctype html><html lang="en" class="noai"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Disruption Almanac</title><meta name="description" content="Startable business ideas from consulting and research reports on disrupted industries, plus a Niche Radar of niches with growing demand and few competitors, an idea generator, an idea checker and a Startup Radar."><meta property="og:title" content="Disruption Almanac"><meta property="og:description" content="Startable business ideas from consulting and research reports on disrupted industries, plus a Niche Radar of niches with growing demand and few competitors, an idea generator, an idea checker and a Startup Radar."><meta property="og:type" content="website"><meta name="theme-color" content="#ffffff"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23111827%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%279%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%272.5%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%273%27 fill=%27%23fff%27/%3E%3C/svg%3E"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}.noai #fab,.noai #advisor,.noai .asksec,.noai [data-act="advisor"],.noai #shelf,.noai #p-memory,.noai .ai-only{display:none!important}</style></head><body><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
 <style>
+/* VOICE work: a business tool people trust with money decisions
+   IDEA a weekly business paper's leader pages: serif headlines, thin rules, one red tab
+   PICTURE the Niche Radar crowding plot on a pale panel
+   COLOUR white ground, ink #121212, red #e3120b accent, slate #2e6f8e support, pale #e3ecf0 panels; night #10191e
+   TYPE Source Serif 4 600 display + Inter text
+   LAYOUT laptop: headline left, radar right, choices below; phone: headline, choices, radar */
 :root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#0b1519);--ice:light-dark(#e4f2f7,#0f2229);--soft:light-dark(#f2f7f9,#0f1e23);--card:light-dark(#ffffff,#112126);
-  --ink:light-dark(#0b1f29,#e9f2f5);--ink2:light-dark(#3d5361,#b3c4cc);--ink3:light-dark(#647a86,#8399a3);
-  --line:light-dark(#dbe6eb,#20353d);--line2:light-dark(#c3d3da,#2d464f);
-  --acc:light-dark(#d10f5a,#ff6b9f);--acc-ink:light-dark(#ffffff,#1d0711);--acc-soft:light-dark(#fde7ef,#3a1424);
-  --open:light-dark(#0e9a76,#2fc79c);--early:light-dark(#2f6fe0,#6aa1ff);--heat:light-dark(#d08300,#f4b13c);--crowd:light-dark(#de3b3b,#ff7070);
-  --r:16px;--sh:0 1px 2px rgb(11 31 41/.05),0 6px 20px rgb(11 31 41/.06);
-  --f:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--fh:'Space Grotesk','Inter',system-ui,sans-serif;
+  --bg:light-dark(#ffffff,#10191e);--ice:light-dark(#e3ecf0,#17252c);--soft:light-dark(#f5f7f8,#132127);--card:light-dark(#ffffff,#142229);
+  --ink:light-dark(#121212,#eef2f4);--ink2:light-dark(#3d464b,#b8c4ca);--ink3:light-dark(#687379,#8e9ba2);
+  --line:light-dark(#e0e5e8,#243640);--line2:light-dark(#c7d0d5,#344a54);
+  --acc:light-dark(#e3120b,#ff5a4f);--acc-ink:#ffffff;--acc-soft:light-dark(#fdeceb,#3b1714);
+  --slate:light-dark(#2e6f8e,#86bcd6);
+  --open:light-dark(#13795b,#3cc495);--early:light-dark(#2e6f8e,#86bcd6);--heat:light-dark(#b06a00,#f0b04a);--crowd:light-dark(#a4161a,#ff7a7a);
+  --r:8px;--sh:0 1px 2px rgb(0 0 0/.04),0 8px 24px rgb(0 0 0/.05);
+  --f:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--fh:'Source Serif 4',Georgia,'Times New Roman',serif;
   --gut:max(20px,4vw,env(safe-area-inset-left,0px));--max:1200px;--adv:420px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
@@ -557,10 +564,140 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
   .slinks{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ssrow{flex-direction:column;align-items:flex-start}
 }
+
+/* ── Restyle: leader-page look ── */
+h1,h2,h3,h4{font-weight:600;letter-spacing:-.015em}
+.top{background:color-mix(in srgb,var(--bg) 95%,transparent);border-bottom:1px solid var(--line);view-transition-name:topbar}
+.top .wrap{height:64px}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.01em;gap:11px}
+.brand svg{width:28px;height:28px}
+.nav{gap:0}
+.nav a{border-radius:0;min-height:64px;padding:0 12px;font-size:14.5px;color:var(--ink2);box-shadow:inset 0 -3px 0 transparent}
+.nav a:hover{background:none;color:var(--ink)}
+.nav a[aria-current=page]{background:none;color:var(--ink);font-weight:600;box-shadow:inset 0 -3px 0 var(--acc)}
+.btn{border-radius:6px;font-size:15px}
+.btn:hover{border-color:var(--ink)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.primary:hover{filter:none;background:color-mix(in srgb,var(--acc) 86%,#000);border-color:color-mix(in srgb,var(--acc) 86%,#000)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.linkbtn,.more,.aside a{color:var(--slate)}
+select,input[type=search],input[type=text],textarea{border-radius:6px}
+.search input{border-radius:6px}
+.sort select{border-radius:6px}
+.stages button{border-radius:6px;min-height:38px}
+.hero{background:var(--bg);border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(38px,5.4vw,62px);line-height:1.02;letter-spacing:-.02em}
+.plot{background:var(--ice);border-radius:var(--r);box-shadow:none}
+.plot h2{font-family:var(--fh)}
+.dots .zone{background:color-mix(in srgb,var(--st) 7%,var(--card))}
+.dot{border-color:var(--ice)}
+.choice{border-radius:var(--r);box-shadow:none;transition:border-color .15s,background .15s}
+.choice:hover{transform:none;border-color:var(--ink)}
+.choice .ic{border-radius:6px}
+.choice b{font-family:var(--fh);font-size:21px}
+.sec-head{border-top:2px solid var(--ink);padding-top:14px}
+.sec-head h2{font-size:clamp(24px,2.8vw,30px)}
+.page-head h1{font-size:clamp(34px,4.6vw,50px)}
+.card{border-radius:var(--r)}
+.card:hover{transform:none;box-shadow:var(--sh);border-color:var(--line2)}
+.card h3{font-size:20px;line-height:1.2}
+.pill{border-radius:4px}
+.facts dd.free,.bigfacts dd.free{color:var(--open)}
+.gen{background:var(--ice);border:0;border-radius:var(--r)}
+.gen-head .ic{border-radius:6px}
+.toplist a{border-radius:6px}
+.toplist .rk{font-weight:600}
+.toplist li:nth-child(-n+3) .rk{color:var(--acc)}
+.hits a,.slink,.cklist button,.pips5 button,.recent button,.chatlist li,.ask{border-radius:6px}
+.ask:hover{border-color:var(--ink);color:var(--ink)}
+.me,.asksec,.verdict,.meter.big,.bigfacts,details.info,.reqs section,.scorebox section,.signals li,.bigstats div,.ssres,.callout{border-radius:var(--r)}
+.scrim.center .panel{border-radius:12px}
+.msg.user{border-radius:14px 14px 4px 14px}
+.toast{border-radius:6px}
+.adv-head h2 .ic{border-radius:6px}
+.advisor{view-transition-name:advisor}
+.foot{background:var(--soft)}
+
+/* ── Costs ── */
+.costs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.costs section{padding:18px 20px}
+.costs section+section{border-left:1px solid var(--line)}
+.costs h3{font-family:var(--f);font-size:14px;font-weight:600;color:var(--ink3);letter-spacing:0}
+.costs .amt{font-family:var(--fh);font-size:clamp(26px,3vw,32px);font-weight:600;line-height:1.1;margin:4px 0 12px;white-space:nowrap}
+.costs .amt.free{color:var(--open)}
+.costs ul{list-style:none;padding:0;margin:0;display:grid;gap:0;font-size:14.5px;color:var(--ink2)}
+.costs li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding:7px 0}
+.costs li b{font-weight:600;color:var(--ink);text-align:right;max-width:52%}
+.costs li.add{color:var(--acc)}
+.costwhy{font-size:14.5px;color:var(--ink2);margin-top:12px}
+.aitog{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:15px;cursor:pointer;min-height:44px}
+.aitog input{width:20px;height:20px;accent-color:var(--acc);flex:none}
+.stages.costsel button[aria-pressed=true]{background:var(--open);border-color:var(--open);color:#fff}
+
+/* ── Compare and plan ── */
+.cmp{display:grid;grid-template-columns:repeat(var(--n,2),minmax(0,1fr));border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.cmp section{padding:16px;display:flex;flex-direction:column;gap:2px}
+.cmp section+section{border-left:1px solid var(--line)}
+.cmp h3{font-size:18px;line-height:1.2;margin:8px 0 6px}
+.cmp h3 a{text-decoration:none}
+.cmp .row{padding:9px 0;border-top:1px solid var(--line)}
+.cmp .row span{display:block;font-size:12.5px;color:var(--ink3)}
+.cmp .row b{display:block;font-size:16px;font-weight:600}
+.cmp .row b.best::after{content:" ✓";color:var(--open)}
+.cmp .bar{height:6px;background:var(--line);border-radius:3px;margin-top:6px;overflow:hidden}
+.cmp .bar i{display:block;height:100%;width:0;background:var(--st,var(--ink));transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.plan{margin-top:24px;padding:20px 22px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.plan h2{font-size:22px}
+.plan .sub{font-size:14.5px;color:var(--ink2);margin-top:4px}
+.plan .prog{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:14px 0 10px}
+.plan .prog i{display:block;height:100%;background:var(--open);transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.plan ol{list-style:none;padding:0;margin:0}
+.plan label{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer;font-size:15.5px}
+.plan input{width:20px;height:20px;margin-top:2px;accent-color:var(--open)}
+.plan li.done span{text-decoration:line-through;color:var(--ink3)}
+.plan small{color:var(--ink3);font-size:13px;white-space:nowrap}
+.plan .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+
+/* ── AI cards in chat ── */
+.minicards{display:grid;gap:8px;margin:8px 0 12px}
+.minicard{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;width:100%;text-align:left;padding:11px 12px;border:1px solid var(--line);border-left:3px solid var(--st,var(--ink));border-radius:6px;background:var(--card);cursor:pointer;animation:popin .45s cubic-bezier(.2,.7,.2,1) both}
+.minicard:hover{border-color:var(--ink2);border-left-color:var(--st,var(--ink))}
+.minicard b{font-size:14.5px;font-weight:600;line-height:1.3}
+.minicard small{grid-column:1;font-size:12.5px;color:var(--ink3)}
+.minicard em{grid-row:1/3;grid-column:2;font-style:normal;font-family:var(--fh);font-weight:600;font-size:20px;color:color-mix(in srgb,var(--st,var(--ink)) 80%,var(--ink))}
+.minicard:nth-child(2){animation-delay:.08s}.minicard:nth-child(3){animation-delay:.16s}.minicard:nth-child(4){animation-delay:.24s}.minicard:nth-child(5){animation-delay:.32s}
+
+/* ── Motion ── */
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes popin{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes spot{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 50%,transparent)}70%{box-shadow:0 0 0 12px transparent}100%{box-shadow:none}}
+.reveal>*{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+.reveal>*:nth-child(2){animation-delay:.04s}.reveal>*:nth-child(3){animation-delay:.08s}.reveal>*:nth-child(4){animation-delay:.12s}.reveal>*:nth-child(5){animation-delay:.16s}.reveal>*:nth-child(6){animation-delay:.2s}.reveal>*:nth-child(7){animation-delay:.24s}.reveal>*:nth-child(8){animation-delay:.28s}.reveal>*:nth-child(9){animation-delay:.32s}.reveal>*:nth-child(n+10){animation-delay:.36s}
+.enter{animation:rise .42s cubic-bezier(.2,.7,.2,1) both}
+.spot{animation:spot 1.4s ease-out 2;border-radius:var(--r)}
+::view-transition-old(root){animation:.16s ease both vtout}
+::view-transition-new(root){animation:.34s cubic-bezier(.2,.7,.2,1) both vtin}
+@keyframes vtout{to{opacity:0}}
+@keyframes vtin{from{opacity:0;transform:translateY(10px)}}
+@media (max-width:600px){
+  .costs{grid-template-columns:minmax(0,1fr)}
+  .costs section+section{border-left:0;border-top:1px solid var(--line)}
+  .cmp{grid-template-columns:minmax(0,1fr)}
+  .cmp section+section{border-left:0;border-top:2px solid var(--ink)}
+}
+@media (max-width:860px){.nav a{min-height:60px}}
+@media (prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}.cmp .bar i,.plan .prog i{transition:none}}
+.minicard[data-stage=open]{--st:var(--open)}
+.minicard[data-stage=early]{--st:var(--early)}
+.minicard[data-stage=heating]{--st:var(--heat)}
+.minicard[data-stage=crowded]{--st:var(--crowd)}
+.scrim.center .cmp-panel{width:min(980px,100%)}
+#v-foryou .plan{margin:20px 0 28px}
 </style>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#home" aria-label="Disruption Almanac, home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--ink)"/><circle cx="16" cy="16" r="9" fill="none" stroke="var(--bg)" stroke-width="2" opacity=".35"/><circle cx="16" cy="16" r="4.5" fill="none" stroke="var(--bg)" stroke-width="2" opacity=".6"/><path d="M16 16 23 9" stroke="var(--acc)" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="16" r="2" fill="var(--bg)"/></svg><span>Disruption Almanac</span></a>
+    <a class="brand" href="#home" aria-label="Disruption Almanac, home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="3" fill="var(--acc)"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2" opacity=".45"/><circle cx="16" cy="16" r="4.5" fill="none" stroke="#fff" stroke-width="2" opacity=".75"/><path d="M16 16 23 9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="16" r="2" fill="#fff"/></svg><span>Disruption Almanac</span></a>
     <nav class="nav" aria-label="Main">
       <a href="#home" data-nav="home">Home</a>
       <a href="#ideas" data-nav="ideas">Ideas</a>
@@ -638,11 +775,17 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
     </div>
     <div class="band alt">
       <div class="wrap">
+        <div class="sec-head"><div><h2>Start for $0</h2><p class="full-only">Ideas one person can start without spending money. Many only need an AI tool like Claude that you may already pay for.</p><p class="simple-only">Ideas you can start with no money.</p></div><a class="more" href="#free">See all free ideas →</a></div>
+        <div class="grid" id="home-free"><p class="loading">Loading…</p></div>
+      </div>
+    </div>
+    <div class="band">
+      <div class="wrap">
         <div class="sec-head"><div><h2 class="full-only">Best open niches right now</h2><h2 class="simple-only">Best ideas right now</h2><p class="full-only">Highest opportunity score: strong demand, few competitors.</p><p class="simple-only">Lots of buyers, few sellers.</p></div><a class="more" href="#niches">See all niches →</a></div>
         <div class="grid" id="home-niches"><p class="loading">Loading…</p></div>
       </div>
     </div>
-    <div class="band">
+    <div class="band alt">
       <div class="wrap">
         <div class="sec-head"><div><h2>Newest research</h2><p class="full-only">The latest reports, each with a business idea you could start.</p><p class="simple-only">New reports, each turned into an idea.</p></div><a class="more" href="#reports">See all reports →</a></div>
         <div class="grid" id="home-reports"><p class="loading">Loading…</p></div>
@@ -749,6 +892,7 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
       <div class="sec-head ideas-head"><div><h2>Browse ideas</h2><p id="itrack-sub"></p></div></div>
       <div class="stages" id="itracks" role="group" aria-label="Idea type"></div>
       <div class="stages fmts" id="iformats" role="group" aria-label="Kind of business"></div>
+      <div class="stages costsel" id="icost" role="group" aria-label="Money to start"></div>
       <div class="toolbar">
         <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="iq" type="search" placeholder="Search ideas" aria-label="Search ideas"></label>
         <label class="sort"><span>Sort</span><select id="i-sort" aria-label="Sort ideas"></select></label>
@@ -819,12 +963,13 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
         <div class="t"><b id="me-title">Tell us about you</b><span id="me-sub">Add your country, age and budget. Every list then fits you.</span></div>
         <div class="acts"><button class="btn" id="open-profile" type="button">Edit your profile</button><button class="btn primary" id="me-find" type="button">Find ideas for me</button></div>
       </div>
+      <section class="plan" id="plan" hidden aria-labelledby="plan-title" tabindex="-1"></section>
       <section class="shelf" id="shelf" hidden aria-labelledby="shelf-title" tabindex="-1">
         <div class="sec-head"><div><span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.9L19 9.7l-5.2 1.8L12 16.5l-1.8-5L5 9.7l5.2-1.8z"/></svg>Picked by AI</span><h2 id="shelf-title"></h2></div><button class="linkbtn" id="shelf-clear" type="button">Clear picks</button></div>
         <div class="grid" id="shelf-grid"></div>
       </section>
       <section class="shelf" aria-labelledby="saved-title">
-        <div class="sec-head"><h2 id="saved-title">Saved</h2></div>
+        <div class="sec-head"><h2 id="saved-title">Saved</h2><button class="btn" id="cmp-saved" type="button" hidden>Compare saved ideas</button></div>
         <div class="grid" id="saved-grid"></div>
         <div class="empty" id="saved-empty" hidden><b>Nothing saved yet</b><span>Tap the bookmark on any idea to keep it here.</span></div>
       </section>
@@ -865,7 +1010,7 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
       <p class="note" id="agenote" hidden></p>
       <h3>The idea</h3>
       <label>Industry<select id="f-sector"><option value="">All industries</option></select></label>
-      <label><span class="full-only">Money to start</span><span class="simple-only">Money you need</span><select id="f-capital"><option value="">Any amount</option><option value="low">Under $50k</option><option value="medium">$50k–$500k</option><option value="high">$500k or more</option></select></label>
+      <label><span class="full-only">Money to start</span><span class="simple-only">Money you need</span><select id="f-capital"><option value="">Any amount</option><option value="free">Free to start</option><option value="u1k">Under $1k</option><option value="1-5k">Under $5k</option><option value="5-50k">Under $50k</option></select></label>
       <label><span class="full-only">Regulation</span><span class="simple-only">Rules and licences</span><select id="f-reg"><option value="">Any</option><option value="light">Light (few rules)</option><option value="moderate">Moderate (some rules)</option><option value="heavy">Heavy (lots of rules)</option></select></label>
       <div class="only-n" style="display:grid;gap:16px">
         <label>Found<select id="f-found"><option value="">Any time</option><option value="7">In the last 7 days</option><option value="30">In the last 30 days</option></select></label>
@@ -878,6 +1023,14 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
     </div>
     <footer><button class="btn" id="f-clear" type="button">Clear all</button><button class="btn primary" id="f-done" type="button">Show results</button></footer>
   </aside>
+</div>
+
+<!-- Compare -->
+<div class="scrim center" id="cmpback" hidden>
+  <div class="panel cmp-panel" role="dialog" aria-modal="true" aria-labelledby="cmp-title">
+    <header><h2 id="cmp-title">Compare ideas</h2><button type="button" class="iconbtn" id="cmp-close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+    <div class="pbody"><div class="cmp" id="cmp"></div><p class="hint" id="cmp-note"></p></div>
+  </div>
 </div>
 
 <!-- Profile -->
@@ -893,6 +1046,7 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
         <label>Time you can give<select id="p-time"></select></label>
       </div>
       <label>How much risk you like<select id="p-risk"></select></label>
+      <label>Do you pay for an AI tool like Claude, ChatGPT or Cursor?<select id="p-ai"></select></label>
       <label>Skills and experience<textarea id="p-skills" rows="2" placeholder="e.g. good with people, some video editing, I speak Spanish"></textarea></label>
       <label>What you want from a business<textarea id="p-goals" rows="2" placeholder="e.g. extra money on the side, work from home, build something big"></textarea></label>
       <label>Anything else<textarea id="p-situation" rows="3" placeholder="Your job, school, family, industries you know, what’s holding you back"></textarea></label>
@@ -946,7 +1100,9 @@ const fmtWhen = iso => {
 };
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 const monthIdx = s => { const m = /^(\d{4})-(\d{2})/.exec(s || ''); return m ? (+m[1]) * 12 + (+m[2]) - 1 : null; };
-const CAP = { low: 'Under $50k', medium: '$50k–$500k', high: '$500k+' };
+const CAP = { low: 'Under $50k', medium: '$50k–$500k', high: '$500k+', free: 'Free to start', u1k: 'Under $1k', '1-5k': 'Under $5k', '5-50k': 'Under $50k' };
+const LEVELS = [['free', 'Free to start'], ['u1k', 'Under $1k'], ['1-5k', 'Under $5k'], ['5-50k', 'Under $50k']];
+const LRANK = { free: 0, u1k: 1, '1-5k': 2, '5-50k': 3, '50k+': 4 };
 const CAP_ORDER = { low: 0, medium: 1, high: 2 };
 const REG = { light: 'Light', moderate: 'Moderate', heavy: 'Heavy' };
 const REG_SIMPLE = { light: 'Few rules', moderate: 'Some rules', heavy: 'Lots of rules' };
@@ -977,6 +1133,7 @@ const AGES = [['u18','Under 18'],['18-24','18–24'],['25-34','25–34'],['35-44
 const BUDGETS = [['','Not sure'],['u1k','Under $1k'],['1-10k','$1k–$10k'],['10-50k','$10k–$50k'],['50-250k','$50k–$250k'],['250k+','$250k or more']];
 const TIMES = [['','Not sure'],['side','A few hours a week'],['part','Part-time, 10–25 hours'],['full','Full-time']];
 const RISKS = [['','Not sure'],['safe','Play it safe'],['balanced','Balanced'],['bold','Swing big']];
+const AIS = [['','Not sure'],['yes','Yes, I already pay for one'],['no','No']];
 const label = (list, v) => (list.find(x => x[0] === v) || [, ''])[1];
 const AGE_NOTE = {
   u18: 'Under 18: showing ideas with few rules that cost under $50k to start. You’ll usually need a parent or guardian to sign contracts and open accounts.',
@@ -993,8 +1150,8 @@ function regionFits(region, country) {
 }
 function ageFits(r, age) {
   const k = r.starter || {};
-  if (age === 'u18') return k.regulation === 'light' && k.capital === 'low';
-  if (age === '18-24') return k.capital !== 'high';
+  if (age === 'u18') return k.regulation === 'light' && LRANK[levelOf(r)] <= 3;
+  if (age === '18-24') return moneyLow(r) < 500000;
   return true;
 }
 
@@ -1050,7 +1207,9 @@ if (!RSORTS.some(o => o[0] === F.sort)) F.sort = 'new';
 const nf = store.get('da.nfilters', {}) || {};
 const NF = { q: '', sector: nf.sector || '', stage: nf.stage || '', found: nf.found || '', capital: nf.capital || '', reg: nf.reg || '', sort: nf.sort || 'opp' };
 if (!NSORTS.some(o => o[0] === NF.sort)) NF.sort = 'opp';
-const blankProfile = () => ({ country: '', age: '', budget: '', time: '', risk: '', skills: '', goals: '', situation: '', memory: [] });
+if (F.capital && LRANK[F.capital] == null) F.capital = '';
+if (NF.capital && LRANK[NF.capital] == null) NF.capital = '';
+const blankProfile = () => ({ country: '', age: '', budget: '', time: '', risk: '', ai: '', skills: '', goals: '', situation: '', memory: [] });
 let profile = Object.assign(blankProfile(), store.get('da.profile', {}));
 if (!Array.isArray(profile.memory)) profile.memory = [];
 let currentId = null, VIEW = 'home', prevList = null, navs = 0, openTab = null;
@@ -1058,7 +1217,26 @@ const scrollMem = {};
 let MODE = store.get('da.mode', null) || (window.innerWidth < 620 ? 'simple' : 'full');
 let picks = store.get('da.picks', null);
 const simpleOn = () => MODE === 'simple';
-const costOf = r => r.simple?.cost || (String(r.starter?.capitalRange || '').match(/\$[\d.,]+[kKmM]?\s*[–-]\s*\$?[\d.,]+[kKmM]?/) || [r.starter?.capitalRange || CAP[r.starter?.capital] || '—'])[0];
+const costOf = r => r.costs ? (r.costs.free ? (r.costs.ai ? 'Free with AI' : 'Free') : r.costs.solo) : r.simple?.cost || (String(r.starter?.capitalRange || '').match(/\$[\d.,]+[kKmM]?\s*[–-]\s*\$?[\d.,]+[kKmM]?/) || [r.starter?.capitalRange || CAP[r.starter?.capital] || '—'])[0];
+function rangeLow(str) {
+  const m = String(str || '').match(/\$\s?([\d.,]+)\s?([kKmM]?)/);
+  if (!m) return null;
+  const v = parseFloat(m[1].replace(/,/g, '')) || 0;
+  return v * (/k/i.test(m[2]) ? 1e3 : /m/i.test(m[2]) ? 1e6 : 1);
+}
+function moneyLow(x) {
+  if (x.costs) return x.costs.free ? 0 : (rangeLow(x.costs.solo) ?? 0);
+  const v = rangeLow(x.simple?.cost || x.starter?.capitalRange);
+  return v != null ? v : x.starter?.capital === 'low' ? 5000 : x.starter?.capital === 'medium' ? 50000 : 500000;
+}
+function levelOf(x) {
+  const l = x.costs && x.costs.level;
+  if (LRANK[l] != null) return x.costs.free ? 'free' : l;
+  const v = moneyLow(x);
+  return v <= 0 ? 'free' : v < 1000 ? 'u1k' : v < 5000 ? '1-5k' : v < 50000 ? '5-50k' : '50k+';
+}
+const levelFits = (x, max) => !max || LRANK[max] == null || LRANK[levelOf(x)] <= LRANK[max];
+const isFree = x => levelOf(x) === 'free';
 const timeOf = r => r.simple?.time || r.starter?.timeToRevenue || '—';
 const needsOf = r => (r.simple?.need && r.simple.need.length) ? r.simple.need : [];
 
@@ -1092,7 +1270,7 @@ function prepNiche(n) {
 }
 const activeNiches = () => NICHES.filter(n => n.status !== 'archived');
 const isNewNiche = n => { if (!n.found || !RADAR.launch || n.found <= RADAR.launch) return false; const d = (Date.now() - Date.parse(n.found)) / 864e5; return d >= 0 && d <= 7; };
-const hasProfile = () => ['country','age','budget','time','risk','skills','goals','situation'].some(k => profile[k]) || profile.memory.length > 0;
+const hasProfile = () => ['country','age','budget','time','risk','ai','skills','goals','situation'].some(k => profile[k]) || profile.memory.length > 0;
 const isNew = r => {
   if (!r.added || !META.launch || r.added <= META.launch) return false;
   const days = (Date.now() - Date.parse(r.added)) / 864e5;
@@ -1137,6 +1315,7 @@ fillSelect($('#p-age'), AGES);
 fillSelect($('#p-budget'), BUDGETS);
 fillSelect($('#p-time'), TIMES);
 fillSelect($('#p-risk'), RISKS);
+fillSelect($('#p-ai'), AIS);
 
 /* Each catalogue is a short summary list (<kind>/index.json) plus full records in files of 50 (<kind>/pNNN.json),
    loaded only when someone opens an entry. Older single-file catalogues (<kind>.json) still load. */
@@ -1231,7 +1410,7 @@ function keywords() {
   const words = (profile.skills + ' ' + profile.goals + ' ' + profile.situation).toLowerCase().match(/[a-z][a-z-]{4,}/g) || [];
   return [...new Set(words.filter(w => !STOP.has(w)).map(w => w.slice(0, Math.max(5, w.length - 2))))].slice(0, 30);
 }
-const BUDGET_MAX = { 'u1k': 0, '1-10k': 0, '10-50k': 0, '50-250k': 1, '250k+': 2 };
+const BUDGET_CASH = { 'u1k': 1000, '1-10k': 10000, '10-50k': 50000, '50-250k': 250000, '250k+': Infinity };
 function haystack(r) {
   if (isNiche(r)) return nHay(r);
   return [r.title, r.firm, r.sector, r.summary, r.disruption, r.whyNow, r.region, ...(r.themes || []),
@@ -1244,8 +1423,8 @@ function nHay(n) {
 }
 function fitScore(r, words) {
   const k = r.starter || {}; let s = 0;
-  const cap = CAP_ORDER[k.capital];
-  if (profile.budget && cap != null) { const d = cap - BUDGET_MAX[profile.budget]; s += d <= 0 ? 3 : d === 1 ? -1 : -4; }
+  if (profile.budget && BUDGET_CASH[profile.budget]) { const lo = moneyLow(r), mx = BUDGET_CASH[profile.budget]; s += lo <= mx ? 3 : lo <= mx * 3 ? -1 : -4; }
+  if (profile.ai === 'yes' && r.costs?.ai) s += 1;
   if (profile.age === 'u18') s += k.regulation === 'heavy' ? -5 : k.regulation === 'moderate' ? -2 : 1;
   else if (profile.age === '18-24' && k.capital === 'high') s -= 2;
   if (profile.risk === 'safe') s += (k.regulation === 'heavy' ? -2 : 0) + (k.capital === 'high' ? -2 : 1);
@@ -1270,7 +1449,7 @@ function filtered() {
     (!F.sector || r.sector === F.sector) &&
     (!F.firm || r.firm === F.firm) &&
     (!F.pub || (monthIdx(r.published) != null && nowIdx - monthIdx(r.published) <= +F.pub)) &&
-    (!F.capital || r.starter?.capital === F.capital) &&
+    levelFits(r, F.capital) &&
     (!F.reg || r.starter?.regulation === F.reg) &&
     regionFits(r.region, profile.country) &&
     ageFits(r, profile.age) &&
@@ -1282,7 +1461,7 @@ function filtered() {
     new: recent,
     old: (a, b) => (a.published || '').localeCompare(b.published || '') || a.no - b.no,
     fit: (a, b) => b._fit - a._fit || recent(a, b),
-    capital: (a, b) => (CAP_ORDER[a.starter?.capital] ?? 9) - (CAP_ORDER[b.starter?.capital] ?? 9) || recent(a, b),
+    capital: (a, b) => moneyLow(a) - moneyLow(b) || recent(a, b),
     builders: (a, b) => (b.nb ?? (b.whoIsBuilding || []).length) - (a.nb ?? (a.whoIsBuilding || []).length) || recent(a, b),
     firm: (a, b) => a.firm.localeCompare(b.firm) || recent(a, b)
   }[F.sort] || recent;
@@ -1296,7 +1475,7 @@ function nFiltered() {
     (NF.stage === 'archived' ? n.status === 'archived' : n.status !== 'archived' && (!NF.stage || n._stage === NF.stage)) &&
     (!NF.sector || n.sector === NF.sector) &&
     (!NF.found || (n.found && (now - Date.parse(n.found)) / 864e5 <= +NF.found)) &&
-    (!NF.capital || n.starter?.capital === NF.capital) &&
+    levelFits(n, NF.capital) &&
     (!NF.reg || n.starter?.regulation === NF.reg) &&
     regionFits(n.region, profile.country) &&
     ageFits(n, profile.age) &&
@@ -1309,7 +1488,7 @@ function nFiltered() {
     open: (a, b) => a._sat - b._sat || best(a, b),
     demand: (a, b) => b._dem - a._dem || best(a, b),
     fit: (a, b) => b._fit - a._fit || best(a, b),
-    capital: (a, b) => (CAP_ORDER[a.starter?.capital] ?? 9) - (CAP_ORDER[b.starter?.capital] ?? 9) || best(a, b),
+    capital: (a, b) => moneyLow(a) - moneyLow(b) || best(a, b),
     new: (a, b) => (b.found || '').localeCompare(a.found || '') || best(a, b),
     rising: (a, b) => b._delta - a._delta || best(a, b)
   }[NF.sort] || best;
@@ -1322,7 +1501,7 @@ function saveBtn(id, title) {
   return `<button class="save" type="button" data-star="${esc(id)}" aria-pressed="${on}" aria-label="${on ? 'Remove from saved' : 'Save'}: ${esc(title)}">${ic.bookmark}</button>`;
 }
 function factsHTML(r) {
-  return `<dl class="facts"><div><dt>${simpleOn() ? 'Money to start' : 'To start'}</dt><dd>${esc(costOf(r))}</dd></div><div><dt>First money</dt><dd>${esc(timeOf(r))}</dd></div></dl>`;
+  return `<dl class="facts"><div><dt>${simpleOn() ? 'Money to start' : 'To start'}</dt><dd${isFree(r) ? ' class="free"' : ''}>${esc(costOf(r))}</dd></div><div><dt>First money</dt><dd>${esc(timeOf(r))}</dd></div></dl>`;
 }
 function meterHTML(n, big) {
   const E = simpleOn();
@@ -1374,6 +1553,7 @@ function show(v) {
   if (v !== 'detail') { currentId = null; document.title = 'Disruption Almanac'; }
   renderView();
   window.scrollTo(0, from === 'detail' && v !== 'detail' ? (scrollMem[v] || 0) : 0);
+  if (from !== v) { const el = v === 'detail' ? $('#detail') : null; if (el && !calm()) { el.classList.remove('enter'); void el.offsetWidth; el.classList.add('enter'); } (VIEW_GRIDS[v] || []).forEach(s => reveal(s)); }
 }
 function navCurrent() {
   const key = VIEW === 'detail' ? (currentId && isNiche(itemById(currentId)) ? (prevList === 'ideas' || prevList === 'home' ? 'ideas' : 'niches') : 'reports') : NAV_FOR[VIEW];
@@ -1383,6 +1563,7 @@ function route() {
   if (!loaded) return;
   const h = decodeURIComponent(location.hash.slice(1));
   const map = { '': 'home', home: 'home', ideas: 'ideas', generator: 'ideas', vault: 'ideas', check: 'check', niches: 'niches', radar: 'niches', startups: 'startups', reports: 'reports', foryou: 'foryou', saved: 'foryou' };
+  if (h === 'free') { IF.cost = 'free'; IF.track = 'all'; IF.format = ''; IF.q = ''; saveIF(); show('ideas'); return; }
   if (map[h]) { show(map[h]); return; }
   if (itemById(h)) {
     if (VIEW !== 'detail') prevList = VIEW;
@@ -1414,7 +1595,7 @@ $('#back').addEventListener('click', () => {
 
 /* ── Home ──────────────────────────────── */
 function renderHome() {
-  renderPlot(); paintIOTD(); paintTop10();
+  renderPlot(); paintIOTD(); paintTop10(); paintFreeHome();
   const fits = n => regionFits(n.region, profile.country) && ageFits(n, profile.age);
   const best = (a, b) => b._opp - a._opp || a._sat - b._sat || a.no - b.no;
   let top = activeNiches().filter(fits).sort(best);
@@ -1709,6 +1890,7 @@ function renderForYou() {
   const items = [...saved].map(itemById).filter(Boolean).reverse();
   $('#saved-grid').innerHTML = items.map(r => anyCard(r)).join('');
   $('#saved-empty').hidden = items.length > 0;
+  paintPlan(); paintCmpSaved(); loadPlan();
 }
 function showShelf() {
   const el = $('#shelf');
@@ -1729,7 +1911,7 @@ function acc(key, title, count, inner) {
 }
 function reqsHTML(req) {
   const parts = [['legal', 'Legal, licences and compliance'], ['skills', 'Skills you need'], ['team', 'Team'], ['tools', 'Tools and setup']].filter(([k]) => (req[k] || []).length);
-  return parts.length ? `<section class="d-sec"><h2>What you need</h2><div class="reqs">${parts.map(([k, t]) => `<section><h3>${t}</h3>${ul(req[k])}</section>`).join('')}</div></section>` : '';
+  return parts.length ? `<section class="d-sec" id="d-needs"><h2>What you need</h2><div class="reqs">${parts.map(([k, t]) => `<section><h3>${t}</h3>${ul(req[k])}</section>`).join('')}</div></section>` : '';
 }
 function compList(items, empty) {
   return items.length ? `<ul class="complist">${items.map(c => { const u = okUrl(c.url); return `<li><span class="nm">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(c.name)}${ic.ext}</a>` : `<b>${esc(c.name)}</b>`}</span><span class="wh">${esc(c.note || '')}</span>${c.stage ? `<span class="st">${esc(c.stage)}</span>` : ''}</li>`; }).join('')}</ul>` : `<p>${esc(empty)}</p>`;
@@ -1789,12 +1971,12 @@ function askSec(r) {
 }
 function actionsHTML(r, url) {
   const on = saved.has(r.id);
-  return `<div class="d-actions"><button class="btn primary" type="button" data-act="advisor">${ic.spark} Ask AI about this</button><button class="btn" type="button" data-act="save" aria-pressed="${on}">${ic.bookmark} ${on ? 'Saved' : 'Save'}</button>${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Read the original ${ic.ext}</a>` : ''}</div>`;
+  return `<div class="d-actions"><button class="btn primary" type="button" data-act="advisor">${ic.spark} Ask AI about this</button><button class="btn" type="button" data-act="save" aria-pressed="${on}">${ic.bookmark} ${on ? 'Saved' : 'Save'}</button><button class="btn" type="button" data-act="plan">Make a plan</button>${[...saved].some(id => id !== r.id && itemById(id)) ? '<button class="btn" type="button" data-act="compare">Compare with saved</button>' : ''}${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Read the original ${ic.ext}</a>` : ''}</div>`;
 }
 function bigFacts(r) {
   const E = simpleOn(), k = r.starter || {};
   const where = /global|world/i.test(r.region || 'Global') ? (E ? 'Anywhere' : 'Global') : r.region;
-  return `<dl class="bigfacts"><div><dt>${E ? 'Money to start' : 'Cost to start'}</dt><dd>${esc(costOf(r))}</dd></div><div><dt>First money</dt><dd>${esc(timeOf(r))}</dd></div><div><dt>${E ? 'Rules' : 'Regulation'}</dt><dd>${esc(E ? (REG_SIMPLE[k.regulation] || '—') : (REG[k.regulation] || '—'))}</dd></div><div><dt>Where</dt><dd>${esc(where)}</dd></div></dl>`;
+  return `<dl class="bigfacts"><div><dt>${E ? 'Money to start' : 'Cost to start'}</dt><dd${isFree(r) ? ' class="free"' : ''}>${esc(costOf(r))}</dd></div><div><dt>First money</dt><dd>${esc(timeOf(r))}</dd></div><div><dt>${E ? 'Rules' : 'Regulation'}</dt><dd>${esc(E ? (REG_SIMPLE[k.regulation] || '—') : (REG[k.regulation] || '—'))}</dd></div><div><dt>Where</dt><dd>${esc(where)}</dd></div></dl>`;
 }
 function nicheDetail(n) {
   const s = n.simple || {}, k = n.starter || {}, E = simpleOn(), req = k.requirements || {};
@@ -1810,12 +1992,13 @@ function nicheDetail(n) {
     ${actionsHTML(n)}
     ${bigFacts(n)}
     <div class="d-sec">${meterHTML(n, true)}</div>
+    ${costSecHTML(n)}
     ${todoHTML(n)}
     ${(E ? (s.why || n.gap) : n.gap) ? `<section class="d-sec callout"><h2>Why it’s still open</h2><p>${esc(E ? (s.why || n.gap) : n.gap)}</p></section>` : ''}
     ${!E ? `<section class="d-sec"><h2>The opportunity</h2><dl class="kv">${kv('Who pays', n.customer)}${kv('Their problem', n.pain)}${kv('Why now', n.whyNow)}${kv('How it makes money', k.model)}${kv('Part of', n.parent)}</dl></section>` : ''}
     ${steps.length ? `<section class="d-sec" id="d-start"><h2>How to start</h2>${stepsHTML(steps)}</section>` : ''}
-    ${E ? (needsOf(n).length ? `<section class="d-sec"><h2>What you need</h2>${ticks(needsOf(n))}</section>` : '') : reqsHTML(req)}
-    ${(n.validate || []).length ? `<section class="d-sec"><h2>${E ? 'Test it this week' : 'Test demand this week'}</h2><p style="margin-bottom:14px">${E ? 'Cheap ways to see if people will pay, before you spend real money.' : 'Ways to test demand in 7 days for under $100.'}</p>${ticks(n.validate)}</section>` : ''}
+    ${E ? (needsOf(n).length ? `<section class="d-sec" id="d-needs"><h2>What you need</h2>${ticks(needsOf(n))}</section>` : '') : reqsHTML(req)}
+    ${(n.validate || []).length ? `<section class="d-sec" id="d-test"><h2>${E ? 'Test it this week' : 'Test demand this week'}</h2><p style="margin-bottom:14px">${E ? 'Cheap ways to see if people will pay, before you spend real money.' : 'Ways to test demand in 7 days for under $100.'}</p>${ticks(n.validate)}</section>` : ''}
     ${E && s.watch ? `<section class="d-sec callout warn"><h2>Watch out</h2><p>${esc(s.watch)}</p></section>` : ''}
     <div class="accs">
       ${acc('evidence', E ? 'Proof people want it' : 'The evidence', sig.length, `${sig.length ? `<ul class="signals">${sig.map(x => { const u = okUrl(x.url); return `<li>${esc(x.signal)}<span class="by">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x.source || 'Source')}${ic.ext}</a>` : esc(x.source || '')}</span></li>`; }).join('')}</ul>` : '<p>No signals logged.</p>'}${(n.keywords || []).length ? `<div><b>${E ? 'What people search for' : 'What customers search for'}</b><div class="chips" style="margin-top:8px">${n.keywords.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div></div>` : ''}`)}
@@ -1843,9 +2026,10 @@ function reportDetail(r) {
     <p class="d-lead">${esc(E && s.summary ? s.summary : r.summary)}</p>
     ${actionsHTML(r, okUrl(r.url))}
     ${bigFacts(r)}
+    ${costSecHTML(r)}
     ${!E && k.idea ? `<section class="d-sec"><h2>The business idea</h2><p class="pitch">${esc(k.idea)}</p>${k.bestFor ? `<p style="margin-top:14px"><b>Best for:</b> ${esc(k.bestFor)}</p>` : ''}</section>` : ''}
     ${steps.length ? `<section class="d-sec" id="d-start"><h2>How to start</h2>${stepsHTML(steps)}</section>` : ''}
-    ${E ? (needsOf(r).length ? `<section class="d-sec"><h2>What you need</h2>${ticks(needsOf(r))}</section>` : '') : reqsHTML(req)}
+    ${E ? (needsOf(r).length ? `<section class="d-sec" id="d-needs"><h2>What you need</h2>${ticks(needsOf(r))}</section>` : '') : reqsHTML(req)}
     ${E && s.watch ? `<section class="d-sec callout warn"><h2>Watch out</h2><p>${esc(s.watch)}</p></section>` : ''}
     ${ns.length ? `<section class="d-sec"><h2>${E ? 'Ideas with few sellers from this report' : 'Open niches from this report'}</h2><ul class="rel">${ns.map(n => `<li><span class="pill" data-stage="${n._stage}"><i></i>${esc(stageName(n._stage))}</span><a href="#${esc(n.id)}">${esc(titleOf(n))}</a></li>`).join('')}</ul></section>` : ''}
     <div class="accs">
@@ -1902,7 +2086,7 @@ function paintMemory() {
 let pLast = null;
 function openProfile() {
   pLast = document.activeElement;
-  ['country', 'age', 'budget', 'time', 'risk', 'skills', 'goals', 'situation'].forEach(k => { $('#p-' + k).value = profile[k] || ''; });
+  ['country', 'age', 'budget', 'time', 'risk', 'ai', 'skills', 'goals', 'situation'].forEach(k => { $('#p-' + k).value = profile[k] || ''; });
   paintMemory(); paintWhere();
   $('#pback').hidden = false; lock();
   $('#p-country').focus({ preventScroll: true });
@@ -1912,7 +2096,7 @@ function closeProfile() {
   if (pLast && document.contains(pLast)) pLast.focus({ preventScroll: true });
 }
 function readProfileForm() {
-  ['country', 'age', 'budget', 'time', 'risk'].forEach(k => { profile[k] = $('#p-' + k).value; });
+  ['country', 'age', 'budget', 'time', 'risk', 'ai'].forEach(k => { profile[k] = $('#p-' + k).value; });
   ['skills', 'goals', 'situation'].forEach(k => { profile[k] = $('#p-' + k).value.trim().slice(0, 2000); });
 }
 $('#open-profile').addEventListener('click', openProfile);
@@ -1944,19 +2128,12 @@ const ONLINE_RX = /\b(app|apps|software|saas|platform|online|digital|website|plu
 const trackOf = n => n.track || (ONLINE_RX.test(((n.name || '') + ' ' + (n.oneLiner || '')).toLowerCase()) ? 'online' : 'local');
 const trackName = k => (TRACKS.find(t => t[0] === k) || [, 'All'])[1];
 const ISORTS = [['opp', 'Best chance'], ['open', 'Fewest competitors'], ['capital', 'Cheapest to start'], ['new', 'Newest']];
-const IF = Object.assign({ track: 'online', format: '', sort: 'opp', q: '' }, store.get('da.ifilters', {}) || {});
+const IF = Object.assign({ track: 'online', format: '', cost: '', sort: 'opp', q: '' }, store.get('da.ifilters', {}) || {});
 IF.q = '';
+if (IF.cost && LRANK[IF.cost] == null) IF.cost = '';
 lim.ideas = PAGE; lim.startups = PAGE; sig.ideas = ''; sig.startups = '';
-const saveIF = () => store.set('da.ifilters', { track: IF.track, format: IF.format, sort: IF.sort });
+const saveIF = () => store.set('da.ifilters', { track: IF.track, format: IF.format, cost: IF.cost, sort: IF.sort });
 
-/* money parsing for budget filters: "$2k–$10k" -> 2000 */
-function moneyLow(n) {
-  const s = String(n.simple?.cost || n.starter?.capitalRange || '');
-  const m = s.match(/\$\s?([\d.,]+)\s?([kKmM]?)/);
-  if (!m) return n.starter?.capital === 'low' ? 5000 : n.starter?.capital === 'medium' ? 50000 : 500000;
-  const v = parseFloat(m[1].replace(/,/g, '')) || 0;
-  return v * (/k/i.test(m[2]) ? 1e3 : /m/i.test(m[2]) ? 1e6 : 1);
-}
 const fitsVisitor = n => regionFits(n.region, profile.country) && ageFits(n, profile.age);
 const ideaPool = () => activeNiches().filter(fitsVisitor);
 
@@ -1966,6 +2143,7 @@ function ideaList() {
   const list = ideaPool().filter(n =>
     (IF.track === 'all' || trackOf(n) === IF.track) &&
     (!IF.format || n.format === IF.format) &&
+    levelFits(n, IF.cost) &&
     (!terms.length || (h => terms.every(t => h.includes(t)))(nHay(n))));
   const by = {
     opp: best,
@@ -1987,6 +2165,9 @@ function renderIdeas() {
   const fk = Object.keys(fmts).sort((a, b) => fmts[b] - fmts[a]);
   $('#iformats').innerHTML = fk.length > 1 ? `<button type="button" data-iformat="" aria-pressed="${!IF.format}">Any type</button>` +
     fk.map(f => `<button type="button" data-iformat="${esc(f)}" aria-pressed="${IF.format === f}">${esc(f)} <b>${fmts[f]}</b></button>`).join('') : '';
+  const inFmt = IF.format ? inTrack.filter(n => n.format === IF.format) : inTrack;
+  $('#icost').innerHTML = `<button type="button" data-icost="" aria-pressed="${!IF.cost}">Any cost</button>` +
+    LEVELS.map(([k, t]) => `<button type="button" data-icost="${k}" aria-pressed="${IF.cost === k}">${esc(t)} <b>${inFmt.filter(n => levelFits(n, k)).length}</b></button>`).join('');
   $('#itrack-sub').textContent = IF.track === 'all' ? 'Every idea with real demand and few competitors.' : (TRACKS.find(t => t[0] === IF.track) || [, , ''])[2] + '.';
   const list = ideaList();
   const s = JSON.stringify([IF, profile.country, profile.age, MODE]);
@@ -1999,20 +2180,22 @@ function renderIdeas() {
   $('#iempty').hidden = list.length > 0;
   if (!genPick && genPool().length) spin(); else paintGen();
 }
-$('#itracks').addEventListener('click', e => { const b = e.target.closest('[data-itrack]'); if (!b) return; IF.track = b.dataset.itrack; IF.format = ''; saveIF(); renderIdeas(); });
-$('#iformats').addEventListener('click', e => { const b = e.target.closest('[data-iformat]'); if (!b) return; IF.format = b.dataset.iformat; saveIF(); renderIdeas(); });
+$('#itracks').addEventListener('click', e => { const b = e.target.closest('[data-itrack]'); if (!b) return; IF.track = b.dataset.itrack; IF.format = ''; saveIF(); renderIdeas(); reveal('#igrid'); });
+$('#iformats').addEventListener('click', e => { const b = e.target.closest('[data-iformat]'); if (!b) return; IF.format = b.dataset.iformat; saveIF(); renderIdeas(); reveal('#igrid'); });
+$('#icost').addEventListener('click', e => { const b = e.target.closest('[data-icost]'); if (!b) return; IF.cost = b.dataset.icost; saveIF(); renderIdeas(); reveal('#igrid'); });
 $('#iq').addEventListener('input', e => { IF.q = e.target.value; renderIdeas(); });
 fillSelect($('#i-sort'), ISORTS);
 $('#i-sort').value = IF.sort;
 $('#i-sort').addEventListener('change', e => { IF.sort = e.target.value; saveIF(); renderIdeas(); });
-$('#iempty-clear').addEventListener('click', () => { IF.q = ''; IF.format = ''; IF.track = 'all'; $('#iq').value = ''; saveIF(); renderIdeas(); });
+$('#iempty-clear').addEventListener('click', () => { IF.q = ''; IF.format = ''; IF.cost = ''; IF.track = 'all'; $('#iq').value = ''; saveIF(); renderIdeas(); });
 
 /* ── Generator: spins through checked, uncrowded ideas ── */
 const GEN = Object.assign({ track: 'any', budget: '' }, store.get('da.gen', {}) || {});
-const GBUDGETS = [['', 'Any budget'], ['1000', 'Under $1k'], ['10000', 'Under $10k'], ['50000', 'Under $50k']];
+const GBUDGETS = [['', 'Any budget'], ...LEVELS];
+if (GEN.budget && LRANK[GEN.budget] == null) GEN.budget = '';
 let genPick = null, genSeen = [];
 function genPool() {
-  return ideaPool().filter(n => n._sat <= 45 && (GEN.track === 'any' || trackOf(n) === GEN.track) && (!GEN.budget || moneyLow(n) <= +GEN.budget));
+  return ideaPool().filter(n => n._sat <= 45 && (GEN.track === 'any' || trackOf(n) === GEN.track) && levelFits(n, GEN.budget));
 }
 function spin() {
   let pool = genPool().filter(n => !genSeen.includes(n.id));
@@ -2045,7 +2228,7 @@ async function aiGenerate() {
   const box = $('#gen-ai'), btn = $('#gen-aibtn');
   btn.disabled = true; box.innerHTML = '<p class="loading">Thinking up new ideas…</p>';
   const avoid = activeNiches().map(n => n.name).slice(0, 120).join('; ');
-  const budget = GEN.budget ? `Must be startable for under $${(+GEN.budget).toLocaleString('en-US')}.` : '';
+  const budget = GEN.budget === 'free' ? 'Must be startable for $0 by one person (an AI subscription like Claude they already pay for is fine).' : GEN.budget ? `Must be startable by one person for ${CAP[GEN.budget].toLowerCase()}.` : '';
   const type = GEN.track === 'any' ? 'Any type (online, local or unusual).' : GEN.track === 'online' ? 'Online only: apps for Google Play or the App Store, browser extensions, small software, AI tools for one job, digital products, content channels or online services.' : GEN.track === 'local' ? 'Local: run in a real place.' : 'Wild: unusual, creative ideas that still have real buyers.';
   const prompt = `Invent 3 new business ideas for a small founder. ${type} ${budget}
 Visitor: ${profileSummary() || 'not given'}${profile.skills ? '; skills: ' + profile.skills : ''}${profile.goals ? '; wants: ' + profile.goals : ''}.
@@ -2241,14 +2424,17 @@ function startupCardHTML(s) {
     <dl class="facts"><div><dt>To start small</dt><dd>${esc(s.cost || '—')}</dd></div><div><dt>Runs online</dt><dd>${s.online ? 'Yes' : 'No'}</dd></div></dl>
   </article>`;
 }
+function startupList() {
+  const terms = SF.q.toLowerCase().split(/\s+/).filter(Boolean);
+  return STARTUPS.filter(s => s.kind === SF.kind && (!SF.online || s.online) && (!terms.length || terms.every(t => [s.name, s.what, s.country, s.sector, s.copyAngle, s.reviveAngle].join(' ').toLowerCase().includes(t))))
+    .sort((a, b) => (b.fundedDate || b.shutDate || '').localeCompare(a.fundedDate || a.shutDate || '') || a.name.localeCompare(b.name));
+}
 function renderStartups() {
   const kinds = [['copy', 'Copy these'], ['revive', 'Bring these back']];
   $('#skinds').innerHTML = kinds.map(([k, t]) => `<button type="button" data-skind="${k}" aria-pressed="${SF.kind === k}">${t} <b>${STARTUPS.filter(s => s.kind === k).length}</b></button>`).join('') +
     `<button type="button" data-sonline aria-pressed="${SF.online}">Online only</button>`;
   $('#s-sub').textContent = SF.kind === 'copy' ? 'Startups that raised money in the last six months. Each one is a proven idea you could copy where nobody offers it yet.' : 'Startups that shut down, but whose idea still has buyers and could work now as a smaller business.';
-  const terms = SF.q.toLowerCase().split(/\s+/).filter(Boolean);
-  const list = STARTUPS.filter(s => s.kind === SF.kind && (!SF.online || s.online) && (!terms.length || terms.every(t => [s.name, s.what, s.country, s.sector, s.copyAngle, s.reviveAngle].join(' ').toLowerCase().includes(t))))
-    .sort((a, b) => (b.fundedDate || b.shutDate || '').localeCompare(a.fundedDate || a.shutDate || '') || a.name.localeCompare(b.name));
+  const list = startupList();
   const sg = JSON.stringify(SF);
   if (sig.startups !== sg) { sig.startups = sg; lim.startups = PAGE; }
   const shown = Math.min(lim.startups, list.length);
@@ -2281,6 +2467,322 @@ function paintTop10() {
   const list = (fresh ? recent : activeNiches()).slice().sort(best).slice(0, 10);
   $('#top10-sub').textContent = fresh ? 'Best chances among ideas found in the last two weeks.' : 'Best chances on the site right now.';
   $('#top10').innerHTML = list.map((n, i) => `<li><a href="#${esc(n.id)}"><span class="rk">${i + 1}</span><span class="nm"><b>${esc(titleOf(n))}</b><small>${esc(n.format || trackName(trackOf(n)))}${n.region ? ' · ' + esc(n.region) : ''}</small></span><span class="sc" data-stage="${n._stage}">${n._opp}</span></a></li>`).join('');
+}
+
+/* ── Start costs: honest solo and team prices, free-to-start ── */
+function splitItem(t) { const s = String(t || ''); const i = s.lastIndexOf(': '); return i > 0 ? [s.slice(0, i), s.slice(i + 2)] : [s, '']; }
+function costRows(list, extra) {
+  const rows = (list || []).map(t => { const [a, b] = splitItem(t); return `<li><span>${esc(a)}</span>${b ? `<b>${esc(b)}</b>` : ''}</li>`; });
+  if (extra) rows.push(`<li class="add"><span>${esc(extra[0])}</span><b>${esc(extra[1])}</b></li>`);
+  return rows.length ? `<ul>${rows.join('')}</ul>` : '';
+}
+function costSecHTML(x) {
+  const c = x && x.costs;
+  if (!c) return '';
+  const E = simpleOn(), hasAI = profile.ai === 'yes', needSub = c.ai && !hasAI;
+  const amt = c.free ? (needSub ? 'About $20 a month' : 'Free') : c.solo;
+  const soloTitle = c.ai ? (E ? 'Just you, using AI' : 'Just you, with AI tools') : 'Just you';
+  const extra = needSub ? ['AI tool like Claude Pro', 'about $20/month'] : null;
+  const tog = c.ai ? `<label class="aitog"><input type="checkbox" id="ai-own" ${hasAI ? 'checked' : ''}> ${E ? 'I already pay for an AI tool (Claude, ChatGPT, Cursor)' : 'I already pay for an AI tool like Claude, ChatGPT or Cursor'}</label>` : '';
+  return `<section class="d-sec" id="d-costs"><h2>${E ? 'What it costs to start' : 'What it really costs to start'}</h2>
+    <div class="costs">
+      <section><h3>${soloTitle}</h3><p class="amt${c.free && !needSub ? ' free' : ''}">${esc(amt)}</p>${costRows(c.soloItems, extra)}${tog}</section>
+      <section><h3>${E ? 'If you pay people to help' : 'With a small team'}</h3><p class="amt">${esc(c.team || '—')}</p>${costRows(c.teamItems)}</section>
+    </div>
+    ${c.why ? `<p class="costwhy">${esc(c.why)} ${E ? 'Rough guide: prices change by country.' : 'Rough estimates to your first paying customer; prices vary by country.'}</p>` : ''}
+  </section>`;
+}
+document.addEventListener('change', e => {
+  if (e.target.id !== 'ai-own') return;
+  profile.ai = e.target.checked ? 'yes' : 'no';
+  saveProfile();
+  const x = itemById(currentId), el = $('#d-costs');
+  if (x && el) { el.outerHTML = costSecHTML(x); const n = $('#d-costs .costs'); if (n) n.classList.add('enter'); $('#ai-own')?.focus({ preventScroll: true }); }
+});
+
+function paintFreeHome() {
+  const el = $('#home-free'); if (!el) return;
+  const best = (a, b) => b._opp - a._opp || a._sat - b._sat || a.no - b.no;
+  let list = activeNiches().filter(n => isFree(n) && fitsVisitor(n)).sort(best);
+  if (list.length < 3) list = activeNiches().filter(isFree).sort(best);
+  el.innerHTML = list.slice(0, 3).map(n => nicheCardHTML(n)).join('') || '<p class="loading">Free-to-start ideas appear here once their costs are checked.</p>';
+}
+
+/* ── Motion helpers ── */
+const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+function reveal(sel) {
+  const el = typeof sel === 'string' ? $(sel) : sel;
+  if (!el || calm()) return;
+  el.classList.remove('reveal'); void el.offsetWidth; el.classList.add('reveal');
+  clearTimeout(el._rt); el._rt = setTimeout(() => el.classList.remove('reveal'), 1400);
+}
+function spot(el) {
+  if (!el) return;
+  if (el.tagName === 'DETAILS') el.open = true;
+  el.scrollIntoView({ block: 'start', behavior: calm() ? 'auto' : 'smooth' });
+  el.classList.remove('spot'); void el.offsetWidth; el.classList.add('spot');
+  setTimeout(() => el.classList.remove('spot'), 3000);
+}
+const VIEW_GRIDS = { home: ['#home-free', '#home-niches'], ideas: ['#igrid'], niches: ['#ngrid'], reports: ['#grid'], startups: ['#sgrid'], foryou: ['#saved-grid'] };
+
+/* ── Compare up to 3 ideas side by side ── */
+function cmpRow(label, val, cls, bar, st) {
+  return `<div class="row"><span>${esc(label)}</span><b class="${cls || ''}">${esc(val)}</b>${bar != null ? `<div class="bar" style="--st:${st}"><i data-w="${bar}"></i></div>` : ''}</div>`;
+}
+function paintCompare(xs) {
+  const E = simpleOn();
+  const minBy = f => { const v = xs.map(f); const m = Math.min(...v); return v.map(x => x === m && v.filter(y => y === m).length < v.length); };
+  const maxBy = f => { const v = xs.map(f); const m = Math.max(...v); return v.map(x => x === m && v.filter(y => y === m).length < v.length); };
+  const cheap = minBy(moneyLow);
+  const open = minBy(x => isNiche(x) ? x._sat : 999), opp = maxBy(x => isNiche(x) ? x._opp : -1);
+  $('#cmp').style.setProperty('--n', xs.length);
+  $('#cmp').innerHTML = xs.map((x, i) => {
+    const niche = isNiche(x);
+    return `<section>
+      ${niche ? `<span class="pill" data-stage="${x._stage}"><i></i>${esc(stageName(x._stage))}</span>` : `<span class="pill firm">${esc(x.firm)}</span>`}
+      <h3><a href="#${esc(x.id)}">${esc(titleOf(x))}</a></h3>
+      ${niche ? cmpRow(E ? 'How busy' : 'Crowding', `${x._sat}/100`, open[i] ? 'best' : '', x._sat, `var(--${x._stage === 'open' ? 'open' : x._stage === 'early' ? 'early' : x._stage === 'heating' ? 'heat' : 'crowd'})`) : ''}
+      ${niche ? cmpRow(E ? 'Chance' : 'Opportunity', `${x._opp}/100`, opp[i] ? 'best' : '', x._opp, 'var(--ink)') : ''}
+      ${cmpRow(E ? 'Start alone' : 'To start alone', costOf(x), cheap[i] ? 'best' : '')}
+      ${x.costs?.team ? cmpRow(E ? 'With help' : 'With a team', x.costs.team) : ''}
+      ${cmpRow('First money', timeOf(x))}
+      ${cmpRow(E ? 'Rules' : 'Regulation', E ? (REG_SIMPLE[x.starter?.regulation] || '—') : (REG[x.starter?.regulation] || '—'))}
+      ${cmpRow('Where', /global|world/i.test(x.region || 'Global') ? (E ? 'Anywhere' : 'Global') : x.region)}
+      ${x.format ? cmpRow('Type', x.format) : ''}
+    </section>`;
+  }).join('');
+  $('#cmp-note').textContent = E ? 'A tick shows the best in each row.' : 'A tick marks the best value in each row. Costs are rough estimates to the first paying customer.';
+  requestAnimationFrame(() => requestAnimationFrame(() => $$('#cmp .bar i').forEach(i => { i.style.width = i.dataset.w + '%'; })));
+}
+let cmpLast = null;
+function openCompare(ids) {
+  const xs = [...new Set(ids)].map(itemById).filter(Boolean).slice(0, 3);
+  if (xs.length < 2) { toast('Pick at least 2 ideas to compare.'); return 0; }
+  cmpLast = document.activeElement;
+  $('#cmpback').hidden = false; lock();
+  paintCompare(xs);
+  $('#cmp-close').focus({ preventScroll: true });
+  return xs.length;
+}
+function closeCompare() { $('#cmpback').hidden = true; unlock(); if (cmpLast && document.contains(cmpLast)) cmpLast.focus({ preventScroll: true }); }
+$('#cmp-close').addEventListener('click', closeCompare);
+$('#cmpback').addEventListener('click', e => { if (e.target.id === 'cmpback') closeCompare(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#cmpback').hidden) closeCompare(); });
+$('#cmp-saved').addEventListener('click', () => openCompare([...saved].reverse()));
+function paintCmpSaved() { $('#cmp-saved').hidden = [...saved].filter(itemById).length < 2; }
+
+/* ── Your plan: a step list with tick boxes ── */
+let plan = store.get('da.plan', null), planLoaded = false;
+async function loadPlan() {
+  if (planLoaded || !Store.cloud) return;
+  planLoaded = true;
+  const d = await Store.get('plan');
+  if (d && Array.isArray(d.steps)) { plan = d; store.set('da.plan', plan); paintPlan(); }
+}
+function savePlan() { store.set('da.plan', plan); if (plan) Store.put('plan', plan); else Store.del('plan'); }
+function paintPlan(animate) {
+  const el = $('#plan');
+  if (!plan || !Array.isArray(plan.steps) || !plan.steps.length) { el.hidden = true; el.innerHTML = ''; return; }
+  const done = plan.steps.filter(s => s.done).length, n = plan.steps.length, pct = Math.round(done / n * 100);
+  const x = plan.ideaId && itemById(plan.ideaId);
+  el.hidden = false;
+  el.innerHTML = `<h2 id="plan-title">${esc(plan.title || 'Your plan')}</h2>
+    <p class="sub">${x ? `For <a href="#${esc(x.id)}">${esc(titleOf(x))}</a> · ` : ''}${done} of ${n} done</p>
+    <div class="prog" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Plan progress"><i style="width:${animate ? 0 : pct}%"></i></div>
+    <ol>${plan.steps.map((s, i) => `<li class="${s.done ? 'done' : ''}"><label><input type="checkbox" data-pstep="${i}" ${s.done ? 'checked' : ''}><span>${esc(s.text)}</span><small>${esc(s.when || '')}</small></label></li>`).join('')}</ol>
+    <div class="acts"><button class="linkbtn" type="button" id="plan-clear">Remove this plan</button></div>`;
+  if (animate) { reveal(el.querySelector('ol')); requestAnimationFrame(() => requestAnimationFrame(() => { const b = el.querySelector('.prog i'); if (b) b.style.width = pct + '%'; })); }
+}
+$('#plan').addEventListener('change', e => {
+  const i = e.target.dataset.pstep; if (i == null || !plan) return;
+  plan.steps[+i].done = e.target.checked; savePlan(); paintPlan();
+  if (plan.steps.every(s => s.done)) toast('Every step done. Nice work.');
+});
+$('#plan').addEventListener('click', e => {
+  if (e.target.id !== 'plan-clear') return;
+  if (e.target.dataset.sure !== '1') { e.target.dataset.sure = '1'; e.target.textContent = 'Tap again to remove'; return; }
+  plan = null; savePlan(); paintPlan();
+});
+function planFromIdea(x) {
+  const k = x.starter || {}, s = x.simple || {}, E = simpleOn();
+  const tests = (x.validate || []).slice(0, 3).map(t => ({ text: t, when: 'Week 1' }));
+  const steps = (E && (s.steps || []).length ? s.steps : (k.firstSteps || s.steps || [])).slice(0, 6).map((t, i) => ({ text: t, when: i < 2 ? 'Weeks 2–3' : 'Month 2' }));
+  return { title: 'Your launch plan', ideaId: x.id, steps: [...tests, ...steps].map(t => ({ ...t, done: false })), at: new Date().toISOString() };
+}
+$('#main').addEventListener('click', e => {
+  const b = e.target.closest('#detail [data-act=plan]'); if (!b) return;
+  const x = itemById(currentId); if (!x) return;
+  plan = planFromIdea(x); savePlan();
+  toast('Plan made. Find it under For you.');
+  location.hash = 'foryou';
+  setTimeout(() => { const el = $('#plan'); if (el && !el.hidden) { paintPlan(true); spot(el); } }, 160);
+});
+$('#main').addEventListener('click', e => {
+  const b = e.target.closest('#detail [data-act=compare]'); if (!b) return;
+  const others = [...saved].filter(id => id !== currentId && itemById(id)).reverse().slice(0, 2);
+  if (!others.length) { toast('Save another idea first, then compare them.'); return; }
+  openCompare([currentId, ...others]);
+});
+
+/* ── AI controls: cards in the chat, compare, highlight, drive every page ── */
+function miniCardHTML(x) {
+  const niche = isNiche(x);
+  return `<button type="button" class="minicard" data-goto="${esc(x.id)}" ${niche ? `data-stage="${x._stage}"` : ''}><b>${esc(titleOf(x))}</b><small>${esc(niche ? `${stageName(x._stage)} · ${costOf(x)} to start` : `${x.firm} · ${costOf(x)} to start`)}</small>${niche ? `<em>${x._opp}</em>` : ''}</button>`;
+}
+$('#log').addEventListener('click', e => {
+  const g = e.target.closest('[data-goto]'); if (!g) return;
+  location.hash = g.dataset.goto;
+  if (!docked()) closeAdvisor();
+});
+const SECTIONS = { costs: '#d-costs', steps: '#d-start', test: '#d-test', evidence: '#detail details[data-k=evidence]', competitors: '#detail details[data-k=build]', scores: '#detail details[data-k=scores]', history: '#detail details[data-k=history]', needs: '#d-needs' };
+const brief = x => isNiche(x)
+  ? { id: x.id, name: x.name, stage: stageLabel(x._stage), saturation: x._sat, opportunity: x._opp, cost: costOf(x), free: isFree(x) }
+  : { id: x.id, title: x.title, firm: x.firm, cost: costOf(x), free: isFree(x) };
+
+function extraTools(notes) {
+  const ids = a => (Array.isArray(a) ? a : []).map(v => String(v || '').trim()).filter(id => itemById(id));
+  return [{
+    name: 'show_cards',
+    description: 'Show 1 to 5 ideas, niches or reports as clickable cards inside the chat, animated in under your message. Use it whenever you name specific entries so the person can open them in one tap. Returns how many were shown.',
+    inputSchema: { type: 'object', properties: { ids: { type: 'array', maxItems: 5, items: { type: 'string' } } }, required: ['ids'] },
+    execute: ({ ids: list }) => {
+      const xs = ids(list).slice(0, 5).map(itemById);
+      if (!xs.length) throw new Error('None of those ids exist.');
+      const bub = $$('#log .msg.bot').pop(), el = document.createElement('div');
+      el.className = 'minicards'; el.innerHTML = xs.map(miniCardHTML).join('');
+      if (bub) bub.after(el); else $('#log').appendChild(el);
+      stickBottom();
+      return { shown: xs.length };
+    }
+  }, {
+    name: 'compare_ideas',
+    description: 'Open a side-by-side comparison of 2 or 3 entries on the page: crowding, opportunity, cost alone and with a team, time to first money, rules, region. Animated. Returns what was compared.',
+    inputSchema: { type: 'object', properties: { ids: { type: 'array', minItems: 2, maxItems: 3, items: { type: 'string' } } }, required: ['ids'] },
+    execute: ({ ids: list }) => {
+      const good = ids(list);
+      if (good.length < 2) throw new Error('Need at least 2 valid ids.');
+      openCompare(good);
+      notes.push('Opened a side-by-side comparison');
+      return { compared: good.slice(0, 3).map(id => brief(itemById(id))) };
+    }
+  }, {
+    name: 'point_to',
+    description: 'On the idea page that is open, scroll to one section and make it glow so the person sees what you mean. Sections: costs (what it costs alone and with a team), steps (how to start), test (cheap tests this week), needs (licences, skills, tools), evidence, competitors, scores, history. Open the idea first with open_report.',
+    inputSchema: { type: 'object', properties: { section: { type: 'string', enum: Object.keys(SECTIONS) } }, required: ['section'] },
+    execute: ({ section }) => {
+      if (VIEW !== 'detail') throw new Error('No idea page is open. Call open_report first.');
+      const el = $(SECTIONS[section] || '');
+      if (!el) throw new Error('That section is not on this page.');
+      setTimeout(() => spot(el), 60);
+      if (!docked()) closeAdvisor();
+      notes.push({ text: 'Highlighted it on the page', view: 'report' });
+      return { highlighted: section };
+    }
+  }, {
+    name: 'show_ideas',
+    description: 'Switch the screen to the Ideas page and filter it. track: online, local, wild or all. cost: free (can start with $0, often just an AI subscription), u1k, 1-5k, 5-50k (each means "under"). format: a type such as "Mobile app", "Browser extension", "AI tool", "Plugin or bot", "Online service", "Local service". Returns how many show and the first few.',
+    inputSchema: { type: 'object', properties: {
+      track: { type: 'string', enum: ['online', 'local', 'wild', 'all'] },
+      cost: { type: 'string', enum: ['', 'free', 'u1k', '1-5k', '5-50k'] },
+      format: { type: 'string' },
+      sort: { type: 'string', enum: ISORTS.map(o => o[0]) },
+      search: { type: 'string' }
+    } },
+    execute: inp => {
+      inp = inp || {};
+      if (inp.track) IF.track = inp.track;
+      if (inp.cost != null) IF.cost = LRANK[inp.cost] != null ? inp.cost : '';
+      IF.format = inp.format != null ? String(inp.format) : inp.track ? '' : IF.format;
+      if (inp.sort && ISORTS.some(o => o[0] === inp.sort)) IF.sort = inp.sort;
+      IF.q = inp.search != null ? String(inp.search).slice(0, 80) : '';
+      $('#iq').value = IF.q; $('#i-sort').value = IF.sort; saveIF();
+      if (VIEW !== 'ideas') location.hash = 'ideas'; else renderIdeas();
+      setTimeout(() => { reveal('#igrid'); $('#itracks')?.scrollIntoView({ block: 'start', behavior: calm() ? 'auto' : 'smooth' }); }, 120);
+      if (!docked()) closeAdvisor();
+      const list = ideaList();
+      notes.push({ text: `Showing ${list.length} idea${list.length === 1 ? '' : 's'}`, view: 'ideas' });
+      return { showing: list.length, first: list.slice(0, 8).map(brief) };
+    }
+  }, {
+    name: 'spin_generator',
+    description: 'Spin the idea generator on the Ideas page (it only picks uncrowded ideas) and show the result with an animation. Optional track (any, online, local, wild) and budget (free, u1k, 1-5k, 5-50k). Returns the idea it landed on.',
+    inputSchema: { type: 'object', properties: { track: { type: 'string', enum: ['any', 'online', 'local', 'wild'] }, budget: { type: 'string', enum: ['', 'free', 'u1k', '1-5k', '5-50k'] } } },
+    execute: inp => {
+      inp = inp || {};
+      if (inp.track) GEN.track = inp.track;
+      if (inp.budget != null) GEN.budget = LRANK[inp.budget] != null ? inp.budget : '';
+      store.set('da.gen', GEN); genSeen = [];
+      if (VIEW !== 'ideas') location.hash = 'ideas';
+      spin();
+      setTimeout(() => spot($('#gen-out')), 140);
+      if (!docked()) closeAdvisor();
+      if (!genPick) return { result: 'No idea matches those choices.' };
+      notes.push({ text: 'Spun the generator: ' + titleOf(genPick), view: 'ideas' });
+      return { idea: brief(genPick), oneLiner: genPick.oneLiner };
+    }
+  }, {
+    name: 'check_idea',
+    description: 'Run the person\'s idea through the Idea Checker page and show the verdict there. It matches the idea against every niche, report and startup on the site and flags famous crowded markets. Returns the verdict and the closest matches. You can add your own judgement after.',
+    inputSchema: { type: 'object', properties: { idea: { type: 'string', description: 'The idea in one or two sentences' } }, required: ['idea'] },
+    execute: ({ idea }) => {
+      const text = String(idea || '').trim().slice(0, 600);
+      if (text.length < 8) throw new Error('Describe the idea in a sentence.');
+      if (VIEW !== 'check') location.hash = 'check';
+      $('#ck-text').value = text;
+      setTimeout(() => { runCheck(text); spot($('#ck-out')); }, 120);
+      if (!docked()) closeAdvisor();
+      const hits = similar(text), famous = crowdedOf(text), v = famous ? 'skip' : verdictOf(hits);
+      notes.push({ text: 'Checked the idea: ' + VERDICTS[v][1], view: 'check' });
+      return { verdict: VERDICTS[v][1], famousCrowdedMarket: famous || null, closest: hits.slice(0, 4).map(h => ({ kind: h.kind, match: Math.round(h.s * 100), name: h.x.name || h.x.title, id: h.x.id })) };
+    }
+  }, {
+    name: 'show_startups',
+    description: 'Switch the screen to the Startup Radar. kind: copy (recently funded startups to copy where you live) or revive (dead startups worth bringing back). online: true for ones that can run fully online. Returns the first few.',
+    inputSchema: { type: 'object', properties: { kind: { type: 'string', enum: ['copy', 'revive'] }, online: { type: 'boolean' }, search: { type: 'string' } } },
+    execute: inp => {
+      inp = inp || {};
+      if (inp.kind) SF.kind = inp.kind;
+      if (inp.online != null) SF.online = !!inp.online;
+      SF.q = inp.search != null ? String(inp.search).slice(0, 80) : '';
+      if ($('#sq')) $('#sq').value = SF.q;
+      store.set('da.sfilters', { kind: SF.kind, online: SF.online });
+      if (VIEW !== 'startups') location.hash = 'startups'; else renderStartups();
+      setTimeout(() => reveal('#sgrid'), 140);
+      if (!docked()) closeAdvisor();
+      const list = startupList();
+      notes.push({ text: 'Opened the Startup Radar', view: 'startups' });
+      return { showing: list.length, first: list.slice(0, 8).map(s => ({ name: s.name, what: s.what, country: s.country, cost: s.cost })) };
+    }
+  }, {
+    name: 'save_ideas',
+    description: 'Save one or more ideas, niches or reports to the person\'s Saved list (For you page) when they ask you to keep them.',
+    inputSchema: { type: 'object', properties: { ids: { type: 'array', maxItems: 10, items: { type: 'string' } } }, required: ['ids'] },
+    execute: ({ ids: list }) => {
+      const good = ids(list);
+      good.forEach(id => saved.add(id));
+      store.set('da.saved', [...saved]); paintSavedCount();
+      $$('[data-star]').forEach(b => { if (saved.has(b.dataset.star)) b.setAttribute('aria-pressed', 'true'); });
+      if (good.length) notes.push(`Saved ${good.length} idea${good.length === 1 ? '' : 's'} to For you`);
+      return { saved: good.length };
+    }
+  }, {
+    name: 'set_plan',
+    description: 'Put a step-by-step plan on the person\'s For you page as a checklist they can tick off (saved for them), and show it with an animation. Use it when they decide to start something. 4 to 12 short steps, each with an optional "when" like "Day 1", "Week 2". Replaces any earlier plan.',
+    inputSchema: { type: 'object', properties: {
+      title: { type: 'string' }, idea_id: { type: 'string' },
+      steps: { type: 'array', minItems: 2, maxItems: 12, items: { type: 'object', properties: { text: { type: 'string' }, when: { type: 'string' } }, required: ['text'] } }
+    }, required: ['title', 'steps'] },
+    execute: ({ title, idea_id, steps }) => {
+      const st = (Array.isArray(steps) ? steps : []).map(s => ({ text: String(s && s.text || '').slice(0, 200), when: String(s && s.when || '').slice(0, 24), done: false })).filter(s => s.text).slice(0, 12);
+      if (st.length < 2) throw new Error('Give at least 2 steps.');
+      plan = { title: String(title || 'Your plan').slice(0, 100), ideaId: itemById(String(idea_id || '')) ? String(idea_id) : null, steps: st, at: new Date().toISOString() };
+      savePlan();
+      if (VIEW !== 'foryou') location.hash = 'foryou';
+      setTimeout(() => { paintPlan(true); spot($('#plan')); }, 160);
+      notes.push({ text: `Put a ${st.length}-step plan on your page`, view: 'plan' });
+      return { steps: st.length };
+    }
+  }];
 }
 /* ── Advisor ─────────────────────────── */
 let sample = null, toolsOk = false, advReady = false, advChecked = false;
@@ -2353,9 +2855,11 @@ const docked = () => window.innerWidth >= 1100;
 window.addEventListener('resize', () => { if (VIEW === 'home' && loaded) renderPlot(); });
 function viewOnPage(what) {
   if (!docked()) closeAdvisor();
-  const target = { shelf: 'foryou', grid: 'reports', radar: 'niches' }[what];
+  const target = { shelf: 'foryou', plan: 'foryou', grid: 'reports', radar: 'niches', ideas: 'ideas', check: 'check', startups: 'startups' }[what];
   if (target && VIEW !== target) location.hash = target;
   if (what === 'shelf') setTimeout(showShelf, 120);
+  if (what === 'plan') setTimeout(() => spot($('#plan')), 160);
+  if (what === 'check') setTimeout(() => spot($('#ck-out')), 160);
 }
 function startFind() {
   newChat(null);
@@ -2505,10 +3009,10 @@ function rules() {
   const act = activeNiches();
   const nIndex = act.slice().sort((a, b) => b._opp - a._opp || a._sat - b._sat).slice(0, TOP_NICHES).map(n => `${n.id} | ${n.sector} | ${n.region || 'Global'} | ${stageLabel(n._stage)} sat:${n._sat} opp:${n._opp}${(n.todo || []).length ? ' (provisional)' : ''} | ${costOf(n)} reg:${n.starter?.regulation || '?'} | ${n.name} | ${n.simple?.headline || ''}`).join('\n');
   const archived = NICHES.length - act.length;
-  return `You are the AI advisor ("Ask AI") inside the Disruption Almanac website. It has two sections:
+  return `You are the AI advisor ("Ask AI") inside the Disruption Almanac website. Besides an Ideas page (the ideas below sorted into online, local and wild tracks, plus an uncrowded-idea generator), an Idea Checker, a Startup Radar (funded startups to copy, dead ones to bring back) and a For you page, it has two research sections:
 1. The Reports: ${ALL.length} reports from consulting firms, research houses and investors about markets being disrupted, with the early-stage startups building in each and a starter kit for founders.
 2. The Niche Radar: ${act.length} specific, still-unsaturated niches (a customer, a problem and a way to solve it), each scored from verified evidence for demand and crowding, and re-checked when the catalogue is updated${RADAR.checked ? ` (last scan ${RADAR.checked})` : ''}.${archived ? ` ${archived} more got crowded and sit in the archive.` : ''}
-The person using it wants to find the business that's best for them and start it. Today is ${today()}. Their screen is showing ${({ home: 'the home page', niches: 'the Niche Radar list', reports: 'the Reports list', foryou: 'their For you page (AI picks and saved ideas)', detail: 'an idea page' })[VIEW] || 'the home page'}.
+The person using it wants to find the business that's best for them and start it. Today is ${today()}. Their screen is showing ${({ home: 'the home page', ideas: 'the Ideas page (idea vault and generator)', check: 'the Idea Checker', startups: 'the Startup Radar', niches: 'the Niche Radar list', reports: 'the Reports list', foryou: 'their For you page (plan, AI picks and saved ideas)', detail: 'an idea page' })[VIEW] || 'the home page'}.
 
 About the person (their profile; anything missing is unknown):
 ${aboutPerson()}
@@ -2520,16 +3024,22 @@ How to help:
 - When asked what it takes to start: cover legal structure, every licence, permit and registration with the real regulator names for their country, startup costs as ranges in their currency, skills, team, tools, timeline, pricing and how to win the first customers. Tell them to confirm licences with the official source.
 - Use real numbers where you know them, as ranges, and say plainly when you're unsure. Never invent statistics, and never attribute a figure to a report or niche unless it appears in its entry.
 - Niche Radar scoring: Saturation (0-100) adds four crowding scores of 1-5: dedicated competitors, venture funding in the last 24 months, big incumbents, and crowded search results, ads and marketplaces. Opportunity (0-100) is 55% demand (demand, pain, timing) and 45% openness (100 minus saturation). Stages: Wide open 0-25, Early 26-45, Heating up 46-65, Crowded 66+. When someone wants an idea with little competition, start from the radar and quote its scores. Some niches list checks still to run (stillToVerify, e.g. a funding search); when you recommend one of those, say its scores are provisional until those checks run. You may brainstorm niches that are not on the radar, but say clearly that they are unverified ideas the radar has not checked.
+- Start costs: each idea shows two prices. "Just you" is the cash one person needs to reach the first paying customer, doing the work themselves with AI tools; it leaves out an AI subscription they may already pay for (about $20 a month, like Claude Pro). "With a team" is the cost if they pay others (developers, designers, staff). "Free" means $0 to the first customer; "Free with AI" means $0 once they have an AI tool. ${profile.ai === 'yes' ? 'This person already pays for an AI tool, so AI-path ideas cost them nothing extra.' : profile.ai === 'no' ? 'This person does not pay for an AI tool yet: add about $20 a month where AI does the work.' : 'You do not know if they pay for an AI tool; ask when it changes the answer.'} When cost comes up, give both paths in a short list. Be realistic: never call something free if it needs paid licences, insurance, stock or equipment.
 - You can answer any other question too: business, marketing, fundraising, money basics, tech, anything.
 - Point to entries by name when useful.${toolsOk ? `
 - You can control the page they are looking at:
   - show_on_page puts your picks on their "For you" page under "Picked by AI" and takes them there, each with a one-line reason tailored to them. Picks can mix reports (ids r-...) and radar niches (ids n-...).
+  - Show, don't just tell. Act on the screen first, then explain in a few lines. Every action animates on screen.
+  - show_cards puts clickable idea cards right inside your chat message. Use it whenever you name 1 to 5 specific ideas.
+  - show_ideas opens the Ideas page filtered by track, cost (free, u1k, 1-5k, 5-50k), type (e.g. Mobile app, Browser extension, AI tool) or search. spin_generator spins the uncrowded-idea generator. check_idea runs their own idea through the Idea Checker and shows the verdict. show_startups opens the Startup Radar.
+  - compare_ideas opens a side-by-side comparison of 2 or 3 ideas. point_to scrolls the open idea page to one section (costs, steps, test, needs, evidence, competitors, scores, history) and makes it glow.
+  - save_ideas saves ideas to their For you page. set_plan puts a step-by-step launch checklist on their For you page that they tick off; use it once they pick an idea.
   - open_report opens one report or niche page. set_filters switches to the Reports list and narrows it. show_radar switches to the Niche Radar and filters or sorts it (stage, sector, cost, newest found, getting crowded fastest).
 - FINDING THINGS: when they ask you to find a business, a niche, ideas, or reports for them, ask first. Unless their profile and this chat already tell you their budget, country, age, interests or skills, and time, reply with at most 3 short questions in one message and do NOT call show_on_page yet. Once they answer (or if you already know enough), call show_on_page with 3 to 8 picks (radar niches are usually the best answer when they want little competition), then summarise in chat in a few lines and invite follow-up. When they ask to see one, use open_report.
 - The catalogue is large and keeps growing, and the indexes below only show the ${NEWEST_REPORTS} newest reports and the ${TOP_NICHES} best-scoring niches. Before you pick or recommend anything, call search_catalog (several times with different words if useful) to find entries that match the person's interests, skills, country and budget across the whole catalogue.
 - Use get_report to read a report or niche in full (stats, startups or competitors, evidence, scores, history, starter kit) before discussing it in depth.
 - Memory: when they tell you something lasting about themselves (situation, constraints, skills, preferences, goals, decisions), call remember with one short third-person fact so future chats know it. Don't save passwords, account numbers or ID numbers. When they state their country, age bracket, budget, time or risk appetite, also call update_profile so the page filters for them. Mention briefly when you've saved something.` : ''}
-${simpleOn() ? `- SIMPLE MODE IS ON. This person is likely young (Gen Z, often from Instagram) and English may not be their first language. Use simple English (about B1 level): short sentences, everyday words, no jargon (explain any needed term in brackets). Friendly, casual, encouraging. A few emojis are fine. Keep answers under about 150 words unless they ask for more. If they write in another language, answer in that language.
+${simpleOn() ? `- SIMPLE MODE IS ON. Write so a 15-year-old understands on first read: short sentences, everyday words, no jargon (explain any needed term in a few words). Clear, calm and friendly. No slang and no emojis. Keep answers under about 120 words unless they ask for more.
 - Style: very short paragraphs and bullet points.` : `- Style: plain, direct, warm, no fluff. Short markdown: ### headings, bullet lists, **bold** key terms, tables only for budgets or comparisons. Stay under about 350 words unless they ask for a full plan or more depth. If they write in another language, answer in that language.`}
 
 Report index, ${Math.min(NEWEST_REPORTS, ALL.length)} newest of ${ALL.length} (id | firm | published | sector | region | cost to start & regulation | title | simple headline):
@@ -2543,13 +3053,13 @@ ${chat.focus ? `\nThe person is currently looking at this ${isNiche(chat.focus) 
 function searchCatalog(inp) {
   const kind = ['reports', 'niches'].includes(inp.kind) ? inp.kind : 'both';
   const terms = String(inp.query || '').toLowerCase().split(/[^a-z0-9$£€-]+/).filter(t => t.length > 2 && !STOP.has(t)).map(t => t.length > 5 ? t.slice(0, t.length - 1) : t);
-  const capMax = CAP_ORDER[inp.max_capital], REGS = { light: 0, moderate: 1, heavy: 2 }, regMax = REGS[inp.max_regulation];
+  const REGS = { light: 0, moderate: 1, heavy: 2 }, regMax = REGS[inp.max_regulation];
   const pool = [...(kind !== 'reports' ? activeNiches() : []), ...(kind !== 'niches' ? ALL : [])];
   const out = [];
   for (const x of pool) {
     const st = x.starter || {};
     if (inp.sector && x.sector !== inp.sector) continue;
-    if (capMax != null && (CAP_ORDER[st.capital] ?? 9) > capMax) continue;
+    if (inp.max_capital && !levelFits(x, inp.max_capital)) continue;
     if (regMax != null && (REGS[st.regulation] ?? 9) > regMax) continue;
     if (inp.country && !regionFits(x.region, String(inp.country))) continue;
     if (inp.stage && (!isNiche(x) || x._stage !== inp.stage)) continue;
@@ -2564,13 +3074,13 @@ function searchCatalog(inp) {
   out.sort((a, b) => b[0] - a[0]);
   const n = Math.min(20, Math.max(1, Math.round(+inp.limit) || 12));
   return { totalMatches: out.length, results: out.slice(0, n).map(([, x]) => isNiche(x)
-    ? { id: x.id, kind: 'niche', name: x.name, oneLiner: x.oneLiner, sector: x.sector, region: x.region || 'Global', stage: stageLabel(x._stage), saturation: x._sat, opportunity: x._opp, cost: costOf(x), regulation: x.starter?.regulation, provisional: !!(x.todo || []).length }
-    : { id: x.id, kind: 'report', title: x.title, firm: x.firm, published: x.published, sector: x.sector, region: x.region || 'Global', idea: x.simple?.headline, cost: costOf(x), regulation: x.starter?.regulation }) };
+    ? { id: x.id, kind: 'niche', name: x.name, oneLiner: x.oneLiner, sector: x.sector, region: x.region || 'Global', stage: stageLabel(x._stage), saturation: x._sat, opportunity: x._opp, cost: costOf(x), withTeam: x.costs?.team, regulation: x.starter?.regulation, provisional: !!(x.todo || []).length }
+    : { id: x.id, kind: 'report', title: x.title, firm: x.firm, published: x.published, sector: x.sector, region: x.region || 'Global', idea: x.simple?.headline, cost: costOf(x), withTeam: x.costs?.team, regulation: x.starter?.regulation }) };
 }
 
 function tools(notes) {
   const enumOf = l => l.map(x => x[0]).filter(Boolean);
-  return [{
+  const base = [{
     name: 'get_report',
     description: 'Read one entry in full. Works for reports (ids r-...: summary, verified stats, startups, openings, starter kit) and Niche Radar niches (ids n-...: scores and reasons, demand signals with sources, competitors, history, entry kit). Input: the id from an index. Returns JSON.',
     inputSchema: { type: 'object', properties: { id: { type: 'string', description: 'Report or niche id from the indexes' } }, required: ['id'] },
@@ -2582,7 +3092,7 @@ function tools(notes) {
       query: { type: 'string', description: 'A few keywords, e.g. "pet care", "AI tools for dentists", "solar installation"' },
       kind: { type: 'string', enum: ['both', 'niches', 'reports'] },
       sector: { type: 'string', enum: SECTORS },
-      max_capital: { type: 'string', enum: ['low', 'medium', 'high'], description: 'low = under $50k to first customer, medium = under $500k' },
+      max_capital: { type: 'string', enum: ['free', 'u1k', '1-5k', '5-50k'], description: 'Most cash one person needs to reach the first paying customer: free = $0 (an AI subscription they already pay for is fine), u1k = under $1k, 1-5k = under $5k, 5-50k = under $50k' },
       max_regulation: { type: 'string', enum: ['light', 'moderate', 'heavy'] },
       country: { type: 'string', description: 'Only entries that apply in this country (global ones included)' },
       stage: { type: 'string', enum: ['open', 'early', 'heating', 'crowded'], description: 'Niches only' },
@@ -2628,7 +3138,7 @@ function tools(notes) {
       clear: { type: 'boolean' },
       search: { type: 'string', description: 'Keywords, e.g. "robots" or "farm"' },
       sector: { type: 'string', enum: ['', ...SECTORS] },
-      capital: { type: 'string', enum: ['', 'low', 'medium', 'high'], description: 'low = under $50k, medium = $50k-$500k, high = $500k+' },
+      capital: { type: 'string', enum: ['', 'free', 'u1k', '1-5k', '5-50k'], description: 'Most cash to start alone: free = $0, u1k = under $1k, 1-5k = under $5k, 5-50k = under $50k' },
       regulation: { type: 'string', enum: ['', 'light', 'moderate', 'heavy'] },
       published: { type: 'string', enum: ['', '3', '6', '12'], description: 'Months' },
       sort: { type: 'string', enum: RSORTS.map(o => o[0]) }
@@ -2656,7 +3166,7 @@ function tools(notes) {
       search: { type: 'string', description: 'Keywords, e.g. "dentists" or "India"' },
       sector: { type: 'string', enum: ['', ...SECTORS] },
       stage: { type: 'string', enum: ['', 'open', 'early', 'heating', 'crowded', 'archived'], description: 'open = Wide open (saturation 0-25), early = 26-45, heating = 46-65, crowded = 66+, archived = niches that got crowded' },
-      capital: { type: 'string', enum: ['', 'low', 'medium', 'high'], description: 'low = under $50k, medium = $50k-$500k, high = $500k+' },
+      capital: { type: 'string', enum: ['', 'free', 'u1k', '1-5k', '5-50k'], description: 'Most cash to start alone: free = $0, u1k = under $1k, 1-5k = under $5k, 5-50k = under $50k' },
       regulation: { type: 'string', enum: ['', 'light', 'moderate', 'heavy'] },
       found_within_days: { type: 'string', enum: ['', '7', '30'] },
       sort: { type: 'string', enum: NSORTS.map(o => o[0]), description: 'opp = best opportunity, open = least crowded, demand = strongest demand, fit = best fit for the person, capital = least capital first, new = newest found, rising = getting crowded fastest' }
@@ -2700,10 +3210,11 @@ function tools(notes) {
       age: { type: 'string', enum: enumOf(AGES), description: 'Age bracket' },
       budget: { type: 'string', enum: enumOf(BUDGETS), description: 'Money they can put in: u1k, 1-10k, 10-50k, 50-250k, 250k+' },
       time: { type: 'string', enum: enumOf(TIMES), description: 'side = a few hours a week, part = 10-25h, full = full-time' },
-      risk: { type: 'string', enum: enumOf(RISKS) }
+      risk: { type: 'string', enum: enumOf(RISKS) },
+      ai: { type: 'string', enum: ['yes', 'no'], description: 'Whether they already pay for an AI tool such as Claude, ChatGPT or Cursor' }
     } },
     execute: async (input) => {
-      const ok = { country: COUNTRIES.map(c => c[0]), age: enumOf(AGES), budget: enumOf(BUDGETS), time: enumOf(TIMES), risk: enumOf(RISKS) };
+      const ok = { country: COUNTRIES.map(c => c[0]), age: enumOf(AGES), budget: enumOf(BUDGETS), time: enumOf(TIMES), risk: enumOf(RISKS), ai: ['yes', 'no'] };
       const changed = [];
       for (const k of Object.keys(ok)) {
         const v = input && input[k] != null ? String(input[k]) : null;
@@ -2713,6 +3224,7 @@ function tools(notes) {
       return { updated: changed };
     }
   }];
+  return [...base, ...extraTools(notes)];
 }
 
 function addMsg(role, html) {
