@@ -3,3 +3,4 @@
 .sync.log
 .DS_Store
 .sync.launchd.log
+.almanac_orig.json

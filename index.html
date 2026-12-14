@@ -1,4 +1,4 @@
-<!doctype html><html lang="en" class="noai"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Disruption Almanac</title><meta name="description" content="Startable business ideas from consulting and research reports on disrupted industries, plus a Niche Radar of niches with growing demand and few competitors. Updated every hour."><meta property="og:title" content="Disruption Almanac"><meta property="og:description" content="Startable business ideas from consulting and research reports on disrupted industries, plus a Niche Radar of niches with growing demand and few competitors. Updated every hour."><meta property="og:type" content="website"><meta name="theme-color" content="#ffffff"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23111827%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%279%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%272.5%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%273%27 fill=%27%23fff%27/%3E%3C/svg%3E"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}.noai #fab,.noai #advisor,.noai .asksec,.noai [data-act="advisor"],.noai #shelf,.noai #p-memory,.noai .ai-only{display:none!important}</style></head><body><link rel="preconnect" href="https://fonts.googleapis.com">
+<!doctype html><html lang="en" class="noai"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Disruption Almanac</title><meta name="description" content="Startable business ideas from consulting and research reports on disrupted industries, plus a Niche Radar of niches with growing demand and few competitors, an idea generator, an idea checker and a Startup Radar."><meta property="og:title" content="Disruption Almanac"><meta property="og:description" content="Startable business ideas from consulting and research reports on disrupted industries, plus a Niche Radar of niches with growing demand and few competitors, an idea generator, an idea checker and a Startup Radar."><meta property="og:type" content="website"><meta name="theme-color" content="#ffffff"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23111827%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%279%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%272.5%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%273%27 fill=%27%23fff%27/%3E%3C/svg%3E"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}.noai #fab,.noai #advisor,.noai .asksec,.noai [data-act="advisor"],.noai #shelf,.noai #p-memory,.noai .ai-only{display:none!important}</style></head><body><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
 <style>
@@ -12,8 +12,7 @@
   --f:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--fh:'Space Grotesk','Inter',system-ui,sans-serif;
   --gut:max(20px,4vw,env(safe-area-inset-left,0px));--max:1200px;--adv:420px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-[hidden]{display:none!important}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
 body.locked{overflow:hidden}
@@ -472,14 +471,102 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
 .more{display:flex;flex-direction:column;align-items:center;gap:8px;margin:28px 0 8px}
 .more .btn{min-width:200px;justify-content:center}
 .more span{font-size:13px;color:var(--ink3)}
-</style>
 
+/* ── ideas, generator, checker, startups ── */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap.narrow{max-width:860px}
+.twocol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+.toplist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.toplist a{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;text-decoration:none;border:1px solid var(--line);background:var(--card)}
+.toplist a:hover{border-color:var(--line2);box-shadow:var(--sh)}
+.toplist .rk{font-family:var(--fh);font-weight:700;font-size:18px;color:var(--ink3);text-align:center}
+.toplist li:nth-child(-n+3) .rk{color:var(--acc)}
+.toplist .nm b{display:block;font-weight:600;font-size:15px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toplist .nm small{display:block;font-size:12.5px;color:var(--ink3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toplist .sc{font-weight:700;font-size:14px;min-width:40px;text-align:center;padding:4px 8px;border-radius:999px;background:color-mix(in srgb,var(--st) 14%,transparent);color:color-mix(in srgb,var(--st) 80%,var(--ink))}
+.gen{margin-top:26px;padding:clamp(18px,3vw,28px);border-radius:calc(var(--r) + 4px);background:var(--ice);border:1px solid var(--line)}
+.gen-head{display:flex;gap:14px;align-items:center}
+.gen-head .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--acc);color:var(--acc-ink)}
+.gen-head .ic svg{width:24px;height:24px}
+.gen-head h2{font-size:clamp(22px,2.6vw,28px)}
+.gen-head p{color:var(--ink2);font-size:15px;margin-top:2px}
+.gen-opts{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:14px}
+.gen-opts .stages{margin-top:0}
+.gen-opts .sort{flex:0 0 auto}.gen-opts .sort select{width:auto;min-width:160px}
+.gen-btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+#gen-out{margin-top:18px}
+#gen-out .gen-card{max-width:560px}
+#gen-out .gen-card.pop{animation:pop .35s ease}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+#gen-ai:not(:empty){margin-top:18px}
+.card .small,.card .angle{font-size:14.5px;color:var(--ink2);line-height:1.5}
+.card .small b,.card .angle b{color:var(--ink)}
+.card .angle{background:var(--soft);border-radius:10px;padding:10px 12px;color:var(--ink)}
+.card .mini{margin:0;padding-left:20px;font-size:14px;color:var(--ink2)}
+.card.su h3 a::after{display:none}
+.card.su a{color:var(--ink)}
+.card.aiidea{border-style:dashed}
+.ideas-head{margin-top:38px;margin-bottom:6px}
+.stages.fmts:empty{display:none}
+.stages.fmts button{min-height:34px;font-size:13px}
+.aside{margin-top:28px;color:var(--ink2);font-size:15px}
+.aside a{color:var(--acc);font-weight:600}
+.ckform{margin-top:22px;display:grid;gap:12px}
+.ckform textarea{min-height:120px;font-size:17px;padding:14px 16px;border-radius:14px}
+.ck-btns{display:flex;flex-wrap:wrap;gap:10px}
+.ckform .hint{font-size:13.5px;color:var(--ink3)}
+#ck-out{margin-top:26px}
+.verdict{padding:18px 20px;border-radius:var(--r);background:color-mix(in srgb,var(--st) 10%,var(--bg));border:1px solid color-mix(in srgb,var(--st) 35%,transparent)}
+.verdict .vt{display:block;font-family:var(--fh);font-weight:700;font-size:clamp(22px,3vw,28px);color:color-mix(in srgb,var(--st) 80%,var(--ink));margin-bottom:6px}
+.verdict p{font-size:16.5px}
+.ck-h{font-size:20px;margin:28px 0 10px}
+.ck-p{color:var(--ink2);font-size:15px;margin:-4px 0 12px}
+.hits{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.hits a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:center;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);text-decoration:none}
+.hits a:hover{border-color:var(--line2)}
+.hits .pill{grid-row:span 2}
+.hits b{font-weight:600;font-size:15px;line-height:1.3}
+.hits small{color:var(--ink3);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hits .none{color:var(--ink3)}
+.slinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.slink{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);text-decoration:none}
+.slink:hover{border-color:var(--acc)}
+.slink b{font-weight:600}
+.slink span{font-size:13.5px;color:var(--ink2)}
+.selfscore{display:grid;gap:10px}
+.ssrow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.ssrow b{display:block;font-weight:600;font-size:15px}
+.ssrow small{display:block;color:var(--ink3);font-size:13px}
+.pips5{display:flex;gap:6px;flex:none}
+.pips5 button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line2);background:var(--card);cursor:pointer;font-weight:600}
+.pips5 button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ssres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:8px;padding:16px;border-radius:var(--r);background:var(--soft)}
+.ssres span{display:block;font-size:13px;color:var(--ink3)}
+.ssres b{font-family:var(--fh);font-size:26px}
+.ssres b small{font-size:14px;color:var(--ink3)}
+.ssres .stg{font-size:20px;color:color-mix(in srgb,var(--st) 80%,var(--ink))}
+.ck-recent{margin-top:40px}
+.cklist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cklist button{width:100%;display:flex;gap:10px;align-items:center;text-align:left;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.cklist .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14.5px}
+@media (max-width:860px){
+  .twocol{grid-template-columns:minmax(0,1fr)}
+  .choices{grid-template-columns:minmax(0,1fr)}
+  .tabbar{grid-template-columns:repeat(5,1fr)}
+  .slinks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ssrow{flex-direction:column;align-items:flex-start}
+}
+</style>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#home" aria-label="Disruption Almanac, home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--ink)"/><circle cx="16" cy="16" r="9" fill="none" stroke="var(--bg)" stroke-width="2" opacity=".35"/><circle cx="16" cy="16" r="4.5" fill="none" stroke="var(--bg)" stroke-width="2" opacity=".6"/><path d="M16 16 23 9" stroke="var(--acc)" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="16" r="2" fill="var(--bg)"/></svg><span>Disruption Almanac</span></a>
     <nav class="nav" aria-label="Main">
       <a href="#home" data-nav="home">Home</a>
+      <a href="#ideas" data-nav="ideas">Ideas</a>
+      <a href="#check" data-nav="check">Check</a>
       <a href="#niches" data-nav="niches">Niches <span class="cnt" id="ct-niches"></span></a>
+      <a href="#startups" data-nav="startups">Startups</a>
       <a href="#reports" data-nav="reports">Reports <span class="cnt" id="ct-reports"></span></a>
       <a href="#foryou" data-nav="foryou">For you <span class="cnt" id="ct-foryou"></span></a>
     </nav>
@@ -489,8 +576,9 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
 </header>
 <nav class="tabbar" aria-label="Main, mobile">
   <a href="#home" data-nav="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Home</a>
-  <a href="#niches" data-nav="niches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg>Niches</a>
-  <a href="#reports" data-nav="reports"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M8.5 13h7M8.5 17h5"/></svg>Reports</a>
+  <a href="#ideas" data-nav="ideas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2V17h5v-1.2c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3z"/></svg>Ideas</a>
+  <a href="#check" data-nav="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M8.5 11l2 2 3.5-4"/></svg>Check</a>
+  <a href="#startups" data-nav="startups"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1.5 1-2 4-2 6 2 0 5-.5 6-2M14 4c3-1 6-1 6-1s0 3-1 6l-6 6-5-5 6-6zM9 10l-3 .5L4 13l3 1M14 15l-.5 3L11 20l-1-3"/><circle cx="15.5" cy="8.5" r="1.5"/></svg>Startups</a>
   <a href="#foryou" data-nav="foryou"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.5L5 21V4.5a1 1 0 0 1 1-1z"/></svg>For you<span class="cnt" id="ct-foryou-m"></span></a>
 </nav>
 
@@ -501,8 +589,8 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
       <div class="wrap hero-in">
         <div class="hero-text">
           <h1>Find a business idea before it gets crowded</h1>
-          <p class="lead full-only">We turn research from firms like McKinsey, BCG and Deloitte into business ideas, then check every day how many competitors each idea has.</p>
-          <p class="lead simple-only">We find business ideas with lots of buyers and few sellers. We check them again every day.</p>
+          <p class="lead full-only">We turn research from firms like McKinsey, BCG and Deloitte into business ideas, count the competitors for each one, and help you check your own.</p>
+          <p class="lead simple-only">We find business ideas with lots of buyers and few sellers. You can check your own idea too.</p>
         </div>
         <figure class="plot" id="plot">
           <h2 id="plot-title">The Niche Radar</h2>
@@ -514,20 +602,26 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
         <div class="choose">
           <h2>What do you want to do?</h2>
           <div class="choices">
-            <button class="choice main" id="c-help" type="button">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.9L19 9.7l-5.2 1.8L12 16.5l-1.8-5L5 9.7l5.2-1.8z"/></svg></span>
-              <b>Help me choose</b>
-              <span class="full-only">Tell us your country, age and budget. We sort every idea to fit you.</span><span class="simple-only">Tell us a little about you. We find ideas that fit.</span>
-              <span class="go">Start <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-            </button>
-            <a class="choice" href="#niches">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></span>
-              <b>Browse open niches</b>
-              <span id="c-niches">Ideas with growing demand and few competitors, checked every day.</span>
-              <span class="go">Browse <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <a class="choice main" href="#check">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M8.5 11l2 2 3.5-4"/></svg></span>
+              <b>Check my idea</b>
+              <span>Got an idea? See if it already exists, how crowded it is, and if it’s worth your time.</span>
+              <span class="go">Check <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+            <a class="choice" href="#ideas">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
+              <b>Get an idea</b>
+              <span id="c-niches">Spin the idea generator, or browse online, local and wild ideas with few competitors.</span>
+              <span class="go">Generate <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+            <a class="choice" href="#startups">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1.5 1-2 4-2 6 2 0 5-.5 6-2M14 4c3-1 6-1 6-1s0 3-1 6l-6 6-5-5 6-6zM9 10l-3 .5L4 13l3 1M14 15l-.5 3L11 20l-1-3"/><circle cx="15.5" cy="8.5" r="1.5"/></svg></span>
+              <b>Startup Radar</b>
+              <span>Funded startups you could copy where you live, and dead ones worth bringing back.</span>
+              <span class="go">Explore <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </a>
             <a class="choice" href="#reports">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M8.5 13h7M8.5 17h5"/></svg></span>
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
               <b>Read the research</b>
               <span id="c-reports">Reports from big firms on industries that are changing, each turned into a business idea.</span>
               <span class="go">Read <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
@@ -537,12 +631,18 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
       </div>
     </div>
     <div class="band">
+      <div class="wrap twocol">
+        <section aria-labelledby="iotd-title"><div class="sec-head"><div><h2 id="iotd-title">Idea of the day</h2><p>A new open idea every day.</p></div><a class="more" href="#ideas">Get another</a></div><div id="iotd"></div></section>
+        <section aria-labelledby="top10-title"><div class="sec-head"><div><h2 id="top10-title">Top 10 this week</h2><p id="top10-sub">Best chances right now.</p></div><a class="more" href="#ideas">All ideas</a></div><ol class="toplist" id="top10"></ol></section>
+      </div>
+    </div>
+    <div class="band alt">
       <div class="wrap">
         <div class="sec-head"><div><h2 class="full-only">Best open niches right now</h2><h2 class="simple-only">Best ideas right now</h2><p class="full-only">Highest opportunity score: strong demand, few competitors.</p><p class="simple-only">Lots of buyers, few sellers.</p></div><a class="more" href="#niches">See all niches →</a></div>
         <div class="grid" id="home-niches"><p class="loading">Loading…</p></div>
       </div>
     </div>
-    <div class="band alt">
+    <div class="band">
       <div class="wrap">
         <div class="sec-head"><div><h2>Newest research</h2><p class="full-only">The latest reports, each with a business idea you could start.</p><p class="simple-only">New reports, each turned into an idea.</p></div><a class="more" href="#reports">See all reports →</a></div>
         <div class="grid" id="home-reports"><p class="loading">Loading…</p></div>
@@ -550,12 +650,12 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
     </div>
     <div class="band">
       <div class="wrap">
-        <div class="sec-head"><h2>How it stays up to date</h2></div>
+        <div class="sec-head"><h2>How we check ideas</h2></div>
         <div class="howgrid">
-          <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5"/></svg></span><b>New reports every week</b><p>Every Monday we look for new research and check each report on the publisher’s own website.</p></div>
-          <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>Niches checked every day</b><p>Every morning we re-check niches for new competitors and funding, and add new ones that pass.</p></div>
-          <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M5 7v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7M9 11h6M8 3h8l1 4H7z"/></svg></span><b>Crowded ideas leave</b><p>If a niche stays crowded, it moves to the archive, so the list stays fresh.</p></div>
-        </div>
+          <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5"/></svg></span><b>Real sources only</b><p>Every report is checked on the publisher’s own website, and every demand number links to where it came from.</p></div>
+          <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>Counted competitors</b><p>For each idea we count competitors, investor money, big companies and ads, then turn that into a crowding score.</p></div>
+          <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M5 7v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7M9 11h6M8 3h8l1 4H7z"/></svg></span><b>Crowded ideas leave</b><p>When we re-check an idea and it has become crowded, it moves to the archive, so the lists stay fresh.</p></div>
+        </div></div>
       </div>
     </div>
   </section>
@@ -565,8 +665,8 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
     <div class="wrap">
       <div class="page-head">
         <h1 id="n-title"><span class="full-only">Open niches</span><span class="simple-only">Ideas with few sellers</span></h1>
-        <p class="full-only">Specific business ideas with growing demand and few competitors. Every idea is re-checked on a daily scan. <span id="nscan"></span></p>
-        <p class="simple-only">Lots of people want these, but few companies sell them yet. We check them every day.</p>
+        <p class="full-only">Specific business ideas with growing demand and few competitors, re-checked as we scan. <span id="nscan"></span></p>
+        <p class="simple-only">Lots of people want these, but few companies sell them yet. We check them again from time to time.</p>
       </div>
       <div class="toolbar">
         <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="nq" type="search" placeholder="Search niches" aria-label="Search niches"></label>
@@ -622,6 +722,89 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
       <div class="grid" id="grid"><p class="loading">Loading the reports…</p></div>
       <div class="more" id="r-more" hidden><button class="btn" type="button" data-more="reports">Show more</button><span></span></div>
       <div class="empty" id="empty" hidden><b>No reports match</b><span>Try fewer filters.</span><br><button class="btn" id="empty-clear" type="button">Clear filters</button></div>
+    </div>
+  </section>
+
+  <!-- IDEAS -->
+  <section class="view" id="v-ideas" aria-labelledby="i-title" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <h1 id="i-title">Business ideas</h1>
+        <p>Every idea here has real demand and few competitors. Found and checked by research, not made up.</p>
+      </div>
+      <section class="gen" aria-labelledby="gen-title">
+        <div class="gen-head"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span><div><h2 id="gen-title">Idea generator</h2><p>Only ideas that are wide open or early, never crowded ones.</p></div></div>
+        <div class="gen-opts">
+          <div class="stages" id="gtrack" role="group" aria-label="Type of idea"></div>
+          <label class="sort"><span>Budget</span><select id="gbudget" aria-label="Budget"></select></label>
+        </div>
+        <div class="gen-btns">
+          <button class="btn primary" id="gen-spin" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg> Give me an idea</button>
+          <button class="btn ai-only" id="gen-aibtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.9L19 9.7l-5.2 1.8L12 16.5l-1.8-5L5 9.7l5.2-1.8z"/></svg> Invent new ones with AI</button>
+          <button class="linkbtn" id="c-help" type="button">Pick ideas that fit me</button>
+        </div>
+        <div id="gen-out" aria-live="polite"></div>
+        <div id="gen-ai" class="ai-only" aria-live="polite"></div>
+      </section>
+      <div class="sec-head ideas-head"><div><h2>Browse ideas</h2><p id="itrack-sub"></p></div></div>
+      <div class="stages" id="itracks" role="group" aria-label="Idea type"></div>
+      <div class="stages fmts" id="iformats" role="group" aria-label="Kind of business"></div>
+      <div class="toolbar">
+        <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="iq" type="search" placeholder="Search ideas" aria-label="Search ideas"></label>
+        <label class="sort"><span>Sort</span><select id="i-sort" aria-label="Sort ideas"></select></label>
+      </div>
+      <div class="grid" id="igrid"><p class="loading">Loading ideas…</p></div>
+      <div class="more" id="i-more" hidden><button class="btn" type="button" data-more="ideas">Show more</button><span></span></div>
+      <div class="empty" id="iempty" hidden><b>No ideas match</b><span>Try another type or clear the search.</span><br><button class="btn" id="iempty-clear" type="button">Show all ideas</button></div>
+      <p class="aside">Want every niche with all the filters? <a href="#niches">Open the Niche Radar</a>.</p>
+    </div>
+  </section>
+
+  <!-- CHECK -->
+  <section class="view" id="v-check" aria-labelledby="c-title" hidden>
+    <div class="wrap narrow">
+      <div class="page-head">
+        <h1 id="c-title">Check my idea</h1>
+        <p>Describe your business idea. We compare it with every idea, report and startup we’ve researched, and show you how to check the rest in five minutes.</p>
+      </div>
+      <form class="ckform" id="ck-form">
+        <label for="ck-text" class="sr">Your business idea</label>
+        <textarea id="ck-text" rows="4" maxlength="1200" placeholder="e.g. An app that helps students in Lagos split rent and bills with flatmates"></textarea>
+        <div class="ck-btns"><button class="btn primary" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M8.5 11l2 2 3.5-4"/></svg> Check it</button><button class="btn ai-only" id="ck-ai" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.9L19 9.7l-5.2 1.8L12 16.5l-1.8-5L5 9.7l5.2-1.8z"/></svg> Deep check with AI</button></div>
+        <p class="hint">Your idea stays in this browser. We don’t send it anywhere.</p>
+      </form>
+      <div id="ck-out" hidden>
+        <div id="ck-verdict"></div>
+        <h2 class="ck-h" id="ck-hits-h">Closest matches in our research</h2>
+        <ul class="hits" id="ck-hits"></ul>
+        <h2 class="ck-h">Check it yourself in 5 minutes</h2>
+        <p class="ck-p">Each link opens a search for your idea’s key words.</p>
+        <div class="slinks" id="ck-links"></div>
+        <h2 class="ck-h">Score it yourself</h2>
+        <p class="ck-p">After those searches, rate each from 1 (low) to 5 (high). We use the same scores for every idea on this site.</p>
+        <div class="selfscore" id="selfscore"></div>
+      </div>
+      <section class="ck-recent" id="ck-recent" hidden aria-labelledby="ckr-title">
+        <div class="sec-head"><h2 id="ckr-title">Your recent checks</h2><button class="linkbtn" id="ck-clear" type="button">Clear</button></div>
+        <ul class="cklist" id="ck-list"></ul>
+      </section>
+    </div>
+  </section>
+
+  <!-- STARTUPS -->
+  <section class="view" id="v-startups" aria-labelledby="s-title" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <h1 id="s-title">Startup Radar</h1>
+        <p id="s-sub"></p>
+      </div>
+      <div class="stages" id="skinds" role="group" aria-label="Show startups"></div>
+      <div class="toolbar">
+        <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="sq" type="search" placeholder="Search startups, countries, markets" aria-label="Search startups"></label>
+      </div>
+      <div class="grid" id="sgrid"></div>
+      <div class="more" id="s-more" hidden><button class="btn" type="button" data-more="startups">Show more</button><span></span></div>
+      <div class="empty" id="sempty" hidden><b>No startups match</b><span>Try another filter.</span></div>
     </div>
   </section>
 
@@ -741,9 +924,7 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
     <div class="adv-foot"><span id="adv-state">Answers use your Claude plan.</span><span class="full-only">Enter to send, Shift+Enter for a new line</span></div>
   </form>
 </aside>
-
-<script>
-(() => {
+<script>(() => {
 'use strict';
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -1035,7 +1216,7 @@ function totals() {
   $('#ct-niches').textContent = act.length || '';
   $('#ct-reports').textContent = ALL.length || '';
   paintSavedCount();
-  $('#c-niches').textContent = simpleOn() ? `${act.length} ideas with few sellers. We check them every day.` : `${act.length} ideas with growing demand and few competitors, checked every day.`;
+  $('#c-niches').textContent = simpleOn() ? `Spin the idea maker, or look through ${act.length} ideas with few sellers.` : `Spin the idea generator, or browse ${act.length} online, local and wild ideas with few competitors.`;
   $('#c-reports').textContent = simpleOn() ? `${ALL.length} reports from ${firms} big firms, each turned into an idea.` : `${ALL.length} reports from ${firms} firms on industries that are changing, each turned into a business idea.`;
   $('#nscan').textContent = RADAR.checked ? `Last scan ${fmtDay(RADAR.checked)}.` : '';
   $('#rcheck').textContent = META.checked ? `Last checked ${fmtDay(META.checked)}.` : '';
@@ -1171,7 +1352,7 @@ function nicheCardHTML(n, showFit, why) {
     ((n.todo || []).length ? `<span class="pill warn" title="${esc(n.todo.join('; '))}">${E ? 'Still checking' : 'Checks pending'}</span>` : '') +
     (d ? `<span class="pill ${d > 0 ? 'up' : 'down'}">${d > 0 ? '▲' : '▼'} ${Math.abs(d)} ${E ? (d > 0 ? 'busier' : 'quieter') : 'since found'}</span>` : '');
   return `<article class="card niche" data-card="${esc(n.id)}">
-    <div class="row1"><span class="pill" data-stage="${n._stage}"><i></i>${esc(n.status === 'archived' ? (E ? 'Too busy now' : 'Archived') : stageName(n._stage))}</span><span class="meta">${esc(n.sector)}${n.region ? ' · ' + esc(n.region) : ''}</span>${saveBtn(n.id, n.name)}</div>
+    <div class="row1"><span class="pill" data-stage="${n._stage}"><i></i>${esc(n.status === 'archived' ? (E ? 'Too busy now' : 'Archived') : stageName(n._stage))}</span><span class="meta">${esc(n.format || n.sector)}${n.region ? ' · ' + esc(n.region) : ''}</span>${saveBtn(n.id, n.name)}</div>
     <h3><a href="#${esc(n.id)}">${esc(E && s.headline ? s.headline : n.name)}</a></h3>
     <p class="sum">${esc(E && s.summary ? s.summary : n.oneLiner)}</p>
     ${why ? `<p class="why"><b>Why you</b>${esc(why)}</p>` : ''}
@@ -1183,8 +1364,8 @@ function nicheCardHTML(n, showFit, why) {
 const anyCard = (r, showFit, why) => isNiche(r) ? nicheCardHTML(r, showFit, why) : cardHTML(r, showFit, why);
 
 /* ── Views and routing ─────────────────── */
-const VIEWS = ['home', 'niches', 'reports', 'foryou', 'detail'];
-const NAV_FOR = { home: 'home', niches: 'niches', reports: 'reports', foryou: 'foryou' };
+const VIEWS = ['home', 'ideas', 'check', 'niches', 'startups', 'reports', 'foryou', 'detail'];
+const NAV_FOR = { home: 'home', ideas: 'ideas', check: 'check', niches: 'niches', startups: 'startups', reports: 'reports', foryou: 'foryou' };
 function show(v) {
   if (VIEW !== 'detail') scrollMem[VIEW] = window.scrollY;
   const from = VIEW;
@@ -1195,13 +1376,13 @@ function show(v) {
   window.scrollTo(0, from === 'detail' && v !== 'detail' ? (scrollMem[v] || 0) : 0);
 }
 function navCurrent() {
-  const key = VIEW === 'detail' ? (currentId && isNiche(itemById(currentId)) ? 'niches' : 'reports') : NAV_FOR[VIEW];
+  const key = VIEW === 'detail' ? (currentId && isNiche(itemById(currentId)) ? (prevList === 'ideas' || prevList === 'home' ? 'ideas' : 'niches') : 'reports') : NAV_FOR[VIEW];
   $$('[data-nav]').forEach(a => { if (a.dataset.nav === key) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
 }
 function route() {
   if (!loaded) return;
   const h = decodeURIComponent(location.hash.slice(1));
-  const map = { '': 'home', home: 'home', niches: 'niches', radar: 'niches', reports: 'reports', foryou: 'foryou', saved: 'foryou' };
+  const map = { '': 'home', home: 'home', ideas: 'ideas', generator: 'ideas', vault: 'ideas', check: 'check', niches: 'niches', radar: 'niches', startups: 'startups', reports: 'reports', foryou: 'foryou', saved: 'foryou' };
   if (map[h]) { show(map[h]); return; }
   if (itemById(h)) {
     if (VIEW !== 'detail') prevList = VIEW;
@@ -1216,6 +1397,9 @@ function renderView() {
   if (!loaded) return;
   totals();
   if (VIEW === 'home') renderHome();
+  else if (VIEW === 'ideas') renderIdeas();
+  else if (VIEW === 'check') renderCheck();
+  else if (VIEW === 'startups') renderStartups();
   else if (VIEW === 'niches') renderRadar();
   else if (VIEW === 'reports') renderReports();
   else if (VIEW === 'foryou') renderForYou();
@@ -1225,12 +1409,12 @@ function renderView() {
 const render = renderView;
 $('#back').addEventListener('click', () => {
   if (navs > 0 && prevList) history.back();
-  else location.hash = isNiche(itemById(currentId)) ? 'niches' : 'reports';
+  else location.hash = isNiche(itemById(currentId)) ? (prevList === 'ideas' ? 'ideas' : 'niches') : 'reports';
 });
 
 /* ── Home ──────────────────────────────── */
 function renderHome() {
-  renderPlot();
+  renderPlot(); paintIOTD(); paintTop10();
   const fits = n => regionFits(n.region, profile.country) && ageFits(n, profile.age);
   const best = (a, b) => b._opp - a._opp || a._sat - b._sat || a.no - b.no;
   let top = activeNiches().filter(fits).sort(best);
@@ -1353,7 +1537,7 @@ function moreBar(ctx, shown, total) {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-more]'); if (!b) return;
   const ctx = b.dataset.more; lim[ctx] += PAGE * 2;
-  if (ctx === 'niches') renderRadar(); else renderReports();
+  ({ niches: renderRadar, ideas: renderIdeas, startups: renderStartups }[ctx] || renderReports)();
 });
 function renderReports() {
   const list = filtered();
@@ -1377,7 +1561,7 @@ function paintRadarLog() {
   }).join('') : '<li><span class="none">The first scan has not run yet.</span></li>';
   const movers = activeNiches().filter(n => n._delta > 0).sort((a, b) => b._delta - a._delta).slice(0, 5);
   $('#movers').innerHTML = movers.length ? movers.map(n => `<li><time>▲ ${n._delta}</time><a href="#${esc(n.id)}">${esc(titleOf(n))}</a></li>`).join('')
-    : `<li><span class="none">${simpleOn() ? 'Nothing got busier yet. We check again every day.' : 'Nothing has moved yet. As the daily scans re-check niches, any that start filling up appear here.'}</span></li>`;
+    : `<li><span class="none">${simpleOn() ? 'Nothing got busier yet.' : 'Nothing has moved yet. When re-checks find a niche filling up, it appears here.'}</span></li>`;
 }
 function renderRadar() {
   paintStages(); paintRadarLog();
@@ -1754,6 +1938,350 @@ document.addEventListener('keydown', e => {
   if (!$('#fscrim').hidden) { closeFilters(); return; }
 });
 
+/* ── Idea Vault, generator, idea checker, Startup Radar, top 10 ── */
+const TRACKS = [['online', 'Online', 'Apps, tools, digital products and online services'], ['local', 'Local', 'Businesses you run in a real place'], ['wild', 'Wild', 'Unusual ideas with real demand behind them']];
+const ONLINE_RX = /\b(app|apps|software|saas|platform|online|digital|website|plugin|extension|template|course|newsletter|youtube|tiktok|podcast|marketplace|bot|remote|virtual)\b/;
+const trackOf = n => n.track || (ONLINE_RX.test(((n.name || '') + ' ' + (n.oneLiner || '')).toLowerCase()) ? 'online' : 'local');
+const trackName = k => (TRACKS.find(t => t[0] === k) || [, 'All'])[1];
+const ISORTS = [['opp', 'Best chance'], ['open', 'Fewest competitors'], ['capital', 'Cheapest to start'], ['new', 'Newest']];
+const IF = Object.assign({ track: 'online', format: '', sort: 'opp', q: '' }, store.get('da.ifilters', {}) || {});
+IF.q = '';
+lim.ideas = PAGE; lim.startups = PAGE; sig.ideas = ''; sig.startups = '';
+const saveIF = () => store.set('da.ifilters', { track: IF.track, format: IF.format, sort: IF.sort });
+
+/* money parsing for budget filters: "$2k–$10k" -> 2000 */
+function moneyLow(n) {
+  const s = String(n.simple?.cost || n.starter?.capitalRange || '');
+  const m = s.match(/\$\s?([\d.,]+)\s?([kKmM]?)/);
+  if (!m) return n.starter?.capital === 'low' ? 5000 : n.starter?.capital === 'medium' ? 50000 : 500000;
+  const v = parseFloat(m[1].replace(/,/g, '')) || 0;
+  return v * (/k/i.test(m[2]) ? 1e3 : /m/i.test(m[2]) ? 1e6 : 1);
+}
+const fitsVisitor = n => regionFits(n.region, profile.country) && ageFits(n, profile.age);
+const ideaPool = () => activeNiches().filter(fitsVisitor);
+
+function ideaList() {
+  const terms = IF.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const best = (a, b) => b._opp - a._opp || a._sat - b._sat || a.no - b.no;
+  const list = ideaPool().filter(n =>
+    (IF.track === 'all' || trackOf(n) === IF.track) &&
+    (!IF.format || n.format === IF.format) &&
+    (!terms.length || (h => terms.every(t => h.includes(t)))(nHay(n))));
+  const by = {
+    opp: best,
+    open: (a, b) => a._sat - b._sat || best(a, b),
+    capital: (a, b) => moneyLow(a) - moneyLow(b) || best(a, b),
+    new: (a, b) => (b.found || '').localeCompare(a.found || '') || best(a, b)
+  }[IF.sort] || best;
+  return list.sort(by);
+}
+
+function renderIdeas() {
+  const pool = ideaPool();
+  const inTrack = IF.track === 'all' ? pool : pool.filter(n => trackOf(n) === IF.track);
+  $('#itracks').innerHTML = [...TRACKS, ['all', 'All']].map(([k, t]) =>
+    `<button type="button" data-itrack="${k}" aria-pressed="${IF.track === k}">${esc(t)} <b>${k === 'all' ? pool.length : pool.filter(n => trackOf(n) === k).length}</b></button>`).join('');
+  const fmts = {};
+  inTrack.forEach(n => { if (n.format) fmts[n.format] = (fmts[n.format] || 0) + 1; });
+  if (IF.format && !fmts[IF.format]) IF.format = '';
+  const fk = Object.keys(fmts).sort((a, b) => fmts[b] - fmts[a]);
+  $('#iformats').innerHTML = fk.length > 1 ? `<button type="button" data-iformat="" aria-pressed="${!IF.format}">Any type</button>` +
+    fk.map(f => `<button type="button" data-iformat="${esc(f)}" aria-pressed="${IF.format === f}">${esc(f)} <b>${fmts[f]}</b></button>`).join('') : '';
+  $('#itrack-sub').textContent = IF.track === 'all' ? 'Every idea with real demand and few competitors.' : (TRACKS.find(t => t[0] === IF.track) || [, , ''])[2] + '.';
+  const list = ideaList();
+  const s = JSON.stringify([IF, profile.country, profile.age, MODE]);
+  if (sig.ideas !== s) { sig.ideas = s; lim.ideas = PAGE; }
+  const shown = Math.min(lim.ideas, list.length);
+  $('#igrid').innerHTML = list.slice(0, shown).map(n => nicheCardHTML(n)).join('');
+  const more = $('#i-more');
+  more.hidden = shown >= list.length;
+  if (!more.hidden) { more.querySelector('button').textContent = `Show ${Math.min(PAGE * 2, list.length - shown)} more`; more.querySelector('span').textContent = `Showing ${shown} of ${list.length}`; }
+  $('#iempty').hidden = list.length > 0;
+  if (!genPick && genPool().length) spin(); else paintGen();
+}
+$('#itracks').addEventListener('click', e => { const b = e.target.closest('[data-itrack]'); if (!b) return; IF.track = b.dataset.itrack; IF.format = ''; saveIF(); renderIdeas(); });
+$('#iformats').addEventListener('click', e => { const b = e.target.closest('[data-iformat]'); if (!b) return; IF.format = b.dataset.iformat; saveIF(); renderIdeas(); });
+$('#iq').addEventListener('input', e => { IF.q = e.target.value; renderIdeas(); });
+fillSelect($('#i-sort'), ISORTS);
+$('#i-sort').value = IF.sort;
+$('#i-sort').addEventListener('change', e => { IF.sort = e.target.value; saveIF(); renderIdeas(); });
+$('#iempty-clear').addEventListener('click', () => { IF.q = ''; IF.format = ''; IF.track = 'all'; $('#iq').value = ''; saveIF(); renderIdeas(); });
+
+/* ── Generator: spins through checked, uncrowded ideas ── */
+const GEN = Object.assign({ track: 'any', budget: '' }, store.get('da.gen', {}) || {});
+const GBUDGETS = [['', 'Any budget'], ['1000', 'Under $1k'], ['10000', 'Under $10k'], ['50000', 'Under $50k']];
+let genPick = null, genSeen = [];
+function genPool() {
+  return ideaPool().filter(n => n._sat <= 45 && (GEN.track === 'any' || trackOf(n) === GEN.track) && (!GEN.budget || moneyLow(n) <= +GEN.budget));
+}
+function spin() {
+  let pool = genPool().filter(n => !genSeen.includes(n.id));
+  if (!pool.length) { genSeen = []; pool = genPool(); }
+  if (!pool.length) { genPick = null; paintGen(); return; }
+  let total = pool.reduce((a, n) => a + Math.max(5, n._opp), 0), r = Math.random() * total;
+  genPick = pool.find(n => (r -= Math.max(5, n._opp)) <= 0) || pool[pool.length - 1];
+  genSeen = [genPick.id, ...genSeen].slice(0, 25);
+  paintGen(true);
+}
+function paintGen(flash) {
+  $('#gtrack').innerHTML = [['any', 'Any'], ...TRACKS.map(t => [t[0], t[1]])].map(([k, t]) => `<button type="button" data-gtrack="${k}" aria-pressed="${GEN.track === k}">${esc(t)}</button>`).join('');
+  $('#gbudget').value = GEN.budget;
+  const out = $('#gen-out');
+  if (!genPick) {
+    out.innerHTML = genPool().length ? '' : '<p class="loading">No idea matches these choices yet. Try another type or budget.</p>';
+    return;
+  }
+  out.innerHTML = `<div class="gen-card${flash ? ' pop' : ''}">${nicheCardHTML(genPick)}</div>`;
+}
+$('#gtrack').addEventListener('click', e => { const b = e.target.closest('[data-gtrack]'); if (!b) return; GEN.track = b.dataset.gtrack; store.set('da.gen', GEN); genSeen = []; spin(); });
+fillSelect($('#gbudget'), GBUDGETS);
+$('#gbudget').addEventListener('change', e => { GEN.budget = e.target.value; store.set('da.gen', GEN); genSeen = []; spin(); });
+$('#gen-spin').addEventListener('click', spin);
+
+/* AI-invented ideas (only where the page can use Claude) */
+let aiIdeas = [];
+async function aiGenerate() {
+  if (!advReady || !sample) { toast('New AI ideas work when this page is open in Claude.'); return; }
+  const box = $('#gen-ai'), btn = $('#gen-aibtn');
+  btn.disabled = true; box.innerHTML = '<p class="loading">Thinking up new ideas…</p>';
+  const avoid = activeNiches().map(n => n.name).slice(0, 120).join('; ');
+  const budget = GEN.budget ? `Must be startable for under $${(+GEN.budget).toLocaleString('en-US')}.` : '';
+  const type = GEN.track === 'any' ? 'Any type (online, local or unusual).' : GEN.track === 'online' ? 'Online only: apps for Google Play or the App Store, browser extensions, small software, AI tools for one job, digital products, content channels or online services.' : GEN.track === 'local' ? 'Local: run in a real place.' : 'Wild: unusual, creative ideas that still have real buyers.';
+  const prompt = `Invent 3 new business ideas for a small founder. ${type} ${budget}
+Visitor: ${profileSummary() || 'not given'}${profile.skills ? '; skills: ' + profile.skills : ''}${profile.goals ? '; wants: ' + profile.goals : ''}.
+Rules: each idea is specific (a clear customer, their problem, the solution). It must be realistic to start small and likely NOT saturated: avoid crowded categories (dropshipping, generic AI writing or chat apps, food delivery, generic fitness or to-do apps, crypto). Explain honestly why it is still open. Never invent statistics. Plain, simple English.
+Do not repeat these ideas already on the site: ${avoid}.
+Reply with only a JSON array of 3 objects with keys: "name" (max 8 words), "pitch" (max 25 words), "who" (who pays, max 12 words), "whyOpen" (max 25 words), "cost" (e.g. "$200–$1k"), "firstMoney" (e.g. "2–6 weeks"), "track" ("online", "local" or "wild"), "firstSteps" (3 steps, max 12 words each).`;
+  try {
+    const res = await sample.json(prompt, { modelTier: 'default' });
+    aiIdeas = (Array.isArray(res) ? res : (res && Array.isArray(res.ideas) ? res.ideas : [])).filter(x => x && x.name).slice(0, 3);
+    paintAiIdeas();
+  } catch (e) {
+    box.innerHTML = `<p class="loading">${e && e.code === 'rate_limited' ? 'The AI is busy. Try again in a minute.' : 'The AI could not answer right now. Try again later.'}</p>`;
+  } finally { btn.disabled = false; }
+}
+function paintAiIdeas() {
+  $('#gen-ai').innerHTML = aiIdeas.length ? `<div class="grid">${aiIdeas.map((x, i) => `<article class="card aiidea">
+    <div class="row1"><span class="pill fit">AI idea</span><span class="meta">${esc(trackName(x.track))} · not researched yet</span></div>
+    <h3>${esc(x.name)}</h3>
+    <p class="sum">${esc(x.pitch || '')}</p>
+    ${x.who ? `<p class="small"><b>Who pays:</b> ${esc(x.who)}</p>` : ''}
+    ${x.whyOpen ? `<p class="small"><b>Why it may be open:</b> ${esc(x.whyOpen)}</p>` : ''}
+    ${Array.isArray(x.firstSteps) && x.firstSteps.length ? `<ol class="mini">${x.firstSteps.slice(0, 3).map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : ''}
+    <dl class="facts"><div><dt>To start</dt><dd>${esc(x.cost || '—')}</dd></div><div><dt>First money</dt><dd>${esc(x.firstMoney || '—')}</dd></div></dl>
+    <button class="btn" type="button" data-checkai="${i}">Check if it’s already a thing</button>
+  </article>`).join('')}</div>` : '<p class="loading">No ideas came back. Try again.</p>';
+}
+$('#gen-aibtn').addEventListener('click', aiGenerate);
+$('#gen-ai').addEventListener('click', e => {
+  const b = e.target.closest('[data-checkai]'); if (!b) return;
+  const x = aiIdeas[+b.dataset.checkai]; if (!x) return;
+  startCheck(`${x.name}: ${x.pitch || ''} For ${x.who || ''}`.trim());
+});
+
+/* ── Idea checker ── */
+const CK_STOP = new Set('business idea ideas want would sell selling people company service services start make based help helps using platform simple online small users user customers customer new good best app apps really thing things way ways that this with from your their them they what when where which who will'.split(' '));
+const stem = w => w.length > 5 && w.endsWith('ing') ? w.slice(0, -3) : w.length > 4 && w.endsWith('es') ? w.slice(0, -2) : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
+const toks = s => (String(s || '').toLowerCase().match(/[a-z0-9][a-z0-9-]{2,}/g) || []).filter(w => !STOP.has(w) && !CK_STOP.has(w)).map(stem);
+let CK = null;
+function ckIndex() {
+  if (CK && CK.n === ALL.length + NICHES.length + STARTUPS.length) return CK;
+  const docs = [
+    ...NICHES.map(x => ({ kind: 'niche', x, t: [x.name, x.name, x.oneLiner, x.customer, ...(x.keywords || []), x.simple?.headline, x.simple?.summary, x.k].join(' ') })),
+    ...ALL.map(x => ({ kind: 'report', x, t: [x.title, x.summary, x.starter?.idea, x.simple?.headline, x.simple?.summary, x.k].join(' ') })),
+    ...STARTUPS.map(x => ({ kind: 'startup', x, t: [x.name, x.what, x.what, x.copyAngle, x.reviveAngle, x.sector].join(' ') }))
+  ];
+  const df = new Map();
+  docs.forEach(d => { d.tf = new Map(); toks(d.t).forEach(w => d.tf.set(w, (d.tf.get(w) || 0) + 1)); d.tf.forEach((_, w) => df.set(w, (df.get(w) || 0) + 1)); });
+  const N = docs.length, idf = w => Math.log(1 + N / (df.get(w) || 0.5));
+  docs.forEach(d => { let s = 0; d.w = new Map(); d.tf.forEach((c, w) => { const v = (1 + Math.log(c)) * idf(w); d.w.set(w, v); s += v * v; }); d.norm = Math.sqrt(s) || 1; });
+  CK = { n: ALL.length + NICHES.length + STARTUPS.length, docs, idf };
+  return CK;
+}
+function similar(text, k = 6) {
+  const { docs, idf } = ckIndex();
+  const q = new Map(); toks(text).forEach(w => q.set(w, (q.get(w) || 0) + 1));
+  let qs = 0; const qw = new Map(); q.forEach((c, w) => { const v = (1 + Math.log(c)) * idf(w); qw.set(w, v); qs += v * v; });
+  const qn = Math.sqrt(qs) || 1;
+  if (!qw.size) return [];
+  return docs.map(d => { let dot = 0; qw.forEach((v, w) => { const dv = d.w.get(w); if (dv) dot += v * dv; }); return { ...d, s: dot / (qn * d.norm) }; })
+    .filter(h => h.s > 0.05).sort((a, b) => b.s - a.s).slice(0, k);
+}
+const VERDICTS = {
+  go: ['open', 'Go for it', 'Our research found real demand and few competitors for something very close to this.'],
+  check: ['early', 'Looks new: check it first', 'Nothing in our research matches it closely. That can mean a gap, or that few people want it. Run the 5-minute checks below before you spend money.'],
+  tweak: ['heat', 'Tweak it', 'Something close already exists or is getting busy. Pick a smaller, specific customer group or a place nobody serves yet.'],
+  skip: ['crowd', 'Crowded: skip it or twist it', 'Something very close is already crowded. Only go ahead with a clear twist big players ignore.']
+};
+/* Famous crowded markets: our catalogue only holds open ideas, so these need their own warning. */
+const CROWDED = [
+  [/drop.?ship/, 'Dropshipping'], [/print.?on.?demand|custom t-?shirt|t-?shirt (brand|store|business)/, 'Print-on-demand and T-shirt shops'],
+  [/(ai|gpt).{0,25}(writ|blog|copy|essay|content generat)|(writ|blog|copy|content).{0,20}(ai|gpt)/, 'AI writing tools'],
+  [/(ai|gpt).{0,15}(chat ?bot|assistant|companion)|chat ?bot.{0,15}(ai|gpt)/, 'General AI chatbots and assistants'],
+  [/food deliver|meal deliver|grocery deliver/, 'Food and grocery delivery'], [/ride.?(hail|shar)|taxi app/, 'Ride-hailing'],
+  [/fitness app|workout app|gym app|calorie (count|track)|diet app/, 'Fitness and diet apps'], [/to-?do (list )?app|habit track|productivity app|note-?taking app/, 'To-do, habit and note apps'],
+  [/meditation app|mindfulness app/, 'Meditation apps'], [/budget(ing)? app|expense track|personal finance app/, 'Budgeting apps'],
+  [/language.?learning app|learn (a )?language app/, 'Language-learning apps'], [/dating app/, 'Dating apps'],
+  [/recipe app|weather app|photo (editing|filter) app|vpn/, 'Very crowded app categories'],
+  [/social media (marketing )?agency|smma|marketing agency/, 'Social media marketing agencies'], [/web ?design agency|website design (business|agency)/, 'Web design agencies'],
+  [/crypto|nft|trading bot|forex/, 'Crypto, NFTs and trading bots'], [/clothing (brand|store|line)|fashion brand|streetwear/, 'Clothing brands'],
+  [/^(a |an |my own |open a |start a |opening a )?(coffee shop|cafe|bubble tea( shop)?|boba( shop)?)\b/, 'Cafes and coffee shops'], [/travel blog|lifestyle blog|food blog/, 'General blogs'],
+  [/real estate agen|airbnb (host|arbitrage)|rental arbitrage/, 'Real estate agents and Airbnb arbitrage'], [/online course about making money|make money online course/, 'Make-money courses'],
+  [/candle|soap (business|shop)|jewel(le)?ry (brand|business|shop)/, 'Candles, soap and jewellery shops'], [/vending machine/, 'Vending machines'],
+  [/car wash|(house|home|office|general|residential) cleaning/, 'General cleaning services']
+];
+const crowdedOf = text => { const t = String(text).toLowerCase(); const m = CROWDED.find(([rx]) => rx.test(t)); return m ? m[1] : null; };
+function verdictOf(hits) {
+  const top = hits[0];
+  if (!top || top.s < 0.16) return 'check';
+  const strong = top.s >= 0.3;
+  if (top.kind === 'niche') {
+    if (top.x.status === 'archived' || top.x._sat >= 66) return strong ? 'skip' : 'tweak';
+    if (top.x._sat >= 46) return 'tweak';
+    return top.s >= 0.22 ? 'go' : 'check';
+  }
+  if (top.kind === 'startup') return 'tweak';
+  return strong ? 'tweak' : 'check';
+}
+function hitHTML(h) {
+  const x = h.x;
+  if (h.kind === 'niche') return `<li><a href="#${esc(x.id)}"><span class="pill" data-stage="${x._stage}"><i></i>${esc(x.status === 'archived' ? 'Crowded now' : stageName(x._stage))}</span><b>${esc(x.name)}</b><small>${esc(x.oneLiner || '')}</small></a></li>`;
+  if (h.kind === 'report') return `<li><a href="#${esc(x.id)}"><span class="pill firm">Report</span><b>${esc(x.title)}</b><small>${esc(x.firm)} · ${esc(fmtMonth(x.published))}</small></a></li>`;
+  return `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer"><span class="pill" data-stage="heating"><i></i>${x.kind === 'revive' ? 'Shut down' : 'Startup'}</span><b>${esc(x.name)} ↗</b><small>${esc(x.what || '')}</small></a></li>`;
+}
+const safeUrl = u => /^https:\/\//.test(String(u || '')) ? u : '#';
+function searchWords(text) {
+  const words = (String(text).toLowerCase().match(/[a-z0-9][a-z0-9-]{2,}/g) || []).filter(w => !STOP.has(w) && !CK_STOP.has(w));
+  return [...new Set(words)].slice(0, 6).join(' ');
+}
+let SCORE = { demand: 3, pain: 3, timing: 3, competitors: 3, funding: 2, incumbents: 3, crowding: 3 };
+function paintScore() {
+  const n = { scores: SCORE }; const s = nScores(n); const st = stageOf(s.sat);
+  $('#selfscore').innerHTML = [...SC_DEM, ...SC_SUP].map(k => `<div class="ssrow"><span><b>${esc(SC_SIMPLE[k])}</b><small>${esc(SC_HELP[k])}</small></span><div class="pips5" role="group" aria-label="${esc(SC_LABEL[k])}">${[1, 2, 3, 4, 5].map(v => `<button type="button" data-ss="${k}" data-v="${v}" aria-pressed="${SCORE[k] === v}">${v}</button>`).join('')}</div></div>`).join('') +
+    `<div class="ssres" data-stage="${st}"><div><span>Crowding</span><b>${s.sat}<small>/100</small></b></div><div><span>Chance</span><b>${s.opp}<small>/100</small></b></div><div><span>Stage</span><b class="stg">${esc(stageName(st))}</b></div></div>`;
+}
+$('#selfscore').addEventListener('click', e => { const b = e.target.closest('[data-ss]'); if (!b) return; SCORE[b.dataset.ss] = +b.dataset.v; paintScore(); });
+let checks = (store.get('da.checks', []) || []).filter(c => c && c.t);
+function runCheck(text) {
+  text = String(text || '').trim();
+  const out = $('#ck-out');
+  if (text.length < 8) { out.hidden = true; toast('Describe your idea in a sentence or two.'); return; }
+  const hits = similar(text);
+  const famous = crowdedOf(text);
+  const v = famous ? 'skip' : verdictOf(hits), [st, title, msg0] = VERDICTS[v];
+  const msg = famous ? `${famous} is one of the most crowded markets there is: thousands of people already do it. Only go ahead with a sharp twist, like one specific customer group or a place nobody serves.` : msg0;
+  const top = hits[0];
+  const extra = famous ? '' : top && top.s >= 0.16 ? (top.kind === 'niche' ? ` Closest match: “${top.x.name}”.` : top.kind === 'startup' ? ` ${top.x.name} already does something like it${top.x.kind === 'revive' ? ' (it shut down, so read why first)' : ''}.` : ` Big firms are researching this market: “${top.x.title}”.`) : '';
+  const q = encodeURIComponent(searchWords(text)), q3 = encodeURIComponent(searchWords(text).split(' ').slice(0, 3).join(' '));
+  $('#ck-verdict').innerHTML = `<div class="verdict" style="--st:var(--${st})"><span class="vt">${esc(title)}</span><p>${esc(msg + extra)}</p></div>`;
+  $('#ck-hits-h').textContent = hits.length && hits[0].s >= 0.16 ? 'Closest matches in our research' : 'Loosely related ideas in our research';
+  $('#ck-hits').innerHTML = hits.length ? hits.map(hitHTML).join('') : '<li class="none">No look-alikes in our research.</li>';
+  $('#ck-links').innerHTML = [
+    ['Google', `https://www.google.com/search?q=${q}`, 'Who already sells it?'],
+    ['Google Trends', `https://trends.google.com/trends/explore?q=${q3}`, 'Are searches growing?'],
+    ['Reddit', `https://www.reddit.com/search/?q=${q}`, 'Do people ask for it?'],
+    ['Product Hunt', `https://www.producthunt.com/search?q=${q}`, 'Has someone launched it?'],
+    ['Google Play', `https://play.google.com/store/search?q=${q}&c=apps`, 'Is there an app?'],
+    ['YouTube', `https://www.youtube.com/results?search_query=${q}`, 'How busy is the topic?']
+  ].map(([n, u, t]) => `<a class="slink" href="${u}" target="_blank" rel="noopener noreferrer"><b>${n} ↗</b><span>${t}</span></a>`).join('');
+  out.hidden = false;
+  checks = [{ t: text, v, at: today() }, ...checks.filter(c => c.t !== text)].slice(0, 8);
+  store.set('da.checks', checks);
+  paintChecks();
+  out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+function paintChecks() {
+  $('#ck-recent').hidden = !checks.length;
+  $('#ck-list').innerHTML = checks.map((c, i) => `<li><button type="button" data-recheck="${i}"><span class="pill" style="--st:var(--${VERDICTS[c.v]?.[0] || 'ink3'})">${esc(VERDICTS[c.v]?.[1] || 'Checked')}</span><span class="t">${esc(c.t)}</span></button></li>`).join('');
+}
+function startCheck(text) {
+  $('#ck-text').value = text;
+  if (VIEW !== 'check') location.hash = 'check';
+  setTimeout(() => runCheck(text), 80);
+}
+function renderCheck() { paintChecks(); paintScore(); }
+$('#ck-form').addEventListener('submit', e => { e.preventDefault(); runCheck($('#ck-text').value); });
+$('#ck-list').addEventListener('click', e => { const b = e.target.closest('[data-recheck]'); if (!b) return; const c = checks[+b.dataset.recheck]; if (c) { $('#ck-text').value = c.t; runCheck(c.t); } });
+$('#ck-clear').addEventListener('click', () => { checks = []; store.set('da.checks', checks); paintChecks(); });
+$('#ck-ai').addEventListener('click', () => {
+  const text = $('#ck-text').value.trim();
+  if (text.length < 8) { toast('Describe your idea first.'); return; }
+  newChat(null);
+  openAdvisor(null, `Check this business idea for me: "${text}".
+1. Is it already a thing? Name real companies or apps that do it, and where.
+2. How crowded is it? Score competitors, investor money, big companies and ads/search crowding from 1 to 5, and say why.
+3. Is there real demand, and is it growing?
+4. Verdict: Go, Tweak it, or Skip. If Tweak, give the best twist: a smaller customer group, a place nobody serves, or a different way to sell it.
+Use search_catalog to compare it with the research on this site. Be honest and do not invent numbers.`);
+});
+
+/* ── Startup Radar ── */
+let STARTUPS = [];
+const SF = Object.assign({ kind: 'copy', online: false, q: '' }, store.get('da.sfilters', {}) || {});
+SF.q = '';
+fetch('startups.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => {
+  STARTUPS = (Array.isArray(j && j.items) ? j.items : []).filter(s => s && s.name && (s.kind === 'copy' || s.kind === 'revive'));
+  if (loaded && (VIEW === 'startups' || VIEW === 'home')) renderView();
+});
+function startupCardHTML(s) {
+  const copy = s.kind === 'copy';
+  const src = copy ? s.fundingUrl : s.shutUrl;
+  return `<article class="card su">
+    <div class="row1"><span class="pill" data-stage="${copy ? 'open' : 'heating'}"><i></i>${copy ? 'Copy it' : 'Bring it back'}</span><span class="meta">${esc(s.country || '')}${s.sector ? ' · ' + esc(s.sector) : ''}</span></div>
+    <h3><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a></h3>
+    <p class="sum">${esc(s.what || '')}</p>
+    ${copy
+      ? `<p class="small"><b>Raised:</b> ${esc(s.funding || '')}${s.fundedDate ? ' · ' + esc(fmtMonth(s.fundedDate)) : ''}${src ? ` · <a href="${esc(safeUrl(src))}" target="_blank" rel="noopener noreferrer">source</a>` : ''}</p>
+         <p class="angle"><b>Copy it:</b> ${esc(s.copyAngle || '')}</p>
+         ${s.copyIn ? `<p class="small"><b>Where nobody does it yet:</b> ${esc(s.copyIn)}</p>` : ''}`
+      : `<p class="small"><b>Shut down:</b> ${esc(fmtMonth(s.shutDate))}${s.raised ? ' · raised ' + esc(s.raised) : ''}${src ? ` · <a href="${esc(safeUrl(src))}" target="_blank" rel="noopener noreferrer">source</a>` : ''}</p>
+         ${s.whyFailed ? `<p class="small"><b>Why it failed:</b> ${esc(s.whyFailed)}</p>` : ''}
+         ${s.whyNow ? `<p class="small"><b>Why now:</b> ${esc(s.whyNow)}</p>` : ''}
+         <p class="angle"><b>Bring it back:</b> ${esc(s.reviveAngle || '')}</p>`}
+    <dl class="facts"><div><dt>To start small</dt><dd>${esc(s.cost || '—')}</dd></div><div><dt>Runs online</dt><dd>${s.online ? 'Yes' : 'No'}</dd></div></dl>
+  </article>`;
+}
+function renderStartups() {
+  const kinds = [['copy', 'Copy these'], ['revive', 'Bring these back']];
+  $('#skinds').innerHTML = kinds.map(([k, t]) => `<button type="button" data-skind="${k}" aria-pressed="${SF.kind === k}">${t} <b>${STARTUPS.filter(s => s.kind === k).length}</b></button>`).join('') +
+    `<button type="button" data-sonline aria-pressed="${SF.online}">Online only</button>`;
+  $('#s-sub').textContent = SF.kind === 'copy' ? 'Startups that raised money in the last six months. Each one is a proven idea you could copy where nobody offers it yet.' : 'Startups that shut down, but whose idea still has buyers and could work now as a smaller business.';
+  const terms = SF.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const list = STARTUPS.filter(s => s.kind === SF.kind && (!SF.online || s.online) && (!terms.length || terms.every(t => [s.name, s.what, s.country, s.sector, s.copyAngle, s.reviveAngle].join(' ').toLowerCase().includes(t))))
+    .sort((a, b) => (b.fundedDate || b.shutDate || '').localeCompare(a.fundedDate || a.shutDate || '') || a.name.localeCompare(b.name));
+  const sg = JSON.stringify(SF);
+  if (sig.startups !== sg) { sig.startups = sg; lim.startups = PAGE; }
+  const shown = Math.min(lim.startups, list.length);
+  $('#sgrid').innerHTML = list.slice(0, shown).map(startupCardHTML).join('');
+  const more = $('#s-more'); more.hidden = shown >= list.length;
+  if (!more.hidden) { more.querySelector('button').textContent = `Show ${Math.min(PAGE * 2, list.length - shown)} more`; more.querySelector('span').textContent = `Showing ${shown} of ${list.length}`; }
+  $('#sempty').hidden = list.length > 0;
+  $('#sempty').querySelector('b').textContent = STARTUPS.length ? 'No startups match' : 'The Startup Radar is being filled';
+}
+$('#skinds').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.hasAttribute('data-sonline')) SF.online = !SF.online; else SF.kind = b.dataset.skind;
+  store.set('da.sfilters', { kind: SF.kind, online: SF.online }); renderStartups();
+});
+$('#sq').addEventListener('input', e => { SF.q = e.target.value; renderStartups(); });
+
+/* ── Home: idea of the day and top 10 ── */
+function dayHash(s) { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+function paintIOTD() {
+  const pool = activeNiches().filter(n => n._sat <= 45).sort((a, b) => a.id.localeCompare(b.id));
+  const el = $('#iotd');
+  if (!pool.length) { el.innerHTML = ''; return; }
+  const n = pool[dayHash(today()) % pool.length];
+  el.innerHTML = nicheCardHTML(n);
+}
+function paintTop10() {
+  const best = (a, b) => b._opp - a._opp || a._sat - b._sat || a.no - b.no;
+  const recent = activeNiches().filter(n => n.found && (Date.now() - Date.parse(n.found)) / 864e5 <= 14);
+  const fresh = recent.length >= 10;
+  const list = (fresh ? recent : activeNiches()).slice().sort(best).slice(0, 10);
+  $('#top10-sub').textContent = fresh ? 'Best chances among ideas found in the last two weeks.' : 'Best chances on the site right now.';
+  $('#top10').innerHTML = list.map((n, i) => `<li><a href="#${esc(n.id)}"><span class="rk">${i + 1}</span><span class="nm"><b>${esc(titleOf(n))}</b><small>${esc(n.format || trackName(trackOf(n)))}${n.region ? ' · ' + esc(n.region) : ''}</small></span><span class="sc" data-stage="${n._stage}">${n._opp}</span></a></li>`).join('');
+}
 /* ── Advisor ─────────────────────────── */
 let sample = null, toolsOk = false, advReady = false, advChecked = false;
 const chat = { id: null, title: '', turns: [], focus: null, busy: false, ctl: null };
@@ -2323,5 +2851,4 @@ openAdvisor = function () {
 };
 
 })();
-</script>
-</body></html>
+</script></body></html>
