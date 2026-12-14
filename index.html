@@ -1,4 +1,4 @@
-<!doctype html><html lang="en" class="noai"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Disruption Almanac</title><meta name="description" content="Startable business ideas from consulting and research reports on disrupted industries, plus a Niche Radar of niches with growing demand and few competitors, an idea generator, an idea checker and a Startup Radar."><meta property="og:title" content="Disruption Almanac"><meta property="og:description" content="Startable business ideas from consulting and research reports on disrupted industries, plus a Niche Radar of niches with growing demand and few competitors, an idea generator, an idea checker and a Startup Radar."><meta property="og:type" content="website"><meta name="theme-color" content="#ffffff"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23111827%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%279%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%272.5%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%273%27 fill=%27%23fff%27/%3E%3C/svg%3E"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}.noai #fab,.noai #advisor,.noai .asksec,.noai [data-act="advisor"],.noai #shelf,.noai #p-memory,.noai .ai-only{display:none!important}</style></head><body><link rel="preconnect" href="https://fonts.googleapis.com">
+<!doctype html><html lang="en" class="noai"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Disruption Almanac</title><meta name="description" content="Startable business ideas from consulting and research reports on disrupted industries, plus a Niche Radar of niches with growing demand and few competitors, an idea generator, an idea checker and a Startup Radar."><meta property="og:title" content="Disruption Almanac"><meta property="og:description" content="Startable business ideas from consulting and research reports on disrupted industries, plus a Niche Radar of niches with growing demand and few competitors, an idea generator, an idea checker and a Startup Radar."><meta property="og:type" content="website"><meta name="theme-color" content="#ffffff"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23111827%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%279%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%272.5%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%273%27 fill=%27%23fff%27/%3E%3C/svg%3E"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}.noai #advisor,.noai #shelf,.noai #p-memory,.noai .ai-only:not(#gen-aibtn):not(#ck-ai){display:none!important}.bridge-panel{width:min(480px,100%)!important}.br-list{margin:0 0 4px;padding-left:20px;color:var(--ink2)}.br-list li{margin:4px 0}#bridge footer{flex-wrap:wrap}</style></head><body><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
 <style>
@@ -1078,6 +1078,16 @@ select,input[type=search],input[type=text],textarea{border-radius:6px}
     <div class="adv-foot"><span id="adv-state">Answers use your Claude plan.</span><span class="full-only">Enter to send, Shift+Enter for a new line</span></div>
   </form>
 </aside>
+<div class="scrim center" id="bridge" hidden>
+  <div class="panel bridge-panel" role="dialog" aria-modal="true" aria-labelledby="br-title">
+    <header><h2 id="br-title">Ask the AI adviser</h2><button type="button" class="iconbtn" id="br-close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+    <div class="pbody">
+      <p class="lede">The AI adviser runs inside Claude. Open the Claude version of this site to chat about any idea, check your own idea, or invent new ones.</p>
+      <ul class="br-list"><li>You sign in with a Claude account. Making one is free.</li><li>Ideas you saved here stay on this site.</li></ul>
+    </div>
+    <footer><button class="btn" type="button" id="br-sort">Just sort ideas for me</button><a class="btn primary" id="br-open" href="https://claude.ai/artifact/YPLWDiVfWfZ1HwWQYeknPW" target="_blank" rel="noopener">Open in Claude</a></footer>
+  </div>
+</div>
 <script>(() => {
 'use strict';
 const $ = (s, el = document) => el.querySelector(s);
@@ -3354,13 +3364,35 @@ function md(src) {
   flush(); close();
   return html;
 }
-/* Website build: there is no AI here, so "Ask AI" / "Help me choose" sort the lists to fit the visitor. */
-openAdvisor = function () {
+/* Website build: the AI chat runs in the Claude version of this page, so AI buttons open a link to it. */
+const CLAUDE_URL = 'https://claude.ai/artifact/YPLWDiVfWfZ1HwWQYeknPW';
+function openBridge(id) {
+  const h = id && /^[A-Za-z0-9-]+$/.test(id) ? '#' + id : '';
+  $('#br-open').href = CLAUDE_URL + h;
+  $('#bridge').hidden = false; lock();
+  $('#br-open').focus({ preventScroll: true });
+}
+function closeBridge() { $('#bridge').hidden = true; unlock(); }
+openAdvisor = function (report) {
+  openBridge(report ? report.id : VIEW === 'detail' ? currentId : decodeURIComponent(location.hash.slice(1)));
+};
+document.addEventListener('click', e => {
+  const b = e.target.closest('#gen-aibtn, #ck-ai');
+  if (!b) return;
+  e.stopImmediatePropagation(); e.preventDefault();
+  openBridge(b.id === 'ck-ai' ? 'check' : 'generator');
+}, true);
+$('#br-close').addEventListener('click', closeBridge);
+$('#br-open').addEventListener('click', () => setTimeout(closeBridge, 300));
+$('#bridge').addEventListener('click', e => { if (e.target.id === 'bridge') closeBridge(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#bridge').hidden) closeBridge(); });
+$('#br-sort').addEventListener('click', () => {
+  closeBridge();
   if (!hasProfile()) { openProfile(); return; }
   F.sort = 'fit'; NF.sort = 'fit'; syncControls();
   if (VIEW !== 'niches') location.hash = 'niches'; else renderView();
   toast('Sorted to fit you');
-};
+});
 
 })();
 </script></body></html>
