@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-14",
-"count": 17,
+"count": 24,
 "items": [
 {
 "name": "Bonbon Mobility",
@@ -438,6 +438,176 @@
 "https://www.thefoodcorridor.com/blog/mehkos-2026-2"
 ],
 "id": "s-munchery"
+},
+{
+"name": "Utrip",
+"url": "https://skift.com/2019/06/25/what-utrips-tragic-final-year-can-teach-other-travel-startups/",
+"what": "AI travel-planning tool building personalized itineraries, also sold white-label to hotels, travel agencies and tourism boards.",
+"sector": "AI & Software",
+"country": "United States",
+"kind": "revive",
+"online": true,
+"cost": "$2k–$15k",
+"costLevel": "low",
+"shutDate": "2019-05",
+"shutUrl": "https://skift.com/2019/06/25/what-utrips-tragic-final-year-can-teach-other-travel-startups/",
+"whyFailed": "Small-budget clients never covered the cost of sales and its custom recommendation engine. A buyer pulled out at the last minute and it closed weeks later.",
+"whyNow": "Large language models now write tailored day-by-day itineraries for cents, so the costly custom recommendation engine Utrip had to maintain is no longer needed.",
+"reviveAngle": "A white-label AI itinerary widget for small hotels, B&Bs and local tourism offices, sold as a low monthly subscription, with local tips curated by each owner.",
+"found": "2026-12-14",
+"sources": [
+"https://skift.com/2019/06/25/what-utrips-tragic-final-year-can-teach-other-travel-startups/",
+"https://www.failory.com/cemetery/utrip",
+"https://www.geekwire.com/2019/seattle-travel-planning-startup-utrip-will-shut-critical-deal-falls/",
+"https://www.geekwire.com/2019/happened-utrip-abrupt-end-seattle-travel-startup-blindsides-investors-clients/"
+],
+"id": "s-utrip"
+},
+{
+"name": "Modsy",
+"url": "https://techcrunch.com/2022/07/17/modsy-quietly-shut-down-while-some-customers-were-still-awaiting-refunds/",
+"what": "Online interior design service: remote designers created 3D renderings of customers' rooms with furniture they could buy.",
+"sector": "Consumer & Retail",
+"country": "United States",
+"kind": "revive",
+"online": true,
+"cost": "$1k–$10k",
+"costLevel": "low",
+"raised": "$72.7M",
+"shutDate": "2022-07",
+"shutUrl": "https://techcrunch.com/2022/07/17/modsy-quietly-shut-down-while-some-customers-were-still-awaiting-refunds/",
+"whyFailed": "Pandemic shipping costs and furniture delays hurt sales. It cut staff and designer pay, stopped design services in June 2022, then closed citing capital constraints.",
+"whyNow": "Generative AI tools like Interior AI now restyle a room from one photo in seconds, so a designer no longer needs custom 3D models for every client.",
+"reviveAngle": "A one-person e-design studio selling fixed-price room plans that combine AI renders with a designer's shopping list, earning furniture affiliate commissions on top.",
+"found": "2026-12-14",
+"sources": [
+"https://techcrunch.com/2022/07/17/modsy-quietly-shut-down-while-some-customers-were-still-awaiting-refunds/",
+"https://techcrunch.com/2022/06/29/modsy-shuts-down-design-services-cutting-roles-and-disrupting-orders/",
+"https://techcrunch.com/2022/12/20/remembering-the-startups-we-lost-in-2022/",
+"https://businessofhome.com/articles/modsy-cuts-staff-slashes-designer-pay",
+"https://interiorai.com/"
+],
+"id": "s-modsy"
+},
+{
+"name": "Forward",
+"url": "https://newsletter.failory.com/p/medical-pods-are-real",
+"what": "Tech-heavy primary care membership at $99 a month that later bet on self-serve AI 'CarePod' clinic booths.",
+"sector": "Healthcare & Life Sciences",
+"country": "United States",
+"kind": "revive",
+"online": false,
+"cost": "$25k–$75k",
+"costLevel": "medium",
+"raised": "over $657M",
+"shutDate": "2024-11",
+"shutUrl": "https://www.businessinsider.com/healthcare-startup-forward-shutdown-carepod-adrian-aoun-2024-11",
+"whyFailed": "It poured money into hardware: CarePods cost over $1M each, only five were deployed amid glitches, and fewer patients than expected paid $99 a month.",
+"whyNow": "Since January 2026, US tax rules let people pay direct primary care membership fees with tax-free HSA money, making a simple monthly doctor subscription easier to sell.",
+"reviveAngle": "A one-doctor direct primary care practice charging a flat monthly fee for visits, texting and telehealth, with no pods or custom hardware.",
+"found": "2026-12-14",
+"sources": [
+"https://newsletter.failory.com/p/medical-pods-are-real",
+"https://www.businessinsider.com/healthcare-startup-forward-shutdown-carepod-adrian-aoun-2024-11",
+"https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions"
+],
+"id": "s-forward"
+},
+{
+"name": "Buildspace",
+"url": "https://buildspace.so/",
+"what": "Six-week online program where people of any background built their own projects on nights and weekends, plus live events.",
+"sector": "Education & Work",
+"country": "United States",
+"kind": "revive",
+"online": true,
+"cost": "$1k–$10k",
+"costLevel": "low",
+"raised": "$10M",
+"shutDate": "2024-08",
+"shutUrl": "https://newsletter.failory.com/p/hidden-struggles",
+"whyFailed": "Not lack of demand: the founder said depression and not finding a direction worth pursuing led him to close it.",
+"whyNow": "AI coding tools now let people without coding skills build working software by chatting with an assistant, widening the pool of makers who want structure and deadlines.",
+"reviveAngle": "A small paid online cohort where members ship one AI-built project in six weeks, with weekly demos and peer groups, run by one or two organizers.",
+"found": "2026-12-14",
+"sources": [
+"https://newsletter.failory.com/p/hidden-struggles",
+"https://buildspace.so/",
+"https://www.ycombinator.com/companies/buildspace",
+"https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+],
+"id": "s-buildspace"
+},
+{
+"name": "Epicery",
+"url": "https://techcrunch.com/2024/12/31/after-ups-and-down-food-delivery-startup-epicery-closes-shop",
+"what": "French platform delivering groceries from independent neighborhood food shops in Paris and Lyon, taking a 25% commission.",
+"sector": "Consumer & Retail",
+"country": "France",
+"kind": "revive",
+"online": false,
+"cost": "$5k–$20k",
+"costLevel": "low",
+"shutDate": "2024-12",
+"shutUrl": "https://techcrunch.com/2024/12/31/after-ups-and-down-food-delivery-startup-epicery-closes-shop",
+"whyFailed": "It lost heavily, about €4.7M negative EBITDA on €2.6M of sales in 2023, as inflation cut food spending and the delivery market shifted.",
+"whyNow": "Owner Geopost said shoppers went back to neighborhood stores after COVID, so a pickup-first model fits today's habits and avoids costly courier runs.",
+"reviveAngle": "A click-and-collect ordering site for one city's independent food shops, with batched evening delivery only, charging shops a flat monthly fee instead of a commission.",
+"found": "2026-12-14",
+"sources": [
+"https://techcrunch.com/2024/12/31/after-ups-and-down-food-delivery-startup-epicery-closes-shop",
+"https://www.lsa-conso.fr/le-site-epicery-du-groupe-la-poste-fermera-ses-portes-ce-31-decembre,458527",
+"https://www.pymnts.com/?p=2421445"
+],
+"id": "s-epicery"
+},
+{
+"name": "Freight Farms",
+"url": "https://www.bostonglobe.com/2025/05/12/business/freight-farms-shuts-down-files-bankruptcy/",
+"what": "Sold hydroponic farms built inside shipping containers, with climate control and an app, to schools, hospitals and growers.",
+"sector": "Food & Agriculture",
+"country": "United States",
+"kind": "revive",
+"online": false,
+"cost": "$10k–$50k",
+"costLevel": "low",
+"raised": "more than $56M",
+"shutDate": "2025-04",
+"shutUrl": "https://www.bostonglobe.com/2025/05/12/business/freight-farms-shuts-down-files-bankruptcy/",
+"whyFailed": "Each unit cost over $160,000, so the market stayed small and sales never covered costs. A planned SPAC listing collapsed and cash ran out.",
+"whyNow": "Its bankruptcy left more than 600 container farms without the maker's remote monitoring and support, a ready base of owners who need help.",
+"reviveAngle": "A service, parts and farm-software business for orphaned container-farm owners, plus selling greens from one secondhand unit to local restaurants.",
+"found": "2026-12-14",
+"sources": [
+"https://www.bostonglobe.com/2025/05/12/business/freight-farms-shuts-down-files-bankruptcy/",
+"https://newsletter.failory.com/p/farms-in-boxes",
+"https://agfundernews.com/container-farming-tech-startup-freight-farms-to-go-public-via-spac"
+],
+"id": "s-freight-farms"
+},
+{
+"name": "Mainvest",
+"url": "https://www.startlandnews.com/2024/05/mainvest-closing/",
+"what": "Online platform where everyday investors put as little as $100 into revenue-sharing notes issued by local small businesses.",
+"sector": "Financial Services",
+"country": "United States",
+"kind": "revive",
+"online": true,
+"cost": "$20k–$60k",
+"costLevel": "medium",
+"shutDate": "2024-06",
+"shutUrl": "https://www.startlandnews.com/2024/05/mainvest-closing/",
+"whyFailed": "It could not raise more money after 2022 and shrank to five staff. Then its payments middleman Synapse collapsed, freezing about $2.4M of investor money.",
+"whyNow": "Demand is proven, with 30,000 investors backing 450+ businesses, and Honeycomb Credit, another debt platform for local businesses, has also announced it will close.",
+"reviveAngle": "A city-focused community investment club for restaurants and shops, listing revenue-sharing raises through an existing registered portal and holding money at a regulated escrow bank.",
+"found": "2026-12-14",
+"sources": [
+"https://www.startlandnews.com/2024/05/mainvest-closing/",
+"https://www.crowdfundedwealth.com/articles/what-happened-to-mainvest",
+"https://lawyersforcivilrights.org/wp-content/uploads/2024/06/Mainvest-Collapse-Letter-to-FINRA-and-FDIC-1.pdf",
+"https://www.crowdfundinsider.com/?p=323420"
+],
+"id": "s-mainvest"
 }
 ]
 }
