@@ -685,12 +685,12 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
               <li><b>Crowding (0–100)</b> adds four scores of 1–5: dedicated competitors, venture funding in the last 24 months, big companies already serving it, and how crowded search results, ads and marketplaces are.</li>
               <li><b>Opportunity (0–100)</b> is 55% demand (how strong it is, how painful the problem is, why now) and 45% openness (100 minus crowding).</li>
               <li><b>Stages:</b> Wide open 0–25, Early 26–45, Heating up 46–65, Crowded 66+. A niche only joins at 45 or below, with real demand behind it.</li>
-              <li><b>Checks pending</b> means a search could not run yet. The daily scan runs it first, so treat those scores as provisional.</li>
+              <li><b>Checks pending</b> means a search could not run yet. It runs at the next update, so treat those scores as provisional.</li>
             </ul>
             <ul class="simple-only">
               <li>We count how many companies already sell it, how much money investors put in, and whether big companies do it.</li>
               <li>We check how many people want it, and if that number is growing.</li>
-              <li>Every day we check some ideas again. If one gets too busy, it moves to the archive.</li>
+              <li>When we update, we check ideas again. If one gets too busy, it moves to the archive.</li>
             </ul>
           </div>
         </details>
@@ -846,7 +846,7 @@ details.acc .in{padding:0 0 24px;display:grid;gap:14px}
   <div class="wrap">
     <b>Disruption Almanac</b>
     <div>
-      <p>Reports refresh every Monday and niches are re-checked every morning by scheduled Claude tasks. <span id="foot-checked"></span></p>
+      <p>Reports and niches are found and checked by research runs, and every new entry is verified against its sources. <span id="foot-checked"></span></p>
       <p>Every figure, competitor and signal links to its source. Starter kits are general guidance, not legal, tax or investment advice. Check licences with your local regulator.</p>
     </div>
   </div>
@@ -1738,7 +1738,7 @@ function todoHTML(n) {
   const t = (n.todo || []).filter(Boolean);
   if (!t.length) return '';
   const E = simpleOn();
-  return `<div class="d-sec callout warn"><h2>${E ? 'We are still checking' : 'Still to verify'}</h2><ul>${t.map(x => `<li>${esc(x)}</li>`).join('')}</ul><small>${E ? 'Our daily scan checks these first. The scores may change.' : 'The daily scan runs these checks first and updates the scores, so treat them as provisional until then.'}</small></div>`;
+  return `<div class="d-sec callout warn"><h2>${E ? 'We are still checking' : 'Still to verify'}</h2><ul>${t.map(x => `<li>${esc(x)}</li>`).join('')}</ul><small>${E ? 'We check these next. The scores may change.' : 'These checks run at the next update and may change the scores, so treat them as provisional until then.'}</small></div>`;
 }
 function sparkHTML(n) {
   const E = simpleOn();
@@ -2383,7 +2383,7 @@ function paintChats() {
   if (!chatIndex.length) { el.innerHTML = '<div class="welcome"><p>No saved chats yet. Every chat you have with the AI is kept here.</p></div>'; return; }
   el.innerHTML = `<p style="font-size:13px;color:var(--ink3);margin-bottom:8px">${chatIndex.length} saved chat${chatIndex.length === 1 ? '' : 's'} · ${Store.cloud ? 'kept in your Claude account' : 'kept in this browser'}</p><ul class="chatlist">` + chatIndex.map(c => {
     const r = c.focusId && itemById(c.focusId);
-    return `<li class="${c.id === chat.id ? 'on' : ''}"><button class="chat-open" data-open="${esc(c.id)}"><span class="t">${esc(c.title)}</span><span class="m">${esc(fmtWhen(c.updated))}${r ? ' · ' + esc(r.sector) : ''}</span></button><button class="iconbtn del" data-del="${esc(c.id)}" aria-label="Delete chat: ${esc(c.title)}">${icon.x}</button></li>`;
+    return `<li class="${c.id === chat.id ? 'on' : ''}"><button class="chat-open" data-open="${esc(c.id)}"><span class="t">${esc(c.title)}</span><span class="m">${esc(fmtWhen(c.updated))}${r ? ' · ' + esc(r.sector) : ''}</span></button><button class="iconbtn del" data-del="${esc(c.id)}" aria-label="Delete chat: ${esc(c.title)}">${ic.x}</button></li>`;
   }).join('') + '</ul>';
 }
 $('#chats').addEventListener('click', async e => {
@@ -2393,7 +2393,7 @@ $('#chats').addEventListener('click', async e => {
   if (!d) return;
   if (!d.classList.contains('confirm')) {
     d.classList.add('confirm'); d.textContent = 'Delete';
-    setTimeout(() => { if (document.contains(d)) { d.classList.remove('confirm'); d.innerHTML = icon.x; } }, 3500);
+    setTimeout(() => { if (document.contains(d)) { d.classList.remove('confirm'); d.innerHTML = ic.x; } }, 3500);
     return;
   }
   const id = d.dataset.del;
@@ -2507,7 +2507,7 @@ function rules() {
   const archived = NICHES.length - act.length;
   return `You are the AI advisor ("Ask AI") inside the Disruption Almanac website. It has two sections:
 1. The Reports: ${ALL.length} reports from consulting firms, research houses and investors about markets being disrupted, with the early-stage startups building in each and a starter kit for founders.
-2. The Niche Radar: ${act.length} specific, still-unsaturated niches (a customer, a problem and a way to solve it), each scored from verified evidence for demand and crowding, and re-checked by a daily scan${RADAR.checked ? ` (last scan ${RADAR.checked})` : ''}.${archived ? ` ${archived} more got crowded and sit in the archive.` : ''}
+2. The Niche Radar: ${act.length} specific, still-unsaturated niches (a customer, a problem and a way to solve it), each scored from verified evidence for demand and crowding, and re-checked when the catalogue is updated${RADAR.checked ? ` (last scan ${RADAR.checked})` : ''}.${archived ? ` ${archived} more got crowded and sit in the archive.` : ''}
 The person using it wants to find the business that's best for them and start it. Today is ${today()}. Their screen is showing ${({ home: 'the home page', niches: 'the Niche Radar list', reports: 'the Reports list', foryou: 'their For you page (AI picks and saved ideas)', detail: 'an idea page' })[VIEW] || 'the home page'}.
 
 About the person (their profile; anything missing is unknown):
@@ -2519,7 +2519,7 @@ How to help:
 - Brainstorm boldly but practically: a specific customer, a specific pain, a specific first product, how it makes money. When you offer options, say which you'd pick for them and why.
 - When asked what it takes to start: cover legal structure, every licence, permit and registration with the real regulator names for their country, startup costs as ranges in their currency, skills, team, tools, timeline, pricing and how to win the first customers. Tell them to confirm licences with the official source.
 - Use real numbers where you know them, as ranges, and say plainly when you're unsure. Never invent statistics, and never attribute a figure to a report or niche unless it appears in its entry.
-- Niche Radar scoring: Saturation (0-100) adds four crowding scores of 1-5: dedicated competitors, venture funding in the last 24 months, big incumbents, and crowded search results, ads and marketplaces. Opportunity (0-100) is 55% demand (demand, pain, timing) and 45% openness (100 minus saturation). Stages: Wide open 0-25, Early 26-45, Heating up 46-65, Crowded 66+. When someone wants an idea with little competition, start from the radar and quote its scores. Some niches list checks still to run (stillToVerify, e.g. a funding search); when you recommend one of those, say its scores are provisional until the daily scan finishes them. You may brainstorm niches that are not on the radar, but say clearly that they are unverified ideas the radar has not checked.
+- Niche Radar scoring: Saturation (0-100) adds four crowding scores of 1-5: dedicated competitors, venture funding in the last 24 months, big incumbents, and crowded search results, ads and marketplaces. Opportunity (0-100) is 55% demand (demand, pain, timing) and 45% openness (100 minus saturation). Stages: Wide open 0-25, Early 26-45, Heating up 46-65, Crowded 66+. When someone wants an idea with little competition, start from the radar and quote its scores. Some niches list checks still to run (stillToVerify, e.g. a funding search); when you recommend one of those, say its scores are provisional until those checks run. You may brainstorm niches that are not on the radar, but say clearly that they are unverified ideas the radar has not checked.
 - You can answer any other question too: business, marketing, fundraising, money basics, tech, anything.
 - Point to entries by name when useful.${toolsOk ? `
 - You can control the page they are looking at:
