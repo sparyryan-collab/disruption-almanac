@@ -694,6 +694,72 @@ select,input[type=search],input[type=text],textarea{border-radius:6px}
 .minicard[data-stage=crowded]{--st:var(--crowd)}
 .scrim.center .cmp-panel{width:min(980px,100%)}
 #v-foryou .plan{margin:20px 0 28px}
+/* Expected pay */
+.facts.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.facts dd.pay{color:var(--open)}
+.facts dd small{font-size:12px;font-weight:500;color:var(--ink3)}
+.autotag{align-self:flex-start;margin-top:10px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--ice);color:var(--early)}
+.autotag[data-auto=full]{background:color-mix(in srgb,var(--open) 14%,var(--bg));color:var(--open)}
+.paybox{border:1px solid var(--line);border-radius:var(--r);padding:18px 20px 30px;display:grid;gap:18px;position:relative}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:end}
+.plab b{display:block;font-size:15px}
+.plab span{display:block;font-size:13.5px;color:var(--ink3)}
+.pval{font-family:var(--fh);font-size:clamp(22px,2.6vw,28px);font-weight:600;white-space:nowrap;line-height:1.1}
+.pval small{font-family:var(--f);font-size:13px;font-weight:500;color:var(--ink3)}
+.pval.good{color:var(--open)}
+.pbar{grid-column:1/-1;height:12px;border-radius:6px;background:var(--soft);position:relative;overflow:visible}
+.pbar::after{content:"";position:absolute;left:var(--ft);top:-5px;bottom:-5px;border-left:2px dashed var(--ink3);opacity:.55}
+.pbar i{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--early);transform-origin:left;animation:grow .9s cubic-bezier(.2,.7,.2,1) both .1s}
+.pbar.y3 i{background:var(--open)}
+.pscale{position:absolute;left:20px;right:20px;bottom:8px;height:16px}
+.pscale span{position:absolute;transform:translateX(-50%);font-size:12px;color:var(--ink3);white-space:nowrap}
+@keyframes grow{from{transform:scaleX(0)}}
+.payhrs{margin-top:12px;font-size:15px;color:var(--ink2)}
+.calc{margin-top:18px;border-radius:var(--r);background:var(--ice);padding:18px 20px}
+.calc h3{font-size:16px;margin-bottom:12px}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}
+.cgrid label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--ink2)}
+.cgrid output{font-weight:600;color:var(--ink)}
+.cgrid input[type=number]{font:16px var(--f);padding:9px 12px;border:1px solid var(--line2);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+.cgrid input[type=range]{width:100%;accent-color:var(--acc);min-height:28px}
+.cout{margin-top:14px;font-size:15px;color:var(--ink2);display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
+.cout b{font-family:var(--fh);font-size:clamp(24px,3vw,30px);color:var(--ink)}
+.cout b.good{color:var(--open)}
+.cout b.neg{color:var(--crowd)}
+.calc .hint{margin-top:6px;font-size:13px;color:var(--ink3)}
+.paynote{margin-top:12px;font-size:14.5px;color:var(--ink2);max-width:46em}
+.paynote .src{color:var(--ink3)}
+.paynote a{color:inherit}
+/* Run it with AI */
+.ameter{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:4px 0 14px}
+.ameter span{height:10px;border-radius:5px;background:var(--soft);position:relative;margin-bottom:22px}
+.ameter span.on{background:var(--early);animation:grow .5s cubic-bezier(.2,.7,.2,1) both;transform-origin:left}
+.ameter[data-auto=full] span.on,.ameter[data-auto=most] span.on{background:var(--open)}
+.ameter span:nth-child(2).on{animation-delay:.1s}.ameter span:nth-child(3).on{animation-delay:.2s}.ameter span:nth-child(4).on{animation-delay:.3s}
+.ameter em{position:absolute;top:14px;left:0;font-style:normal;font-size:12px;color:var(--ink3);white-space:nowrap}
+.alead{font-size:16px;color:var(--ink2);max-width:46em}
+.alead b{color:var(--ink)}
+.agrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:14px}
+.agrid section{padding:16px 18px}
+.agrid section+section{border-left:1px solid var(--line)}
+.agrid h3{font-family:var(--f);font-size:14px;font-weight:600;color:var(--ink3);margin-bottom:6px}
+.agrid p{font-size:15px}
+.agrid section:last-child h3{color:var(--acc)}
+.ah{font-size:17px;margin:20px 0 8px}
+.asteps{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15.5px}
+.atools{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.atools span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid var(--line2)}
+@media (max-width:600px){
+  .cgrid{grid-template-columns:minmax(0,1fr)}
+  .prow{grid-template-columns:minmax(0,1fr)}
+  .paybox{padding:16px 16px 30px}
+  .agrid{grid-template-columns:minmax(0,1fr)}
+  .agrid section+section{border-left:0;border-top:1px solid var(--line)}
+  .ameter em{font-size:11px}
+  .ameter span:nth-child(odd) em{top:14px}.ameter span:nth-child(even) em{top:14px}
+  .card .facts.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+}
+@media (prefers-reduced-motion:reduce){.pbar i,.ameter span.on{animation:none}}
 </style>
 <header class="top">
   <div class="wrap">
@@ -781,17 +847,23 @@ select,input[type=search],input[type=text],textarea{border-radius:6px}
     </div>
     <div class="band">
       <div class="wrap">
+        <div class="sec-head"><div><h2>Let AI do the work</h2><p class="full-only">Ideas where AI can build the product and run most of it day to day. You still need to find customers.</p><p class="simple-only">Ideas AI can build and mostly run for you.</p></div><a class="more" href="#autopilot">See all →</a></div>
+        <div class="grid" id="home-auto"><p class="loading">Loading…</p></div>
+      </div>
+    </div>
+    <div class="band alt">
+      <div class="wrap">
         <div class="sec-head"><div><h2 class="full-only">Best open niches right now</h2><h2 class="simple-only">Best ideas right now</h2><p class="full-only">Highest opportunity score: strong demand, few competitors.</p><p class="simple-only">Lots of buyers, few sellers.</p></div><a class="more" href="#niches">See all niches →</a></div>
         <div class="grid" id="home-niches"><p class="loading">Loading…</p></div>
       </div>
     </div>
-    <div class="band alt">
+    <div class="band">
       <div class="wrap">
         <div class="sec-head"><div><h2>Newest research</h2><p class="full-only">The latest reports, each with a business idea you could start.</p><p class="simple-only">New reports, each turned into an idea.</p></div><a class="more" href="#reports">See all reports →</a></div>
         <div class="grid" id="home-reports"><p class="loading">Loading…</p></div>
       </div>
     </div>
-    <div class="band">
+    <div class="band alt">
       <div class="wrap">
         <div class="sec-head"><h2>How we check ideas</h2></div>
         <div class="howgrid">
@@ -880,6 +952,7 @@ select,input[type=search],input[type=text],textarea{border-radius:6px}
         <div class="gen-opts">
           <div class="stages" id="gtrack" role="group" aria-label="Type of idea"></div>
           <label class="sort"><span>Budget</span><select id="gbudget" aria-label="Budget"></select></label>
+          <label class="sort"><span>AI</span><select id="gai" aria-label="How much AI does the work"></select></label>
         </div>
         <div class="gen-btns">
           <button class="btn primary" id="gen-spin" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg> Give me an idea</button>
@@ -893,6 +966,8 @@ select,input[type=search],input[type=text],textarea{border-radius:6px}
       <div class="stages" id="itracks" role="group" aria-label="Idea type"></div>
       <div class="stages fmts" id="iformats" role="group" aria-label="Kind of business"></div>
       <div class="stages costsel" id="icost" role="group" aria-label="Money to start"></div>
+      <div class="stages costsel" id="ipay" role="group" aria-label="Pay if it goes well"></div>
+      <div class="stages costsel" id="iauto" role="group" aria-label="How much AI can do"></div>
       <div class="toolbar">
         <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="iq" type="search" placeholder="Search ideas" aria-label="Search ideas"></label>
         <label class="sort"><span>Sort</span><select id="i-sort" aria-label="Sort ideas"></select></label>
@@ -1047,6 +1122,7 @@ select,input[type=search],input[type=text],textarea{border-radius:6px}
       </div>
       <label>How much risk you like<select id="p-risk"></select></label>
       <label>Do you pay for an AI tool like Claude, ChatGPT or Cursor?<select id="p-ai"></select></label>
+      <label>How much do you want to make a month?<select id="p-want"></select></label>
       <label>Skills and experience<textarea id="p-skills" rows="2" placeholder="e.g. good with people, some video editing, I speak Spanish"></textarea></label>
       <label>What you want from a business<textarea id="p-goals" rows="2" placeholder="e.g. extra money on the side, work from home, build something big"></textarea></label>
       <label>Anything else<textarea id="p-situation" rows="3" placeholder="Your job, school, family, industries you know, what’s holding you back"></textarea></label>
@@ -1144,6 +1220,7 @@ const BUDGETS = [['','Not sure'],['u1k','Under $1k'],['1-10k','$1k–$10k'],['10
 const TIMES = [['','Not sure'],['side','A few hours a week'],['part','Part-time, 10–25 hours'],['full','Full-time']];
 const RISKS = [['','Not sure'],['safe','Play it safe'],['balanced','Balanced'],['bold','Swing big']];
 const AIS = [['','Not sure'],['yes','Yes, I already pay for one'],['no','No']];
+const WANTS = [['', 'Not sure'], ['500', 'Side money ($500+)'], ['1500', 'Part-time wage ($1,500+)'], ['3000', 'Full-time pay ($3,000+)'], ['8000', 'Big money ($8,000+)']];
 const label = (list, v) => (list.find(x => x[0] === v) || [, ''])[1];
 const AGE_NOTE = {
   u18: 'Under 18: showing ideas with few rules that cost under $50k to start. You’ll usually need a parent or guardian to sign contracts and open accounts.',
@@ -1209,8 +1286,8 @@ const Store = {
 /* ── State ─────────────────────────────── */
 let ALL = [], META = {}, byId = new Map(), loaded = false;
 const saved = new Set(store.get('da.saved', []));
-const RSORTS = [['new', 'Newest first', 'Newest'], ['fit', 'Best fit for me', 'Best for me'], ['capital', 'Cheapest to start', 'Cheapest to start'], ['builders', 'Most startups', 'Most companies'], ['firm', 'Firm A–Z', 'Firm A–Z'], ['old', 'Oldest first', 'Oldest']];
-const NSORTS = [['opp', 'Best opportunity', 'Best chance'], ['open', 'Least crowded', 'Fewest sellers'], ['demand', 'Strongest demand', 'Most buyers'], ['fit', 'Best fit for me', 'Best for me'], ['capital', 'Cheapest to start', 'Cheapest to start'], ['new', 'Newest found', 'Newest'], ['rising', 'Getting crowded fastest', 'Getting busy fastest']];
+const RSORTS = [['new', 'Newest first', 'Newest'], ['fit', 'Best fit for me', 'Best for me'], ['capital', 'Cheapest to start', 'Cheapest to start'], ['pay', 'Best pay', 'Best pay'], ['builders', 'Most startups', 'Most companies'], ['firm', 'Firm A–Z', 'Firm A–Z'], ['old', 'Oldest first', 'Oldest']];
+const NSORTS = [['opp', 'Best opportunity', 'Best chance'], ['open', 'Least crowded', 'Fewest sellers'], ['demand', 'Strongest demand', 'Most buyers'], ['fit', 'Best fit for me', 'Best for me'], ['capital', 'Cheapest to start', 'Cheapest to start'], ['pay', 'Best pay', 'Best pay'], ['auto', 'Most automated', 'Most done by AI'], ['new', 'Newest found', 'Newest'], ['rising', 'Getting crowded fastest', 'Getting busy fastest']];
 const sf = store.get('da.filters', {}) || {};
 const F = { q: '', sector: sf.sector || '', firm: sf.firm || '', pub: sf.pub || '', capital: sf.capital || '', reg: sf.reg || '', sort: sf.sort || 'new' };
 if (!RSORTS.some(o => o[0] === F.sort)) F.sort = 'new';
@@ -1219,7 +1296,7 @@ const NF = { q: '', sector: nf.sector || '', stage: nf.stage || '', found: nf.fo
 if (!NSORTS.some(o => o[0] === NF.sort)) NF.sort = 'opp';
 if (F.capital && LRANK[F.capital] == null) F.capital = '';
 if (NF.capital && LRANK[NF.capital] == null) NF.capital = '';
-const blankProfile = () => ({ country: '', age: '', budget: '', time: '', risk: '', ai: '', skills: '', goals: '', situation: '', memory: [] });
+const blankProfile = () => ({ country: '', age: '', budget: '', time: '', risk: '', ai: '', want: '', skills: '', goals: '', situation: '', memory: [] });
 let profile = Object.assign(blankProfile(), store.get('da.profile', {}));
 if (!Array.isArray(profile.memory)) profile.memory = [];
 let currentId = null, VIEW = 'home', prevList = null, navs = 0, openTab = null;
@@ -1247,6 +1324,25 @@ function levelOf(x) {
 }
 const levelFits = (x, max) => !max || LRANK[max] == null || LRANK[levelOf(x)] <= LRANK[max];
 const isFree = x => levelOf(x) === 'free';
+/* Expected pay: monthly profit = price x sales x share kept - monthly costs, in USD. n1 = month 12 typical, n2 = year 2-3 if it goes well. */
+const profitAt = (e, n) => e.unit * n * e.keep - e.fixed;
+const payOf = (x, k) => { const e = x && x.earn; return e && Array.isArray(e[k]) ? [profitAt(e, e[k][0]), profitAt(e, e[k][1])].map(Math.round) : null; };
+const payMid = x => { const p = payOf(x, 'n2'); return p ? (p[0] + p[1]) / 2 : -1e9; };
+function money(v) {
+  const a = Math.abs(v), sg = v < 0 ? '−' : '';
+  if (a >= 9500) return sg + '$' + Math.round(a / 1000) + 'k';
+  if (a >= 1000) return sg + '$' + (Math.round(a / 100) / 10) + 'k';
+  return sg + '$' + (a >= 100 ? Math.round(a / 10) * 10 : Math.round(a));
+}
+const payRange = p => !p ? '' : money(p[0]) === money(p[1]) ? money(p[1]) : `${money(p[0])}–${money(p[1])}`;
+const PAYS = [['1k', '$1k+ a month', 1000], ['3k', '$3k+ a month', 3000], ['8k', '$8k+ a month', 8000]];
+const payFits = (x, k) => { if (!k) return true; const t = (PAYS.find(o => o[0] === k) || [])[2]; return !t || payMid(x) >= t; };
+/* AI automation: how much AI can build and run. */
+const AUTO = { full: ['Runs itself', 'AI builds it and runs nearly all of it'], most: ['Mostly AI', 'AI does most of the work, you handle sales and checks'], half: ['Half AI', 'AI saves lots of time, you still do the core work'], low: ['Hands-on', 'Needs people or physical work, AI helps with admin'] };
+const ARANK = { full: 3, most: 2, half: 1, low: 0 };
+const autoOf = x => (x && x.auto && ARANK[x.auto.level] != null ? x.auto.level : null);
+const AUTOS = [['full', 'Runs itself'], ['most', 'Mostly AI or more']];
+const autoFits = (x, k) => !k || (autoOf(x) != null && ARANK[autoOf(x)] >= ARANK[k]);
 const timeOf = r => r.simple?.time || r.starter?.timeToRevenue || '—';
 const needsOf = r => (r.simple?.need && r.simple.need.length) ? r.simple.need : [];
 
@@ -1326,6 +1422,7 @@ fillSelect($('#p-budget'), BUDGETS);
 fillSelect($('#p-time'), TIMES);
 fillSelect($('#p-risk'), RISKS);
 fillSelect($('#p-ai'), AIS);
+fillSelect($('#p-want'), WANTS);
 
 /* Each catalogue is a short summary list (<kind>/index.json) plus full records in files of 50 (<kind>/pNNN.json),
    loaded only when someone opens an entry. Older single-file catalogues (<kind>.json) still load. */
@@ -1435,6 +1532,7 @@ function fitScore(r, words) {
   const k = r.starter || {}; let s = 0;
   if (profile.budget && BUDGET_CASH[profile.budget]) { const lo = moneyLow(r), mx = BUDGET_CASH[profile.budget]; s += lo <= mx ? 3 : lo <= mx * 3 ? -1 : -4; }
   if (profile.ai === 'yes' && r.costs?.ai) s += 1;
+  if (+profile.want && r.earn) { const m = payMid(r), w = +profile.want; s += m >= w ? 1.5 : m >= w / 2 ? 0 : -1.5; }
   if (profile.age === 'u18') s += k.regulation === 'heavy' ? -5 : k.regulation === 'moderate' ? -2 : 1;
   else if (profile.age === '18-24' && k.capital === 'high') s -= 2;
   if (profile.risk === 'safe') s += (k.regulation === 'heavy' ? -2 : 0) + (k.capital === 'high' ? -2 : 1);
@@ -1472,6 +1570,7 @@ function filtered() {
     old: (a, b) => (a.published || '').localeCompare(b.published || '') || a.no - b.no,
     fit: (a, b) => b._fit - a._fit || recent(a, b),
     capital: (a, b) => moneyLow(a) - moneyLow(b) || recent(a, b),
+    pay: (a, b) => payMid(b) - payMid(a) || recent(a, b),
     builders: (a, b) => (b.nb ?? (b.whoIsBuilding || []).length) - (a.nb ?? (a.whoIsBuilding || []).length) || recent(a, b),
     firm: (a, b) => a.firm.localeCompare(b.firm) || recent(a, b)
   }[F.sort] || recent;
@@ -1499,6 +1598,8 @@ function nFiltered() {
     demand: (a, b) => b._dem - a._dem || best(a, b),
     fit: (a, b) => b._fit - a._fit || best(a, b),
     capital: (a, b) => moneyLow(a) - moneyLow(b) || best(a, b),
+    pay: (a, b) => payMid(b) - payMid(a) || best(a, b),
+    auto: (a, b) => (ARANK[autoOf(b)] ?? -1) - (ARANK[autoOf(a)] ?? -1) || payMid(b) - payMid(a) || best(a, b),
     new: (a, b) => (b.found || '').localeCompare(a.found || '') || best(a, b),
     rising: (a, b) => b._delta - a._delta || best(a, b)
   }[NF.sort] || best;
@@ -1511,7 +1612,8 @@ function saveBtn(id, title) {
   return `<button class="save" type="button" data-star="${esc(id)}" aria-pressed="${on}" aria-label="${on ? 'Remove from saved' : 'Save'}: ${esc(title)}">${ic.bookmark}</button>`;
 }
 function factsHTML(r) {
-  return `<dl class="facts"><div><dt>${simpleOn() ? 'Money to start' : 'To start'}</dt><dd${isFree(r) ? ' class="free"' : ''}>${esc(costOf(r))}</dd></div><div><dt>First money</dt><dd>${esc(timeOf(r))}</dd></div></dl>`;
+  const E = simpleOn(), p = payOf(r, 'n2'), a = autoOf(r);
+  return `<dl class="facts${p ? ' three' : ''}"><div><dt>${E ? 'Money to start' : 'To start'}</dt><dd${isFree(r) ? ' class="free"' : ''}>${esc(costOf(r))}</dd></div><div><dt>First money</dt><dd>${esc(timeOf(r))}</dd></div>${p ? `<div><dt>${E ? 'Could earn' : 'Can earn'}</dt><dd class="pay">${esc(payRange(p))}<small>/mo</small></dd></div>` : ''}</dl>${a === 'full' || a === 'most' ? `<span class="autotag" data-auto="${a}">${esc(AUTO[a][0])}</span>` : ''}`;
 }
 function meterHTML(n, big) {
   const E = simpleOn();
@@ -1574,6 +1676,7 @@ function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   const map = { '': 'home', home: 'home', ideas: 'ideas', generator: 'ideas', vault: 'ideas', check: 'check', niches: 'niches', radar: 'niches', startups: 'startups', reports: 'reports', foryou: 'foryou', saved: 'foryou' };
   if (h === 'free') { IF.cost = 'free'; IF.track = 'all'; IF.format = ''; IF.q = ''; saveIF(); show('ideas'); return; }
+  if (h === 'autopilot') { IF.auto = 'most'; IF.track = 'all'; IF.format = ''; IF.cost = ''; IF.pay = ''; IF.q = ''; IF.sort = 'auto'; saveIF(); show('ideas'); return; }
   if (map[h]) { show(map[h]); return; }
   if (itemById(h)) {
     if (VIEW !== 'detail') prevList = VIEW;
@@ -1605,7 +1708,7 @@ $('#back').addEventListener('click', () => {
 
 /* ── Home ──────────────────────────────── */
 function renderHome() {
-  renderPlot(); paintIOTD(); paintTop10(); paintFreeHome();
+  renderPlot(); paintIOTD(); paintTop10(); paintFreeHome(); paintAutoHome();
   const fits = n => regionFits(n.region, profile.country) && ageFits(n, profile.age);
   const best = (a, b) => b._opp - a._opp || a._sat - b._sat || a.no - b.no;
   let top = activeNiches().filter(fits).sort(best);
@@ -2003,6 +2106,8 @@ function nicheDetail(n) {
     ${bigFacts(n)}
     <div class="d-sec">${meterHTML(n, true)}</div>
     ${costSecHTML(n)}
+    ${paySecHTML(n)}
+    ${autoSecHTML(n)}
     ${todoHTML(n)}
     ${(E ? (s.why || n.gap) : n.gap) ? `<section class="d-sec callout"><h2>Why it’s still open</h2><p>${esc(E ? (s.why || n.gap) : n.gap)}</p></section>` : ''}
     ${!E ? `<section class="d-sec"><h2>The opportunity</h2><dl class="kv">${kv('Who pays', n.customer)}${kv('Their problem', n.pain)}${kv('Why now', n.whyNow)}${kv('How it makes money', k.model)}${kv('Part of', n.parent)}</dl></section>` : ''}
@@ -2037,6 +2142,8 @@ function reportDetail(r) {
     ${actionsHTML(r, okUrl(r.url))}
     ${bigFacts(r)}
     ${costSecHTML(r)}
+    ${paySecHTML(r)}
+    ${autoSecHTML(r)}
     ${!E && k.idea ? `<section class="d-sec"><h2>The business idea</h2><p class="pitch">${esc(k.idea)}</p>${k.bestFor ? `<p style="margin-top:14px"><b>Best for:</b> ${esc(k.bestFor)}</p>` : ''}</section>` : ''}
     ${steps.length ? `<section class="d-sec" id="d-start"><h2>How to start</h2>${stepsHTML(steps)}</section>` : ''}
     ${E ? (needsOf(r).length ? `<section class="d-sec" id="d-needs"><h2>What you need</h2>${ticks(needsOf(r))}</section>` : '') : reqsHTML(req)}
@@ -2096,7 +2203,7 @@ function paintMemory() {
 let pLast = null;
 function openProfile() {
   pLast = document.activeElement;
-  ['country', 'age', 'budget', 'time', 'risk', 'ai', 'skills', 'goals', 'situation'].forEach(k => { $('#p-' + k).value = profile[k] || ''; });
+  ['country', 'age', 'budget', 'time', 'risk', 'ai', 'want', 'skills', 'goals', 'situation'].forEach(k => { $('#p-' + k).value = profile[k] || ''; });
   paintMemory(); paintWhere();
   $('#pback').hidden = false; lock();
   $('#p-country').focus({ preventScroll: true });
@@ -2106,7 +2213,7 @@ function closeProfile() {
   if (pLast && document.contains(pLast)) pLast.focus({ preventScroll: true });
 }
 function readProfileForm() {
-  ['country', 'age', 'budget', 'time', 'risk', 'ai'].forEach(k => { profile[k] = $('#p-' + k).value; });
+  ['country', 'age', 'budget', 'time', 'risk', 'ai', 'want'].forEach(k => { profile[k] = $('#p-' + k).value; });
   ['skills', 'goals', 'situation'].forEach(k => { profile[k] = $('#p-' + k).value.trim().slice(0, 2000); });
 }
 $('#open-profile').addEventListener('click', openProfile);
@@ -2137,12 +2244,14 @@ const TRACKS = [['online', 'Online', 'Apps, tools, digital products and online s
 const ONLINE_RX = /\b(app|apps|software|saas|platform|online|digital|website|plugin|extension|template|course|newsletter|youtube|tiktok|podcast|marketplace|bot|remote|virtual)\b/;
 const trackOf = n => n.track || (ONLINE_RX.test(((n.name || '') + ' ' + (n.oneLiner || '')).toLowerCase()) ? 'online' : 'local');
 const trackName = k => (TRACKS.find(t => t[0] === k) || [, 'All'])[1];
-const ISORTS = [['opp', 'Best chance'], ['open', 'Fewest competitors'], ['capital', 'Cheapest to start'], ['new', 'Newest']];
-const IF = Object.assign({ track: 'online', format: '', cost: '', sort: 'opp', q: '' }, store.get('da.ifilters', {}) || {});
+const ISORTS = [['opp', 'Best chance'], ['open', 'Fewest competitors'], ['pay', 'Best pay'], ['auto', 'Most done by AI'], ['capital', 'Cheapest to start'], ['new', 'Newest']];
+const IF = Object.assign({ track: 'online', format: '', cost: '', pay: '', auto: '', sort: 'opp', q: '' }, store.get('da.ifilters', {}) || {});
 IF.q = '';
 if (IF.cost && LRANK[IF.cost] == null) IF.cost = '';
+if (IF.pay && !PAYS.some(o => o[0] === IF.pay)) IF.pay = '';
+if (IF.auto && ARANK[IF.auto] == null) IF.auto = '';
 lim.ideas = PAGE; lim.startups = PAGE; sig.ideas = ''; sig.startups = '';
-const saveIF = () => store.set('da.ifilters', { track: IF.track, format: IF.format, cost: IF.cost, sort: IF.sort });
+const saveIF = () => store.set('da.ifilters', { track: IF.track, format: IF.format, cost: IF.cost, pay: IF.pay, auto: IF.auto, sort: IF.sort });
 
 const fitsVisitor = n => regionFits(n.region, profile.country) && ageFits(n, profile.age);
 const ideaPool = () => activeNiches().filter(fitsVisitor);
@@ -2154,17 +2263,22 @@ function ideaList() {
     (IF.track === 'all' || trackOf(n) === IF.track) &&
     (!IF.format || n.format === IF.format) &&
     levelFits(n, IF.cost) &&
+    payFits(n, IF.pay) &&
+    autoFits(n, IF.auto) &&
     (!terms.length || (h => terms.every(t => h.includes(t)))(nHay(n))));
   const by = {
     opp: best,
     open: (a, b) => a._sat - b._sat || best(a, b),
     capital: (a, b) => moneyLow(a) - moneyLow(b) || best(a, b),
+    pay: (a, b) => payMid(b) - payMid(a) || best(a, b),
+    auto: (a, b) => (ARANK[autoOf(b)] ?? -1) - (ARANK[autoOf(a)] ?? -1) || payMid(b) - payMid(a) || best(a, b),
     new: (a, b) => (b.found || '').localeCompare(a.found || '') || best(a, b)
   }[IF.sort] || best;
   return list.sort(by);
 }
 
 function renderIdeas() {
+  $('#i-sort').value = IF.sort;
   const pool = ideaPool();
   const inTrack = IF.track === 'all' ? pool : pool.filter(n => trackOf(n) === IF.track);
   $('#itracks').innerHTML = [...TRACKS, ['all', 'All']].map(([k, t]) =>
@@ -2178,6 +2292,12 @@ function renderIdeas() {
   const inFmt = IF.format ? inTrack.filter(n => n.format === IF.format) : inTrack;
   $('#icost').innerHTML = `<button type="button" data-icost="" aria-pressed="${!IF.cost}">Any cost</button>` +
     LEVELS.map(([k, t]) => `<button type="button" data-icost="${k}" aria-pressed="${IF.cost === k}">${esc(t)} <b>${inFmt.filter(n => levelFits(n, k)).length}</b></button>`).join('');
+  const inCost = inFmt.filter(n => levelFits(n, IF.cost));
+  $('#ipay').innerHTML = `<button type="button" data-ipay="" aria-pressed="${!IF.pay}">Any pay</button>` +
+    PAYS.map(([k, t]) => `<button type="button" data-ipay="${k}" aria-pressed="${IF.pay === k}">${esc(t)} <b>${inCost.filter(n => payFits(n, k)).length}</b></button>`).join('');
+  const inPay = inCost.filter(n => payFits(n, IF.pay));
+  $('#iauto').innerHTML = `<button type="button" data-iauto="" aria-pressed="${!IF.auto}">Any amount of AI</button>` +
+    AUTOS.map(([k, t]) => `<button type="button" data-iauto="${k}" aria-pressed="${IF.auto === k}">${esc(t)} <b>${inPay.filter(n => autoFits(n, k)).length}</b></button>`).join('');
   $('#itrack-sub').textContent = IF.track === 'all' ? 'Every idea with real demand and few competitors.' : (TRACKS.find(t => t[0] === IF.track) || [, , ''])[2] + '.';
   const list = ideaList();
   const s = JSON.stringify([IF, profile.country, profile.age, MODE]);
@@ -2193,19 +2313,22 @@ function renderIdeas() {
 $('#itracks').addEventListener('click', e => { const b = e.target.closest('[data-itrack]'); if (!b) return; IF.track = b.dataset.itrack; IF.format = ''; saveIF(); renderIdeas(); reveal('#igrid'); });
 $('#iformats').addEventListener('click', e => { const b = e.target.closest('[data-iformat]'); if (!b) return; IF.format = b.dataset.iformat; saveIF(); renderIdeas(); reveal('#igrid'); });
 $('#icost').addEventListener('click', e => { const b = e.target.closest('[data-icost]'); if (!b) return; IF.cost = b.dataset.icost; saveIF(); renderIdeas(); reveal('#igrid'); });
+$('#ipay').addEventListener('click', e => { const b = e.target.closest('[data-ipay]'); if (!b) return; IF.pay = b.dataset.ipay; saveIF(); renderIdeas(); reveal('#igrid'); });
+$('#iauto').addEventListener('click', e => { const b = e.target.closest('[data-iauto]'); if (!b) return; IF.auto = b.dataset.iauto; saveIF(); renderIdeas(); reveal('#igrid'); });
 $('#iq').addEventListener('input', e => { IF.q = e.target.value; renderIdeas(); });
 fillSelect($('#i-sort'), ISORTS);
 $('#i-sort').value = IF.sort;
 $('#i-sort').addEventListener('change', e => { IF.sort = e.target.value; saveIF(); renderIdeas(); });
-$('#iempty-clear').addEventListener('click', () => { IF.q = ''; IF.format = ''; IF.cost = ''; IF.track = 'all'; $('#iq').value = ''; saveIF(); renderIdeas(); });
+$('#iempty-clear').addEventListener('click', () => { IF.q = ''; IF.format = ''; IF.cost = ''; IF.pay = ''; IF.auto = ''; IF.track = 'all'; $('#iq').value = ''; saveIF(); renderIdeas(); });
 
 /* ── Generator: spins through checked, uncrowded ideas ── */
-const GEN = Object.assign({ track: 'any', budget: '' }, store.get('da.gen', {}) || {});
+const GEN = Object.assign({ track: 'any', budget: '', ai: '' }, store.get('da.gen', {}) || {});
 const GBUDGETS = [['', 'Any budget'], ...LEVELS];
 if (GEN.budget && LRANK[GEN.budget] == null) GEN.budget = '';
+if (GEN.ai && ARANK[GEN.ai] == null) GEN.ai = '';
 let genPick = null, genSeen = [];
 function genPool() {
-  return ideaPool().filter(n => n._sat <= 45 && (GEN.track === 'any' || trackOf(n) === GEN.track) && levelFits(n, GEN.budget));
+  return ideaPool().filter(n => n._sat <= 45 && (GEN.track === 'any' || trackOf(n) === GEN.track) && levelFits(n, GEN.budget) && autoFits(n, GEN.ai));
 }
 function spin() {
   let pool = genPool().filter(n => !genSeen.includes(n.id));
@@ -2219,6 +2342,7 @@ function spin() {
 function paintGen(flash) {
   $('#gtrack').innerHTML = [['any', 'Any'], ...TRACKS.map(t => [t[0], t[1]])].map(([k, t]) => `<button type="button" data-gtrack="${k}" aria-pressed="${GEN.track === k}">${esc(t)}</button>`).join('');
   $('#gbudget').value = GEN.budget;
+  $('#gai').value = GEN.ai;
   const out = $('#gen-out');
   if (!genPick) {
     out.innerHTML = genPool().length ? '' : '<p class="loading">No idea matches these choices yet. Try another type or budget.</p>';
@@ -2229,6 +2353,8 @@ function paintGen(flash) {
 $('#gtrack').addEventListener('click', e => { const b = e.target.closest('[data-gtrack]'); if (!b) return; GEN.track = b.dataset.gtrack; store.set('da.gen', GEN); genSeen = []; spin(); });
 fillSelect($('#gbudget'), GBUDGETS);
 $('#gbudget').addEventListener('change', e => { GEN.budget = e.target.value; store.set('da.gen', GEN); genSeen = []; spin(); });
+fillSelect($('#gai'), [['', 'Any'], ['most', 'AI does most of it'], ['full', 'Runs itself']]);
+$('#gai').addEventListener('change', e => { GEN.ai = e.target.value; store.set('da.gen', GEN); genSeen = []; spin(); });
 $('#gen-spin').addEventListener('click', spin);
 
 /* AI-invented ideas (only where the page can use Claude) */
@@ -2240,7 +2366,8 @@ async function aiGenerate() {
   const avoid = activeNiches().map(n => n.name).slice(0, 120).join('; ');
   const budget = GEN.budget === 'free' ? 'Must be startable for $0 by one person (an AI subscription like Claude they already pay for is fine).' : GEN.budget ? `Must be startable by one person for ${CAP[GEN.budget].toLowerCase()}.` : '';
   const type = GEN.track === 'any' ? 'Any type (online, local or unusual).' : GEN.track === 'online' ? 'Online only: apps for Google Play or the App Store, browser extensions, small software, AI tools for one job, digital products, content channels or online services.' : GEN.track === 'local' ? 'Local: run in a real place.' : 'Wild: unusual, creative ideas that still have real buyers.';
-  const prompt = `Invent 3 new business ideas for a small founder. ${type} ${budget}
+  const aiRule = GEN.ai ? `AI must do ${GEN.ai === 'full' ? 'nearly all' : 'most'} of the work: one person uses AI tools (Claude Code, automation tools) to build the product and run it day to day. For each idea say what AI builds, what it runs, and what still needs the person (usually finding customers and checking quality).` : '';
+  const prompt = `Invent 3 new business ideas for a small founder. ${type} ${budget} ${aiRule}
 Visitor: ${profileSummary() || 'not given'}${profile.skills ? '; skills: ' + profile.skills : ''}${profile.goals ? '; wants: ' + profile.goals : ''}.
 Rules: each idea is specific (a clear customer, their problem, the solution). It must be realistic to start small and likely NOT saturated: avoid crowded categories (dropshipping, generic AI writing or chat apps, food delivery, generic fitness or to-do apps, crypto). Explain honestly why it is still open. Never invent statistics. Plain, simple English.
 Do not repeat these ideas already on the site: ${avoid}.
@@ -2544,6 +2671,7 @@ function paintCompare(xs) {
   const minBy = f => { const v = xs.map(f); const m = Math.min(...v); return v.map(x => x === m && v.filter(y => y === m).length < v.length); };
   const maxBy = f => { const v = xs.map(f); const m = Math.max(...v); return v.map(x => x === m && v.filter(y => y === m).length < v.length); };
   const cheap = minBy(moneyLow);
+  const rich = maxBy(payMid), autoBest = maxBy(x => ARANK[autoOf(x)] ?? -1);
   const open = minBy(x => isNiche(x) ? x._sat : 999), opp = maxBy(x => isNiche(x) ? x._opp : -1);
   $('#cmp').style.setProperty('--n', xs.length);
   $('#cmp').innerHTML = xs.map((x, i) => {
@@ -2556,6 +2684,9 @@ function paintCompare(xs) {
       ${cmpRow(E ? 'Start alone' : 'To start alone', costOf(x), cheap[i] ? 'best' : '')}
       ${x.costs?.team ? cmpRow(E ? 'With help' : 'With a team', x.costs.team) : ''}
       ${cmpRow('First money', timeOf(x))}
+      ${payOf(x, 'n1') ? cmpRow(E ? 'After 1 year' : 'Pay, year 1', payRange(payOf(x, 'n1')) + '/mo') : ''}
+      ${payOf(x, 'n2') ? cmpRow(E ? 'If it goes well' : 'If it goes well', payRange(payOf(x, 'n2')) + '/mo', rich[i] ? 'best' : '') : ''}
+      ${autoOf(x) ? cmpRow(E ? 'AI can do' : 'AI automation', AUTO[autoOf(x)][0], autoBest[i] ? 'best' : '') : ''}
       ${cmpRow(E ? 'Rules' : 'Regulation', E ? (REG_SIMPLE[x.starter?.regulation] || '—') : (REG[x.starter?.regulation] || '—'))}
       ${cmpRow('Where', /global|world/i.test(x.region || 'Global') ? (E ? 'Anywhere' : 'Global') : x.region)}
       ${x.format ? cmpRow('Type', x.format) : ''}
@@ -2644,10 +2775,16 @@ $('#log').addEventListener('click', e => {
   location.hash = g.dataset.goto;
   if (!docked()) closeAdvisor();
 });
-const SECTIONS = { costs: '#d-costs', steps: '#d-start', test: '#d-test', evidence: '#detail details[data-k=evidence]', competitors: '#detail details[data-k=build]', scores: '#detail details[data-k=scores]', history: '#detail details[data-k=history]', needs: '#d-needs' };
+const SECTIONS = { costs: '#d-costs', pay: '#d-pay', calculator: '#pcalc', ai: '#d-auto', steps: '#d-start', test: '#d-test', evidence: '#detail details[data-k=evidence]', competitors: '#detail details[data-k=build]', scores: '#detail details[data-k=scores]', history: '#detail details[data-k=history]', needs: '#d-needs' };
 const brief = x => isNiche(x)
-  ? { id: x.id, name: x.name, stage: stageLabel(x._stage), saturation: x._sat, opportunity: x._opp, cost: costOf(x), free: isFree(x) }
-  : { id: x.id, title: x.title, firm: x.firm, cost: costOf(x), free: isFree(x) };
+  ? { id: x.id, name: x.name, stage: stageLabel(x._stage), saturation: x._sat, opportunity: x._opp, cost: costOf(x), free: isFree(x), ...payBrief(x) }
+  : { id: x.id, title: x.title, firm: x.firm, cost: costOf(x), free: isFree(x), ...payBrief(x) };
+function payBrief(x) {
+  const o = {}, a = payOf(x, 'n1'), b = payOf(x, 'n2');
+  if (a) { o.payYear1 = payRange(a) + '/month'; o.payIfGoesWell = payRange(b) + '/month'; o.hoursPerWeek = x.earn.hrs; }
+  if (autoOf(x)) o.ai = AUTO[autoOf(x)][0];
+  return o;
+}
 
 function extraTools(notes) {
   const ids = a => (Array.isArray(a) ? a : []).map(v => String(v || '').trim()).filter(id => itemById(id));
@@ -2694,6 +2831,8 @@ function extraTools(notes) {
     inputSchema: { type: 'object', properties: {
       track: { type: 'string', enum: ['online', 'local', 'wild', 'all'] },
       cost: { type: 'string', enum: ['', 'free', 'u1k', '1-5k', '5-50k'] },
+      pay: { type: 'string', enum: ['', '1k', '3k', '8k'], description: 'Monthly profit if it goes well is at least this' },
+      ai: { type: 'string', enum: ['', 'full', 'most'], description: 'full = runs itself with AI; most = AI does most of the work or more' },
       format: { type: 'string' },
       sort: { type: 'string', enum: ISORTS.map(o => o[0]) },
       search: { type: 'string' }
@@ -2702,6 +2841,8 @@ function extraTools(notes) {
       inp = inp || {};
       if (inp.track) IF.track = inp.track;
       if (inp.cost != null) IF.cost = LRANK[inp.cost] != null ? inp.cost : '';
+      if (inp.pay != null) IF.pay = PAYS.some(o => o[0] === inp.pay) ? inp.pay : '';
+      if (inp.ai != null) IF.auto = inp.ai === 'full' || inp.ai === 'most' ? inp.ai : '';
       IF.format = inp.format != null ? String(inp.format) : inp.track ? '' : IF.format;
       if (inp.sort && ISORTS.some(o => o[0] === inp.sort)) IF.sort = inp.sort;
       IF.q = inp.search != null ? String(inp.search).slice(0, 80) : '';
@@ -2793,6 +2934,94 @@ function extraTools(notes) {
       return { steps: st.length };
     }
   }];
+}
+
+/* ── Expected pay ── */
+const BLS_URL = 'https://www.bls.gov/bdm/bdmage.htm';
+function price(v) { const a = Math.abs(v); return a < 20 ? '$' + a.toFixed(2).replace(/\.00$/, '') : money(v); }
+function salesTxt(e, r) {
+  const f = v => v >= 10 ? Math.round(v) : Math.round(v * 10) / 10;
+  if (e.per !== 'month' && r[1] < 1 && r[0] > 0) {
+    const a = Math.round(1 / r[1]), b = Math.round(1 / r[0]);
+    return a === b ? `1 sale every ${a} months` : `1 sale every ${a}–${b} months`;
+  }
+  const n = f(r[0]) === f(r[1]) ? `${f(r[1])}` : `${f(r[0])}–${f(r[1])}`;
+  return `${n} ${e.per === 'month' ? 'paying customers' : 'sales a month'}`;
+}
+function payMath(e, r) {
+  return `${salesTxt(e, r)} × ${price(e.unit)}${e.keep < 0.995 ? ` × ${Math.round(e.keep * 100)}% kept` : ''}${e.fixed ? ` − ${money(e.fixed)} costs` : ''}`;
+}
+function paySecHTML(x) {
+  const e = x && x.earn;
+  if (!e || !Array.isArray(e.n1) || !Array.isArray(e.n2)) return '';
+  const E = simpleOn(), y1 = payOf(x, 'n1'), y3 = payOf(x, 'n2');
+  const top = Math.max(3600, y3[1], y1[1]) * 1.06, pct = v => Math.max(0, Math.min(100, v / top * 100));
+  const bar = (p, c) => `<div class="pbar ${c}" style="--ft:${pct(3000)}%"><i style="left:${pct(p[0])}%;width:${Math.max(1.2, pct(p[1]) - pct(p[0]))}%"></i></div>`;
+  const mid1 = (y1[0] + y1[1]) / 2, hr1 = e.hrs && mid1 > 0 ? mid1 / (e.hrs * 4.33) : 0;
+  const unitTxt = `${price(e.unit)} ${e.what || (e.per === 'month' ? 'a month per customer' : 'per sale')}`;
+  const frac = e.n2[1] < 4, maxN = frac ? Math.max(2, Math.ceil(e.n2[1] * 2)) : Math.max(10, Math.ceil(e.n2[1] * 1.6));
+  const start = Math.round((e.n1[0] + e.n1[1]) / 2 * (frac ? 10 : 1)) / (frac ? 10 : 1);
+  return `<section class="d-sec" id="d-pay"><h2>${E ? 'What you could earn' : 'Expected pay'}</h2>
+    <p>${E ? 'Money you keep each month after costs, before tax. Worked out from normal prices and customer numbers.' : 'Monthly profit you keep after running costs, before tax, worked out from typical prices and customer numbers.'}</p>
+    <div class="paybox">
+      <div class="prow"><div class="plab"><b>${E ? 'After 1 year' : 'Year 1, typical'}</b><span>${esc(payMath(e, e.n1))}</span></div><div class="pval">${esc(payRange(y1))}<small> a month</small></div>${bar(y1, 'y1')}</div>
+      <div class="prow"><div class="plab"><b>${E ? 'If it goes well' : 'If it goes well, year 2–3'}</b><span>${esc(payMath(e, e.n2))}</span></div><div class="pval good">${esc(payRange(y3))}<small> a month</small></div>${bar(y3, 'y3')}</div>
+      <div class="pscale"><span style="left:${pct(3000)}%">${E ? 'Full-time pay' : 'Full-time income'}, $3k</span></div>
+    </div>
+    <p class="payhrs">${e.hrs ? `About ${e.hrs} hours a week in year 1${hr1 >= 1 ? `, so roughly ${money(hr1)} an hour` : ''}.` : ''} ${e.ft ? (E ? 'Can become a full-time income.' : 'Can realistically become a full-time income.') : (E ? 'Best as side money.' : 'Realistically a side income.')}</p>
+    <div class="calc" id="pcalc" data-per="${esc(e.per)}">
+      <h3>${E ? 'Try your own numbers' : 'Try your own numbers'}</h3>
+      <div class="cgrid">
+        <label>Price${e.per === 'month' ? ' per customer, per month' : ' per sale'} ($)<input type="number" inputmode="decimal" min="0" step="any" id="pc-unit" value="${+e.unit}"></label>
+        <label>${e.per === 'month' ? 'Paying customers' : 'Sales a month'} <output id="pc-nv">${start}</output><input type="range" id="pc-n" min="0" max="${maxN}" step="${frac ? 0.1 : 1}" value="${start}"></label>
+        <label>Share you keep <output id="pc-kv">${Math.round(e.keep * 100)}%</output><input type="range" id="pc-keep" min="5" max="100" step="1" value="${Math.round(e.keep * 100)}"></label>
+        <label>Running costs a month ($)<input type="number" inputmode="decimal" min="0" step="any" id="pc-fixed" value="${+e.fixed}"></label>
+      </div>
+      <p class="cout" aria-live="polite"><span>You'd keep about</span> <b id="pc-out"></b> <span id="pc-yr"></span></p>
+      <p class="hint">${esc(unitTxt)} is the typical price we used.</p>
+    </div>
+    ${e.basis ? `<p class="paynote"><b>${E ? 'Where these numbers come from' : 'Based on'}:</b> ${esc(e.basis)}${e.src ? ` <span class="src">(${esc(e.src)})</span>` : ''}</p>` : ''}
+    <p class="paynote"><b>${E ? 'Honest odds' : 'Honest odds'}:</b> ${e.odds ? esc(e.odds) + ' ' : ''}Across all new US businesses, about 1 in 5 close in their first year and about half within 5 years (<a href="${BLS_URL}" target="_blank" rel="noopener">US Bureau of Labor Statistics</a>).</p>
+  </section>`;
+}
+function paintCalc() {
+  const c = $('#pcalc'); if (!c) return;
+  const u = Math.max(0, +$('#pc-unit').value || 0), n = +$('#pc-n').value || 0, k = (+$('#pc-keep').value || 0) / 100, f = Math.max(0, +$('#pc-fixed').value || 0);
+  const v = Math.round(u * n * k - f);
+  $('#pc-nv').textContent = n; $('#pc-kv').textContent = Math.round(k * 100) + '%';
+  $('#pc-out').textContent = money(v) + ' a month';
+  $('#pc-out').className = v < 0 ? 'neg' : v >= 3000 ? 'good' : '';
+  $('#pc-yr').textContent = v > 0 ? `(${money(v * 12)} a year)` : v < 0 ? '(losing money)' : '';
+}
+document.addEventListener('input', e => { if (e.target.closest && e.target.closest('#pcalc')) paintCalc(); });
+new MutationObserver(() => { if ($('#pcalc') && !$('#pc-out').textContent) paintCalc(); }).observe($('#detail'), { childList: true, subtree: true });
+
+/* ── Run it with AI ── */
+function autoSecHTML(x) {
+  const a = x && x.auto, lv = autoOf(x);
+  if (!a || !lv || !a.build) return '';
+  const E = simpleOn(), r = ARANK[lv];
+  const y3 = payOf(x, 'n2'), mid = y3 ? (y3[0] + y3[1]) / 2 : 0, hr = a.hrs && mid > 0 ? mid / (a.hrs * 4.33) : 0;
+  const segs = ['low', 'half', 'most', 'full'].map(k => `<span class="${ARANK[k] <= r ? 'on' : ''}"><em>${esc(AUTO[k][0])}</em></span>`).join('');
+  return `<section class="d-sec" id="d-auto"><h2>${E ? 'Can AI do it for you?' : 'Run it with AI'}</h2>
+    <div class="ameter" data-auto="${lv}" role="img" aria-label="How much AI can do: ${esc(AUTO[lv][0])}">${segs}</div>
+    <p class="alead"><b>${esc(AUTO[lv][0])}.</b> ${esc(AUTO[lv][1])}. About ${a.hrs} hour${a.hrs === 1 ? '' : 's'} a week once it is running${hr >= 1 ? `, so roughly ${money(hr)} an hour if it goes well` : ''}.</p>
+    <div class="agrid">
+      <section><h3>${E ? 'AI can build' : 'AI builds'}</h3><p>${esc(a.build)}</p></section>
+      <section><h3>${E ? 'AI can run' : 'AI runs'}</h3><p>${esc(a.run)}</p></section>
+      <section><h3>${E ? 'You still do' : 'Still needs you'}</h3><p>${esc(a.human)}</p></section>
+    </div>
+    ${a.steps && a.steps.length ? `<h3 class="ah">${E ? 'How to build it with AI' : 'Build it with AI'}</h3><ol class="asteps">${a.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : ''}
+    ${a.tools && a.tools.length ? `<p class="atools">${a.tools.map(t => `<span>${esc(t)}</span>`).join('')}</p>` : ''}
+    <p class="paynote">${E ? 'Nothing runs fully by itself. Finding customers and keeping their trust is still your job.' : 'No business fully runs itself: finding customers, keeping their trust and checking the AI’s work stay with you.'}</p>
+  </section>`;
+}
+function paintAutoHome() {
+  const el = $('#home-auto'); if (!el) return;
+  const by = (a, b) => (ARANK[autoOf(b)] ?? -1) - (ARANK[autoOf(a)] ?? -1) || payMid(b) - payMid(a) || b._opp - a._opp;
+  let list = activeNiches().filter(n => autoFits(n, 'most') && fitsVisitor(n)).sort(by);
+  if (list.length < 3) list = activeNiches().filter(n => autoFits(n, 'most')).sort(by);
+  el.innerHTML = list.slice(0, 3).map(n => nicheCardHTML(n)).join('') || '<p class="loading">AI-run ideas appear here once they are checked.</p>';
 }
 /* ── Advisor ─────────────────────────── */
 let sample = null, toolsOk = false, advReady = false, advChecked = false;
@@ -3035,6 +3264,8 @@ How to help:
 - Use real numbers where you know them, as ranges, and say plainly when you're unsure. Never invent statistics, and never attribute a figure to a report or niche unless it appears in its entry.
 - Niche Radar scoring: Saturation (0-100) adds four crowding scores of 1-5: dedicated competitors, venture funding in the last 24 months, big incumbents, and crowded search results, ads and marketplaces. Opportunity (0-100) is 55% demand (demand, pain, timing) and 45% openness (100 minus saturation). Stages: Wide open 0-25, Early 26-45, Heating up 46-65, Crowded 66+. When someone wants an idea with little competition, start from the radar and quote its scores. Some niches list checks still to run (stillToVerify, e.g. a funding search); when you recommend one of those, say its scores are provisional until those checks run. You may brainstorm niches that are not on the radar, but say clearly that they are unverified ideas the radar has not checked.
 - Start costs: each idea shows two prices. "Just you" is the cash one person needs to reach the first paying customer, doing the work themselves with AI tools; it leaves out an AI subscription they may already pay for (about $20 a month, like Claude Pro). "With a team" is the cost if they pay others (developers, designers, staff). "Free" means $0 to the first customer; "Free with AI" means $0 once they have an AI tool. ${profile.ai === 'yes' ? 'This person already pays for an AI tool, so AI-path ideas cost them nothing extra.' : profile.ai === 'no' ? 'This person does not pay for an AI tool yet: add about $20 a month where AI does the work.' : 'You do not know if they pay for an AI tool; ask when it changes the answer.'} When cost comes up, give both paths in a short list. Be realistic: never call something free if it needs paid licences, insurance, stock or equipment.
+- Expected pay: most ideas carry payYear1 (typical monthly profit around month 12) and payIfGoesWell (monthly profit by year 2-3 if it goes well, roughly the top quarter), worked out as price x sales x share kept - running costs, in US dollars before tax. Quote these as estimates, always with year 1 first, and never promise income. Say plainly that many new businesses earn little in year one; about 1 in 5 new US businesses close in their first year and about half within 5 years (US Bureau of Labor Statistics). The page has a calculator on each idea (point_to section "calculator") where they can try their own price and customer numbers. ${+profile.want ? `This person wants about $${profile.want} a month; prefer ideas whose good-case pay reaches that (search_catalog min_pay).` : 'If pay matters to them, ask what they want to make a month and save it with update_profile want.'}
+- AI automation: each idea has ai = Runs itself, Mostly AI, Half AI or Hands-on, plus what AI can build, what it can run, what still needs the person, tools and build steps (point_to section "ai"). When someone wants a business AI can build and run, use search_catalog ai "most" or "full" (or show_ideas ai) and sort by pay. Be honest: nothing "prints money"; AI can build software, content and workflows, but finding customers, trust, quality checks and legal duties stay with the person. Never use hype like "passive income".
 - You can answer any other question too: business, marketing, fundraising, money basics, tech, anything.
 - Point to entries by name when useful.${toolsOk ? `
 - You can control the page they are looking at:
@@ -3070,6 +3301,8 @@ function searchCatalog(inp) {
     const st = x.starter || {};
     if (inp.sector && x.sector !== inp.sector) continue;
     if (inp.max_capital && !levelFits(x, inp.max_capital)) continue;
+    if (+inp.min_pay && payMid(x) < +inp.min_pay) continue;
+    if (inp.ai && !autoFits(x, inp.ai)) continue;
     if (regMax != null && (REGS[st.regulation] ?? 9) > regMax) continue;
     if (inp.country && !regionFits(x.region, String(inp.country))) continue;
     if (inp.stage && (!isNiche(x) || x._stage !== inp.stage)) continue;
@@ -3084,8 +3317,8 @@ function searchCatalog(inp) {
   out.sort((a, b) => b[0] - a[0]);
   const n = Math.min(20, Math.max(1, Math.round(+inp.limit) || 12));
   return { totalMatches: out.length, results: out.slice(0, n).map(([, x]) => isNiche(x)
-    ? { id: x.id, kind: 'niche', name: x.name, oneLiner: x.oneLiner, sector: x.sector, region: x.region || 'Global', stage: stageLabel(x._stage), saturation: x._sat, opportunity: x._opp, cost: costOf(x), withTeam: x.costs?.team, regulation: x.starter?.regulation, provisional: !!(x.todo || []).length }
-    : { id: x.id, kind: 'report', title: x.title, firm: x.firm, published: x.published, sector: x.sector, region: x.region || 'Global', idea: x.simple?.headline, cost: costOf(x), withTeam: x.costs?.team, regulation: x.starter?.regulation }) };
+    ? { id: x.id, kind: 'niche', name: x.name, oneLiner: x.oneLiner, sector: x.sector, region: x.region || 'Global', stage: stageLabel(x._stage), saturation: x._sat, opportunity: x._opp, cost: costOf(x), withTeam: x.costs?.team, ...payBrief(x), regulation: x.starter?.regulation, provisional: !!(x.todo || []).length }
+    : { id: x.id, kind: 'report', title: x.title, firm: x.firm, published: x.published, sector: x.sector, region: x.region || 'Global', idea: x.simple?.headline, cost: costOf(x), withTeam: x.costs?.team, ...payBrief(x), regulation: x.starter?.regulation }) };
 }
 
 function tools(notes) {
@@ -3103,6 +3336,8 @@ function tools(notes) {
       kind: { type: 'string', enum: ['both', 'niches', 'reports'] },
       sector: { type: 'string', enum: SECTORS },
       max_capital: { type: 'string', enum: ['free', 'u1k', '1-5k', '5-50k'], description: 'Most cash one person needs to reach the first paying customer: free = $0 (an AI subscription they already pay for is fine), u1k = under $1k, 1-5k = under $5k, 5-50k = under $50k' },
+      min_pay: { type: 'number', description: 'Only ideas whose monthly profit, if it goes well (year 2-3), is at least this many US dollars (midpoint)' },
+      ai: { type: 'string', enum: ['full', 'most', 'half'], description: 'Only ideas where AI can do at least this much: full = runs itself, most = AI does most of the work, half = AI does a lot' },
       max_regulation: { type: 'string', enum: ['light', 'moderate', 'heavy'] },
       country: { type: 'string', description: 'Only entries that apply in this country (global ones included)' },
       stage: { type: 'string', enum: ['open', 'early', 'heating', 'crowded'], description: 'Niches only' },
@@ -3221,10 +3456,11 @@ function tools(notes) {
       budget: { type: 'string', enum: enumOf(BUDGETS), description: 'Money they can put in: u1k, 1-10k, 10-50k, 50-250k, 250k+' },
       time: { type: 'string', enum: enumOf(TIMES), description: 'side = a few hours a week, part = 10-25h, full = full-time' },
       risk: { type: 'string', enum: enumOf(RISKS) },
-      ai: { type: 'string', enum: ['yes', 'no'], description: 'Whether they already pay for an AI tool such as Claude, ChatGPT or Cursor' }
+      ai: { type: 'string', enum: ['yes', 'no'], description: 'Whether they already pay for an AI tool such as Claude, ChatGPT or Cursor' },
+      want: { type: 'string', enum: ['500', '1500', '3000', '8000'], description: 'Monthly profit they want: 500 side money, 1500 part-time wage, 3000 full-time pay, 8000 big money' }
     } },
     execute: async (input) => {
-      const ok = { country: COUNTRIES.map(c => c[0]), age: enumOf(AGES), budget: enumOf(BUDGETS), time: enumOf(TIMES), risk: enumOf(RISKS), ai: ['yes', 'no'] };
+      const ok = { country: COUNTRIES.map(c => c[0]), age: enumOf(AGES), budget: enumOf(BUDGETS), time: enumOf(TIMES), risk: enumOf(RISKS), ai: ['yes', 'no'], want: ['500', '1500', '3000', '8000'] };
       const changed = [];
       for (const k of Object.keys(ok)) {
         const v = input && input[k] != null ? String(input[k]) : null;
