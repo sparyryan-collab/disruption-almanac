@@ -1304,7 +1304,7 @@ const scrollMem = {};
 let MODE = store.get('da.mode', null) || (window.innerWidth < 620 ? 'simple' : 'full');
 let picks = store.get('da.picks', null);
 const simpleOn = () => MODE === 'simple';
-const costOf = r => r.costs ? (r.costs.free ? (r.costs.ai ? 'Free with AI' : 'Free') : r.costs.solo) : r.simple?.cost || (String(r.starter?.capitalRange || '').match(/\$[\d.,]+[kKmM]?\s*[–-]\s*\$?[\d.,]+[kKmM]?/) || [r.starter?.capitalRange || CAP[r.starter?.capital] || '—'])[0];
+const costOf = r => r.costs ? (r.costs.free ? (r.costs.ai && profile.ai !== 'yes' ? 'Free + AI app' : 'Free') : r.costs.solo) : r.simple?.cost || (String(r.starter?.capitalRange || '').match(/\$[\d.,]+[kKmM]?\s*[–-]\s*\$?[\d.,]+[kKmM]?/) || [r.starter?.capitalRange || CAP[r.starter?.capital] || '—'])[0];
 function rangeLow(str) {
   const m = String(str || '').match(/\$\s?([\d.,]+)\s?([kKmM]?)/);
   if (!m) return null;
@@ -1338,10 +1338,11 @@ const payRange = p => !p ? '' : money(p[0]) === money(p[1]) ? money(p[1]) : `${m
 const PAYS = [['1k', '$1k+ a month', 1000], ['3k', '$3k+ a month', 3000], ['8k', '$8k+ a month', 8000]];
 const payFits = (x, k) => { if (!k) return true; const t = (PAYS.find(o => o[0] === k) || [])[2]; return !t || payMid(x) >= t; };
 /* AI automation: how much AI can build and run. */
-const AUTO = { full: ['Runs itself', 'AI builds it and runs nearly all of it'], most: ['Mostly AI', 'AI does most of the work, you handle sales and checks'], half: ['Half AI', 'AI saves lots of time, you still do the core work'], low: ['Hands-on', 'Needs people or physical work, AI helps with admin'] };
+const AUTO = { full: ['AI runs it', 'AI builds it and runs nearly all of it, you check in'], most: ['AI does most', 'AI does most of the work, you handle sales and checks'], half: ['AI does half', 'AI saves lots of time, you still do the core work'], low: ['You do most', 'Needs people or physical work, AI only helps with admin'] };
+const AUTOTAG = { full: 'AI runs it for you', most: 'AI does most of the work' };
 const ARANK = { full: 3, most: 2, half: 1, low: 0 };
 const autoOf = x => (x && x.auto && ARANK[x.auto.level] != null ? x.auto.level : null);
-const AUTOS = [['full', 'Runs itself'], ['most', 'Mostly AI or more']];
+const AUTOS = [['full', 'AI runs it'], ['most', 'AI does most or all']];
 const autoFits = (x, k) => !k || (autoOf(x) != null && ARANK[autoOf(x)] >= ARANK[k]);
 const timeOf = r => r.simple?.time || r.starter?.timeToRevenue || '—';
 const needsOf = r => (r.simple?.need && r.simple.need.length) ? r.simple.need : [];
@@ -1613,7 +1614,7 @@ function saveBtn(id, title) {
 }
 function factsHTML(r) {
   const E = simpleOn(), p = payOf(r, 'n2'), a = autoOf(r);
-  return `<dl class="facts${p ? ' three' : ''}"><div><dt>${E ? 'Money to start' : 'To start'}</dt><dd${isFree(r) ? ' class="free"' : ''}>${esc(costOf(r))}</dd></div><div><dt>First money</dt><dd>${esc(timeOf(r))}</dd></div>${p ? `<div><dt>${E ? 'Could earn' : 'Can earn'}</dt><dd class="pay">${esc(payRange(p))}<small>/mo</small></dd></div>` : ''}</dl>${a === 'full' || a === 'most' ? `<span class="autotag" data-auto="${a}">${esc(AUTO[a][0])}</span>` : ''}`;
+  return `<dl class="facts${p ? ' three' : ''}"><div><dt>${E ? 'Money to start' : 'To start'}</dt><dd${isFree(r) ? ' class="free"' : ''}>${costOf(r).startsWith('Free + ') ? 'Free<small> + AI app</small>' : esc(costOf(r))}</dd></div><div><dt>First money</dt><dd>${esc(timeOf(r))}</dd></div>${p ? `<div><dt>${E ? 'Could earn' : 'Can earn'}</dt><dd class="pay">${esc(payRange(p))}<small>/mo</small></dd></div>` : ''}</dl>${a === 'full' || a === 'most' ? `<span class="autotag" data-auto="${a}">${esc(AUTOTAG[a])}</span>` : ''}`;
 }
 function meterHTML(n, big) {
   const E = simpleOn();
@@ -2353,7 +2354,7 @@ function paintGen(flash) {
 $('#gtrack').addEventListener('click', e => { const b = e.target.closest('[data-gtrack]'); if (!b) return; GEN.track = b.dataset.gtrack; store.set('da.gen', GEN); genSeen = []; spin(); });
 fillSelect($('#gbudget'), GBUDGETS);
 $('#gbudget').addEventListener('change', e => { GEN.budget = e.target.value; store.set('da.gen', GEN); genSeen = []; spin(); });
-fillSelect($('#gai'), [['', 'Any'], ['most', 'AI does most of it'], ['full', 'Runs itself']]);
+fillSelect($('#gai'), [['', 'Any'], ['most', 'AI does most or all'], ['full', 'AI runs it']]);
 $('#gai').addEventListener('change', e => { GEN.ai = e.target.value; store.set('da.gen', GEN); genSeen = []; spin(); });
 $('#gen-spin').addEventListener('click', spin);
 
@@ -3263,9 +3264,9 @@ How to help:
 - When asked what it takes to start: cover legal structure, every licence, permit and registration with the real regulator names for their country, startup costs as ranges in their currency, skills, team, tools, timeline, pricing and how to win the first customers. Tell them to confirm licences with the official source.
 - Use real numbers where you know them, as ranges, and say plainly when you're unsure. Never invent statistics, and never attribute a figure to a report or niche unless it appears in its entry.
 - Niche Radar scoring: Saturation (0-100) adds four crowding scores of 1-5: dedicated competitors, venture funding in the last 24 months, big incumbents, and crowded search results, ads and marketplaces. Opportunity (0-100) is 55% demand (demand, pain, timing) and 45% openness (100 minus saturation). Stages: Wide open 0-25, Early 26-45, Heating up 46-65, Crowded 66+. When someone wants an idea with little competition, start from the radar and quote its scores. Some niches list checks still to run (stillToVerify, e.g. a funding search); when you recommend one of those, say its scores are provisional until those checks run. You may brainstorm niches that are not on the radar, but say clearly that they are unverified ideas the radar has not checked.
-- Start costs: each idea shows two prices. "Just you" is the cash one person needs to reach the first paying customer, doing the work themselves with AI tools; it leaves out an AI subscription they may already pay for (about $20 a month, like Claude Pro). "With a team" is the cost if they pay others (developers, designers, staff). "Free" means $0 to the first customer; "Free with AI" means $0 once they have an AI tool. ${profile.ai === 'yes' ? 'This person already pays for an AI tool, so AI-path ideas cost them nothing extra.' : profile.ai === 'no' ? 'This person does not pay for an AI tool yet: add about $20 a month where AI does the work.' : 'You do not know if they pay for an AI tool; ask when it changes the answer.'} When cost comes up, give both paths in a short list. Be realistic: never call something free if it needs paid licences, insurance, stock or equipment.
+- Start costs: each idea shows two prices. "Just you" is the cash one person needs to reach the first paying customer, doing the work themselves with AI tools; it leaves out an AI subscription they may already pay for (about $20 a month, like Claude Pro). "With a team" is the cost if they pay others (developers, designers, staff). "Free" means $0 to the first customer; "Free + AI app" means $0 once they have an AI tool (shown as just "Free" when they already pay for one). ${profile.ai === 'yes' ? 'This person already pays for an AI tool, so AI-path ideas cost them nothing extra.' : profile.ai === 'no' ? 'This person does not pay for an AI tool yet: add about $20 a month where AI does the work.' : 'You do not know if they pay for an AI tool; ask when it changes the answer.'} When cost comes up, give both paths in a short list. Be realistic: never call something free if it needs paid licences, insurance, stock or equipment.
 - Expected pay: most ideas carry payYear1 (typical monthly profit around month 12) and payIfGoesWell (monthly profit by year 2-3 if it goes well, roughly the top quarter), worked out as price x sales x share kept - running costs, in US dollars before tax. Quote these as estimates, always with year 1 first, and never promise income. Say plainly that many new businesses earn little in year one; about 1 in 5 new US businesses close in their first year and about half within 5 years (US Bureau of Labor Statistics). The page has a calculator on each idea (point_to section "calculator") where they can try their own price and customer numbers. ${+profile.want ? `This person wants about $${profile.want} a month; prefer ideas whose good-case pay reaches that (search_catalog min_pay).` : 'If pay matters to them, ask what they want to make a month and save it with update_profile want.'}
-- AI automation: each idea has ai = Runs itself, Mostly AI, Half AI or Hands-on, plus what AI can build, what it can run, what still needs the person, tools and build steps (point_to section "ai"). When someone wants a business AI can build and run, use search_catalog ai "most" or "full" (or show_ideas ai) and sort by pay. Be honest: nothing "prints money"; AI can build software, content and workflows, but finding customers, trust, quality checks and legal duties stay with the person. Never use hype like "passive income".
+- AI automation: each idea has ai = AI runs it, AI does most, AI does half or You do most, plus what AI can build, what it can run, what still needs the person, tools and build steps (point_to section "ai"). When someone wants a business AI can build and run, use search_catalog ai "most" or "full" (or show_ideas ai) and sort by pay. Be honest: nothing "prints money"; AI can build software, content and workflows, but finding customers, trust, quality checks and legal duties stay with the person. Never use hype like "passive income".
 - You can answer any other question too: business, marketing, fundraising, money basics, tech, anything.
 - Point to entries by name when useful.${toolsOk ? `
 - You can control the page they are looking at:
